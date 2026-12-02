@@ -30,7 +30,7 @@ import org.mockito.MockedStatic;
 public class DownloaderNotifierTest
 {
   @Test
-  public void progressUsesOneNotificationWithOriginalAppTitleAndCancelAction()
+  public void progressUsesOneNotificationWithAmapsTitleAndCancelAction()
   {
     try (var mocks = new NotificationMocks())
     {
@@ -39,7 +39,7 @@ public class DownloaderNotifierTest
       notifier.notifyProgress(null, 1000, 750);
 
       var builder = mocks.builders.constructed().get(0);
-      verify(builder).setContentTitle("Organic Maps");
+      verify(builder).setContentTitle("AMAPS");
       verify(builder).setContentText("Downloading: ");
       verify(builder).setProgress(1000, 250, false);
       verify(builder).setProgress(1000, 750, false);
@@ -92,7 +92,7 @@ public class DownloaderNotifierTest
       notifier.cancelProgress();
 
       var errorBuilder = mocks.builders.constructed().get(1);
-      verify(errorBuilder).setContentTitle("Organic Maps");
+      verify(errorBuilder).setContentTitle("AMAPS");
       verify(errorBuilder).setContentText("Download failed");
       verify(mocks.manager).notify("downloader_error", DownloaderNotifier.NOTIFICATION_ID, errorBuilder.build());
       mocks.pendingIntents.verify(
@@ -143,7 +143,7 @@ public class DownloaderNotifierTest
       when(context.getString(app.organicmaps.branding.R.string.app_name)).thenReturn("AMAPS");
       when(context.getString(R.string.downloader_downloading)).thenReturn("Downloading:");
       when(context.getString(R.string.download_country_failed, "")).thenReturn("Download failed");
-      when(context.getString(R.string.notification_ticker_ltr, "Organic Maps", "Download failed"))
+      when(context.getString(R.string.notification_ticker_ltr, "AMAPS", "Download failed"))
           .thenReturn("Download failed");
     }
 
