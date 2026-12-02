@@ -35,7 +35,7 @@
     <string name="country_status_download_failed">Download has failed</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Try Again</string>
-    <string name="about_menu_title">About Organic Maps</string>
+    <string name="about_menu_title">About AMAPS</string>
     <!-- Text in About screen -->
     <string name="about_headline">Free for everyone, made with love</string>
     <!-- Text in About screen -->

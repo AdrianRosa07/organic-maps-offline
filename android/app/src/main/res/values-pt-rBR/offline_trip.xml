@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+  <string name="amaps_about_credit">AMAPS por Adrian Rosa. Baseado no Organic Maps. Dados do mapa © colaboradores do OpenStreetMap.</string>
   <string name="trip_route_stops">Buscar paradas no trajeto</string>
   <string name="trip_route_stop_categories">Categorias</string>
   <string name="trip_route_stop_searching">Calculando desvios nos mapas baixados…</string>

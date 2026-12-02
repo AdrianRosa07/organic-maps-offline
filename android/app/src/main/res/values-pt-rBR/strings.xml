@@ -25,7 +25,7 @@
     <string name="country_status_download_failed">O download falhou</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Tente novamente</string>
-    <string name="about_menu_title">Sobre Organic Maps</string>
+    <string name="about_menu_title">Sobre o AMAPS</string>
     <!-- Text in About screen -->
     <string name="about_headline">Livre para todos, feito com amor</string>
     <!-- Text in About screen -->

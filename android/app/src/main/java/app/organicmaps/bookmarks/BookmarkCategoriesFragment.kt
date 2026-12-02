@@ -213,7 +213,7 @@ class BookmarkCategoriesFragment :
             .setTitle(R.string.trip_bookmark_backup)
             .setMessage(lastBackupText)
             .setPositiveButton(R.string.trip_bookmark_backup_save) { _, _ ->
-                createBackup.launch("organic-maps-backup.kmz")
+                createBackup.launch("amaps-backup.kmz")
             }
             .setNeutralButton(R.string.trip_bookmark_backup_restore) { _, _ ->
                 openBackup.launch(arrayOf("*/*"))

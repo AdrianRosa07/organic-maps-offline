@@ -1,3 +1,13 @@
+# AMAPS
+
+AMAPS é um aplicativo de navegação offline para Android de Adrian Rosa, baseado no Organic Maps. Inclui busca de paradas no trajeto, busca de endereços em português do Brasil e backup de favoritos e trilhas em KMZ.
+
+[Baixar o APK de teste do AMAPS](https://github.com/AdrianRosa07/organic-maps-offline/releases)
+
+O AMAPS usa dados do OpenStreetMap. Os créditos e avisos de licença do projeto original estão preservados neste repositório.
+
+## Projeto original
+
 <div align="center">
   <img src="qt/res/logo.png" height="100"/>
 </div>

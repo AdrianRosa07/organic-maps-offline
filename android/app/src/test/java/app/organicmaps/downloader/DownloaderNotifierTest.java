@@ -140,7 +140,7 @@ public class DownloaderNotifierTest
     NotificationMocks()
     {
       managers.when(() -> NotificationManagerCompat.from(context)).thenReturn(manager);
-      when(context.getString(app.organicmaps.branding.R.string.app_name)).thenReturn("Organic Maps");
+      when(context.getString(app.organicmaps.branding.R.string.app_name)).thenReturn("AMAPS");
       when(context.getString(R.string.downloader_downloading)).thenReturn("Downloading:");
       when(context.getString(R.string.download_country_failed, "")).thenReturn("Download failed");
       when(context.getString(R.string.notification_ticker_ltr, "Organic Maps", "Download failed"))
