@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="trip_route_stops">Buscar paradas no trajeto</string>
+  <string name="trip_route_stop_categories">Categorias</string>
+  <string name="trip_route_stop_searching">Calculando desvios nos mapas baixados…</string>
+  <string name="trip_route_stop_unavailable">Calcule uma rota de carro, a pé ou de bicicleta para buscar paradas.</string>
+  <string name="trip_route_stop_no_results">Nenhuma parada acessível nos próximos 30 km da rota.</string>
+  <string name="trip_route_stop_distance_detour">%1$s à frente · cerca de +%2$d min</string>
+  <string name="trip_route_stop_add">Adicionar parada</string>
+  <string name="trip_route_stop_search_anywhere">Buscar em todos os mapas baixados</string>
+  <string name="trip_bookmark_backup">Backup de favoritos e trilhas</string>
+  <string name="trip_bookmark_backup_never">Nenhum arquivo de backup foi salvo neste dispositivo.</string>
+  <string name="trip_bookmark_backup_last">Último backup salvo em %1$s às %2$s.</string>
+  <string name="trip_bookmark_backup_save">Salvar backup</string>
+  <string name="trip_bookmark_backup_restore">Restaurar backup</string>
+  <string name="trip_bookmark_backup_preview">Listas neste backup: %1$d\n\n%2$s\n\nA restauração importa estas listas para o app e mantém as listas existentes. Pode haver duplicatas.</string>
+  <string name="trip_bookmark_backup_saved">Backup salvo.</string>
+  <string name="trip_bookmark_backup_failed">Não foi possível salvar o backup.</string>
+  <string name="trip_bookmark_backup_invalid">Não foi possível ler este backup KMZ.</string>
+</resources>

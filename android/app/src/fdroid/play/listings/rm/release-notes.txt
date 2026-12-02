@@ -1,0 +1,12 @@
+• Terren 3D, profunditad dal mar, curvas da nivel (m/ft), autezza dapertut
+• Datas OSM dals 10 da november
+• Importar e mussar areals KML/KMZ/GeoJSON
+• Detagls da lingias dal traffic public
+• Nov indicatur da sveltezza
+• Widget per registrar percurs
+• Autezza GPS sur il nivel mesaun da la mar
+• Frizzas e marcaziun da percurs
+• Opziuns separadas per auto, velo ed a pe
+• Invertir rutas cun fermadas
+• Curregì cumonds da registrar, temps d’arrivada e crashs dad Android Auto
+…dapli sin omaps.org/news

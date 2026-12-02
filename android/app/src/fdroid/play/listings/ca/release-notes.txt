@@ -1,0 +1,12 @@
+• Relleu 3D, fons marí, corbes de nivell (m/ft), cota a cada punt
+• OSM del 10 de novembre
+• Importació i visualització d’àrees KML/KMZ/GeoJSON
+• Detalls de rutes de transport públic
+• Nou indicador de velocitat
+• Giny per gravar recorreguts
+• Altitud GPS sobre el nivell del mar
+• Fletxes de direcció i ressaltat de recorreguts
+• Opcions pròpies per a cotxe, bici i a peu
+• Inverteix rutes amb parades
+• Controls de gravació, hores d’arribada i bloquejos d’Android Auto corregits
+…omaps.org/ca/news

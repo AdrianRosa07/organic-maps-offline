@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SECTION: Other translations -->
+    <!-- Text shown before a shared "my position" link, and the email subject when sharing the current location. -->
+    <string name="share_my_position">أنا هنا على Organic Maps</string>
+    <!-- Shared email link text; opens the shared place in Organic Maps or in a web browser. -->
+    <string name="share_open_in_om_or_browser">افتح في Organic Maps أو في المتصفح</string>
+    <!-- Shared email link text; leads to the Organic Maps download page. -->
+    <string name="share_get_om">احصل على Organic Maps</string>
+    <!-- Title for the "Open in Another App" button on the PlacePage; also shared email link text: opens the shared place in another (geo:) maps app. -->
+    <string name="open_in_app">فتح في تطبيق آخر</string>
+
+    <!-- SECTION: Uncategorized -->
+    <!-- Settings/Downloader - size string, only strings different from English should be translated -->
+    <string name="mb">ميغابايت</string>
+    <string name="gb">غيغابايت</string>
+    <!-- A text for current gps location point/arrow selected on the map -->
+    <string name="core_my_position">موقعي</string>
+    <!-- Default bookmark list name -->
+    <string name="core_my_places">أماكني</string>
+    <!-- Internal storage type in Maps Storage settings (not accessible by the user) -->
+    <string name="maps_storage_internal">وحدة التخزين الداخلية الخاصة</string>
+    <!-- Shared storage type in Maps Storage settings (a primary storage usually) -->
+    <string name="maps_storage_shared">وحدة التخزين الداخلية المشتركة</string>
+    <!-- Removable external storage type in Maps Storage settings, e.g. an SD card -->
+    <string name="maps_storage_removable">بطاقة الذاكرة</string>
+    <!-- Generic external storage type in Maps Storage settings -->
+    <string name="maps_storage_external">وحدة تخزين خارجية مشتركة</string>
+    <!-- Search category for WiFi access; any changes should be duplicated in categories.txt @category_wifi! -->
+    <string name="category_wifi">إنترنت لا سلكي</string>
+    <string name="postal_code">الرمز البريدي</string>
+    <!-- Place Page title for long tap -->
+    <string name="core_placepage_unknown_place">نقطة الخريطة</string>
+    <!-- abbreviation for meters -->
+    <string name="m">متر</string>
+    <!-- abbreviation for kilometers -->
+    <string name="km">كم</string>
+    <!-- Short label for miles (length unit, 1 mi = 1609.344 m), placed after a number -->
+    <string name="mi">ميل</string>
+    <!-- Short label for feet (1 ft = 0.3048 m), after numbers; local abbreviations and uninflected unit names are allowed -->
+    <string name="ft">قدم</string>
+    <!-- Toast text when the maps version should be updated to display the OSM hiking and cycling routes -->
+    <string name="routes_update_maps_text">لعرض المسارات، يجب تحديث الخرائط.</string>
+    <!-- Subway exits for public transport marks on the map -->
+    <string name="core_exit">خروج</string>
+    <string name="core_entrance">المدخل</string>
+    <string name="subway_data_unavailable">خريطة مترو الانفاق غير متوفرة</string>
+    <!-- Settings/Highlight downloaded regions on the map -->
+    <string name="show_downloaded_regions">المناطق المُنزّلة باللون الأرجواني</string>
+</resources>

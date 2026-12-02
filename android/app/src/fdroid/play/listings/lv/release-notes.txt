@@ -1,0 +1,12 @@
+• 3D reljefs, okeānu dziļumi, augstumlīknes (m/ft), augstums jebkurā punktā
+• OSM dati līdz 10. novembrim
+• KML/KMZ/GeoJSON apgabalu imports un attēlošana
+• Sabiedriskā transporta līniju informācija
+• Jauns ātruma rādījums
+• Pēdojuma ieraksta logrīks
+• GPS augstums virs jūras līmeņa
+• Pēdojumu virzienbultas un izcelšana
+• Atsevišķi iestatījumi auto, velosipēdam un iešanai
+• Maršruta apgriešana ar pieturām
+• Labotas ieraksta pogas, ierašanās laiki un Android Auto avārijas
+…omaps.org/news

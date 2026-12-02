@@ -1,0 +1,12 @@
+• 3D-Gelände, Meerestiefen, Höhenlinien (m/ft), Höhe an jedem Kartenpunkt
+• OSM-Daten vom 10. November
+• KML/KMZ/GeoJSON-Flächen importieren und anzeigen
+• Details zu ÖPNV-Linien
+• Neue Tempoanzeige
+• Widget zur Trackaufzeichnung
+• GPS-Höhe über dem Meeresspiegel
+• Richtungspfeile und Hervorhebung für Tracks
+• Eigene Optionen für Auto, Rad und zu Fuß
+• Routen samt Zwischenstopps umkehren
+• Aufnahmesteuerung, Ankunftszeiten und Abstürze in Android Auto korrigiert
+…mehr auf omaps.org/de/news

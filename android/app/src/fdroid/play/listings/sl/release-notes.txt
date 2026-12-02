@@ -1,0 +1,12 @@
+• 3D teren, globine oceanov, plastnice (m/ft), nadmorska višina kjerkoli
+• Podatki OSM z 10. novembra
+• Uvoz in prikaz območij KML/KMZ/GeoJSON
+• Podrobnosti linij javnega prevoza
+• Nov prikaz hitrosti
+• Pripomoček za snemanje sledi
+• Nadmorska višina po GPS
+• Smerne puščice in poudarjanje sledi
+• Ločene možnosti za avto, kolo in hojo
+• Obračanje poti z vmesnimi postanki
+• Popravki gumbov za snemanje, časov prihoda in sesutij v Android Auto
+…omaps.org/news

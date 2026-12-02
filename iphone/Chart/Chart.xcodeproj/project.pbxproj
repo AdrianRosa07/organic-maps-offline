@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		472644DE24400C0400B9C053 /* ExpandedTouchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472644DD24400C0300B9C053 /* ExpandedTouchView.swift */; };
+		47375E3C2420E94E00FFCC49 /* ChartPresentationData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E392420E94C00FFCC49 /* ChartPresentationData.swift */; };
+		47375E3E2420E94E00FFCC49 /* ChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E3B2420E94E00FFCC49 /* ChartData.swift */; };
+		47375E4B2420E97100FFCC49 /* ChartXAxisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E3F2420E96C00FFCC49 /* ChartXAxisView.swift */; };
+		47375E4C2420E97100FFCC49 /* ChartLineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E402420E96D00FFCC49 /* ChartLineView.swift */; };
+		47375E4D2420E97100FFCC49 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E412420E96D00FFCC49 /* ChartView.swift */; };
+		47375E4E2420E97100FFCC49 /* ChartInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E432420E96F00FFCC49 /* ChartInfoView.swift */; };
+		47375E4F2420E97100FFCC49 /* ChartPointInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E442420E96F00FFCC49 /* ChartPointInfoView.swift */; };
+		47375E502420E97100FFCC49 /* ChartPointIntersectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E452420E96F00FFCC49 /* ChartPointIntersectionView.swift */; };
+		47375E512420E97100FFCC49 /* ChartMyPositionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E462420E96F00FFCC49 /* ChartMyPositionView.swift */; };
+		47375E522420E97100FFCC49 /* ChartYAxisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47375E472420E96F00FFCC49 /* ChartYAxisView.swift */; };
+		ED0757E52F75BAD80058B60A /* ChartSegmentLinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0757E42F75BAD80058B60A /* ChartSegmentLinesView.swift */; };
+		ED46DE1F2D09B8A6007CACD6 /* ChartPresentationLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED46DE1D2D09B8A6007CACD6 /* ChartPresentationLine.swift */; };
+		ED1409500000000000000001 /* ChartLineViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1409500000000000000004 /* ChartLineViewTests.swift */; };
+		ED1409500000000000000002 /* Chart.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 47375D962420D4DB00FFCC49 /* Chart.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ED1409500000000000000003 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 47375D8D2420D4DB00FFCC49 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 47375D952420D4DB00FFCC49;
+			remoteInfo = Chart;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		ED140950000000000000000A = {
+			isa = PBXTargetDependency;
+			target = 47375D952420D4DB00FFCC49 /* Chart */;
+			targetProxy = ED1409500000000000000003;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXFileReference section */
+		472644DD24400C0300B9C053 /* ExpandedTouchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpandedTouchView.swift; sourceTree = "<group>"; };
+		47375D962420D4DB00FFCC49 /* Chart.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Chart.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		47375D9A2420D4DB00FFCC49 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		47375E392420E94C00FFCC49 /* ChartPresentationData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartPresentationData.swift; sourceTree = "<group>"; };
+		47375E3B2420E94E00FFCC49 /* ChartData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartData.swift; sourceTree = "<group>"; };
+		47375E3F2420E96C00FFCC49 /* ChartXAxisView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartXAxisView.swift; sourceTree = "<group>"; };
+		47375E402420E96D00FFCC49 /* ChartLineView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartLineView.swift; sourceTree = "<group>"; };
+		47375E412420E96D00FFCC49 /* ChartView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
+		47375E432420E96F00FFCC49 /* ChartInfoView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartInfoView.swift; sourceTree = "<group>"; };
+		47375E442420E96F00FFCC49 /* ChartPointInfoView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartPointInfoView.swift; sourceTree = "<group>"; };
+		47375E452420E96F00FFCC49 /* ChartPointIntersectionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartPointIntersectionView.swift; sourceTree = "<group>"; };
+		47375E462420E96F00FFCC49 /* ChartMyPositionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartMyPositionView.swift; sourceTree = "<group>"; };
+		47375E472420E96F00FFCC49 /* ChartYAxisView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartYAxisView.swift; sourceTree = "<group>"; };
+		ED0757E42F75BAD80058B60A /* ChartSegmentLinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSegmentLinesView.swift; sourceTree = "<group>"; };
+		ED46DE1D2D09B8A6007CACD6 /* ChartPresentationLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartPresentationLine.swift; sourceTree = "<group>"; };
+		FA4C8E53263B1FA80048FA99 /* common-release.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "common-release.xcconfig"; path = "../../xcode/common-release.xcconfig"; sourceTree = "<group>"; };
+		FA4C8E54263B1FA80048FA99 /* common-debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "common-debug.xcconfig"; path = "../../xcode/common-debug.xcconfig"; sourceTree = "<group>"; };
+		ED1409500000000000000004 /* ChartLineViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartLineViewTests.swift; sourceTree = "<group>"; };
+		ED1409500000000000000005 /* ChartTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChartTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		47375D932420D4DB00FFCC49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED1409500000000000000006 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED1409500000000000000002 /* Chart.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		47375D8C2420D4DB00FFCC49 = {
+			isa = PBXGroup;
+			children = (
+				FA4C8E54263B1FA80048FA99 /* common-debug.xcconfig */,
+				FA4C8E53263B1FA80048FA99 /* common-release.xcconfig */,
+				47375D982420D4DB00FFCC49 /* Chart */,
+				ED1409500000000000000007 /* ChartTests */,
+				47375D972420D4DB00FFCC49 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		47375D972420D4DB00FFCC49 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47375D962420D4DB00FFCC49 /* Chart.framework */,
+				ED1409500000000000000005 /* ChartTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		47375D982420D4DB00FFCC49 /* Chart */ = {
+			isa = PBXGroup;
+			children = (
+				47375DC22420D60200FFCC49 /* ChartData */,
+				47375DC72420D60300FFCC49 /* Views */,
+				47375D9A2420D4DB00FFCC49 /* Info.plist */,
+			);
+			path = Chart;
+			sourceTree = "<group>";
+		};
+		47375DC22420D60200FFCC49 /* ChartData */ = {
+			isa = PBXGroup;
+			children = (
+				ED46DE1D2D09B8A6007CACD6 /* ChartPresentationLine.swift */,
+				47375E3B2420E94E00FFCC49 /* ChartData.swift */,
+				47375E392420E94C00FFCC49 /* ChartPresentationData.swift */,
+			);
+			path = ChartData;
+			sourceTree = "<group>";
+		};
+		47375DC72420D60300FFCC49 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				47375E422420E96F00FFCC49 /* ChartInfo */,
+				47375E412420E96D00FFCC49 /* ChartView.swift */,
+				47375E402420E96D00FFCC49 /* ChartLineView.swift */,
+				ED0757E42F75BAD80058B60A /* ChartSegmentLinesView.swift */,
+				47375E3F2420E96C00FFCC49 /* ChartXAxisView.swift */,
+				47375E472420E96F00FFCC49 /* ChartYAxisView.swift */,
+				472644DD24400C0300B9C053 /* ExpandedTouchView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		47375E422420E96F00FFCC49 /* ChartInfo */ = {
+			isa = PBXGroup;
+			children = (
+				47375E432420E96F00FFCC49 /* ChartInfoView.swift */,
+				47375E442420E96F00FFCC49 /* ChartPointInfoView.swift */,
+				47375E452420E96F00FFCC49 /* ChartPointIntersectionView.swift */,
+				47375E462420E96F00FFCC49 /* ChartMyPositionView.swift */,
+			);
+			path = ChartInfo;
+			sourceTree = "<group>";
+		};
+		ED1409500000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				ED1409500000000000000004 /* ChartLineViewTests.swift */,
+			);
+			path = ChartTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		47375D912420D4DB00FFCC49 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		47375D952420D4DB00FFCC49 /* Chart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 47375D9E2420D4DB00FFCC49 /* Build configuration list for PBXNativeTarget "Chart" */;
+			buildPhases = (
+				47375D912420D4DB00FFCC49 /* Headers */,
+				47375D922420D4DB00FFCC49 /* Sources */,
+				47375D932420D4DB00FFCC49 /* Frameworks */,
+				47375D942420D4DB00FFCC49 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Chart;
+			productName = Chart;
+			productReference = 47375D962420D4DB00FFCC49 /* Chart.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		ED1409500000000000000008 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED140950000000000000000D;
+			buildPhases = (
+				ED1409500000000000000009,
+				ED1409500000000000000006,
+			);
+			buildRules = ();
+			dependencies = (
+				ED140950000000000000000A,
+			);
+			name = ChartTests;
+			productName = ChartTests;
+			productReference = ED1409500000000000000005 /* ChartTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		47375D8D2420D4DB00FFCC49 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				DefaultBuildSystemTypeForWorkspace = Latest;
+				LastUpgradeCheck = 2700;
+				ORGANIZATIONNAME = "Organic Maps";
+				TargetAttributes = {
+					47375D952420D4DB00FFCC49 = {
+						CreatedOnToolsVersion = 11.3;
+					};
+				};
+			};
+			buildConfigurationList = 47375D902420D4DB00FFCC49 /* Build configuration list for PBXProject "Chart" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 47375D8C2420D4DB00FFCC49;
+			productRefGroup = 47375D972420D4DB00FFCC49 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				47375D952420D4DB00FFCC49 /* Chart */,
+				ED1409500000000000000008 /* ChartTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		47375D942420D4DB00FFCC49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		47375D922420D4DB00FFCC49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47375E512420E97100FFCC49 /* ChartMyPositionView.swift in Sources */,
+				47375E3E2420E94E00FFCC49 /* ChartData.swift in Sources */,
+				47375E4C2420E97100FFCC49 /* ChartLineView.swift in Sources */,
+				ED46DE1F2D09B8A6007CACD6 /* ChartPresentationLine.swift in Sources */,
+				47375E502420E97100FFCC49 /* ChartPointIntersectionView.swift in Sources */,
+				47375E522420E97100FFCC49 /* ChartYAxisView.swift in Sources */,
+				47375E4B2420E97100FFCC49 /* ChartXAxisView.swift in Sources */,
+				ED0757E52F75BAD80058B60A /* ChartSegmentLinesView.swift in Sources */,
+				47375E3C2420E94E00FFCC49 /* ChartPresentationData.swift in Sources */,
+				47375E4D2420E97100FFCC49 /* ChartView.swift in Sources */,
+				472644DE24400C0400B9C053 /* ExpandedTouchView.swift in Sources */,
+				47375E4F2420E97100FFCC49 /* ChartPointInfoView.swift in Sources */,
+				47375E4E2420E97100FFCC49 /* ChartInfoView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED1409500000000000000009 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED1409500000000000000001 /* ChartLineViewTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		47375D9C2420D4DB00FFCC49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA4C8E54263B1FA80048FA99 /* common-debug.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				SDKROOT = iphoneos;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		47375D9D2420D4DB00FFCC49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA4C8E53263B1FA80048FA99 /* common-release.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEFINES_MODULE = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		47375D9F2420D4DB00FFCC49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = Chart/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.organicmaps.chart;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		47375DA02420D4DB00FFCC49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = Chart/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.organicmaps.chart;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		ED140950000000000000000B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.organicmaps.ChartTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		ED140950000000000000000C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.organicmaps.ChartTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		47375D902420D4DB00FFCC49 /* Build configuration list for PBXProject "Chart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47375D9C2420D4DB00FFCC49 /* Debug */,
+				47375D9D2420D4DB00FFCC49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		47375D9E2420D4DB00FFCC49 /* Build configuration list for PBXNativeTarget "Chart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47375D9F2420D4DB00FFCC49 /* Debug */,
+				47375DA02420D4DB00FFCC49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED140950000000000000000D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED140950000000000000000B,
+				ED140950000000000000000C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 47375D8D2420D4DB00FFCC49 /* Project object */;
+}

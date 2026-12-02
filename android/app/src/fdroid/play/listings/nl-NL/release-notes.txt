@@ -1,0 +1,12 @@
+• 3D-terrein, oceaandieptes, hoogtelijnen (m/ft), hoogte op elk kaartpunt
+• OSM: 10 november
+• KML/KMZ/GeoJSON-gebieden importeren en bekijken
+• Details van openbaarvervoersroutes
+• Nieuwe snelheidsweergave
+• Widget voor trackopname
+• GPS-hoogte boven zeeniveau
+• Richtingspijlen en gemarkeerde tracks
+• Aparte opties voor autorijden, fietsen en wandelen
+• Routes met tussenstops omkeren
+• Opnamebediening, aankomsttijden en crashes in Android Auto verholpen
+…omaps.org/nl/news

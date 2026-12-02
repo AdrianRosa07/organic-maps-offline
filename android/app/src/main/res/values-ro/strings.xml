@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SECTION: Strings -->
+    <!-- Button text (should be short) -->
+    <string name="back">Înapoi</string>
+    <!-- Button text (should be short) -->
+    <string name="cancel">Anulare</string>
+    <!-- Button which deletes downloaded country -->
+    <string name="delete">Șterge</string>
+    <string name="download_maps">Descarcă hărți</string>
+    <!-- Settings/Downloader - info for country when download fails -->
+    <string name="download_has_failed">Descărcarea a eșuat. Atinge pentru a încerca din nou.</string>
+    <!-- Settings/Downloader - info for country which started downloading -->
+    <string name="downloading">Se descarcă…</string>
+    <!-- Choose measurement on first launch alert - choose metric system button -->
+    <string name="kilometres">Kilometri</string>
+    <!-- Imperial measurement option: 1 mile = 1609.344 m; Swedish/Norwegian "mil" = 10 km -->
+    <string name="miles">Mile</string>
+    <!-- Update maps later button text -->
+    <string name="later">Mai târziu</string>
+    <!-- View and button titles for accessibility. Also used in iPhone home screen quick actions. -->
+    <string name="search">Caută</string>
+    <!-- Search box placeholder text; Used when searching on the map itself, not when searching for a map -->
+    <string name="search_map">Caută pe hartă</string>
+    <!-- Location services are disabled by user alert - message -->
+    <string name="location_is_disabled_long_text">În prezent, toate serviciile de localizare pentru acest dispozitiv sau aplicație sunt dezactivate. Le poți activa din setări.</string>
+    <!-- A dialog title, that warns a user that Precise Location is disabled and suggests to turn it on -->
+    <string name="limited_accuracy">Acuratețe limitată</string>
+    <!-- A dialog text, that warns a user that Precise Location is disabled and suggests to turn it on -->
+    <string name="precise_location_is_disabled_long_text">Pentru a asigura o navigare precisă, activați Localizare precisă în setări.</string>
+    <!-- View and button titles for accessibility -->
+    <string name="zoom_to_country">Arată pe hartă</string>
+    <!-- Message to display at the center of the screen when the country download has failed -->
+    <string name="country_status_download_failed">Descărcarea a eșuat</string>
+    <!-- Button text for the button under the country_status_download_failed message -->
+    <string name="try_again">Mai încearcă</string>
+    <string name="about_menu_title">Despre Organic Maps</string>
+    <!-- Text in About screen -->
+    <string name="about_headline">Gratuit pentru toată lumea, făcut cu dragoste</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_1">• Fără reclame, fără urmărire, fără colectare de date</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_2">• Nu consumă baterie, funcționează offline</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_3">• Rapid, minimalist, dezvoltat de comunitate</string>
+    <!-- Text in About screen -->
+    <string name="about_developed_by_enthusiasts">Aplicație open-source creată de entuziaști și voluntari.</string>
+    <!-- The button that opens system location settings -->
+    <string name="location_settings">Setări de locație</string>
+    <string name="close">Închide</string>
+    <string name="unsupported_phone">Această aplicație necesită accelerarea hardware OpenGL. Din păcate, dispozitivul tău nu este compatibil.</string>
+    <string name="download">Descarcă</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disconnect_usb_cable">Deconectează cablul USB sau introdu un card de memorie pentru a utiliza Organic Maps</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="not_enough_free_space_on_sdcard">Spațiul de stocare de pe cardul SD/memoria USB este insuficient pentru a putea utiliza aplicația</string>
+    <string name="download_resources">Înainte de a începe, trebuie descărcată harta generală a lumii în dispozitivul tău.\nSe vor descărca %s.</string>
+    <string name="download_resources_continue">Mergi la hartă</string>
+    <string name="downloading_country_can_proceed">Se descarcă %s. Acum poți\ntrece la hartă.</string>
+    <string name="download_country_ask">Descarci %s?</string>
+    <string name="update_country_ask">Actualizezi %s?</string>
+    <!-- REMOVE THIS STRING AFTER REFACTORING -->
+    <string name="pause">Pauză</string>
+    <!-- REMOVE THIS STRING AFTER REFACTORING -->
+    <string name="continue_button">Continuă</string>
+    <!-- Show popup notification on top of the map when country download has failed. -->
+    <string name="download_country_failed">Descărcarea %s a eșuat</string>
+    <!-- "Add new bookmark list" dialog title -->
+    <string name="add_new_set">Adaugă o listă nouă</string>
+    <!-- Add Bookmark list dialog - hint when the list name is empty -->
+    <string name="bookmark_set_name">Denumirea listei</string>
+    <!-- Should be used in the bookmarks-only context, see bookmarks_and_tracks if tracks are also implied. -->
+    <string name="bookmarks">Locuri preferate</string>
+    <!-- "Bookmarks and Tracks" dialog title. Also used in iPhone home screen quick actions. -->
+    <string name="bookmarks_and_tracks">Locuri preferate și trasee</string>
+    <!-- Add bookmark dialog - bookmark name -->
+    <string name="name">Denumire</string>
+    <!-- Editor title above street and house number, duplicates [type.building.address] in types_strings.txt -->
+    <string name="address">Adresă</string>
+    <!-- Add Bookmark dialog/Bookmark list; Bookmarks dialog/Bookmark list cell. -->
+    <string name="list">Listă</string>
+    <!-- Settings button in system menu -->
+    <string name="settings">Setări</string>
+    <!-- Header of settings activity where user defines storage path -->
+    <string name="maps_storage">Salvează hărțile în</string>
+    <!-- Detailed description of Maps Storage settings button -->
+    <string name="maps_storage_summary">Alege locul în care vrei să fie descărcate hărțile.</string>
+    <!-- E.g. "Downloaded maps: 500Mb" in Maps Storage settings -->
+    <string name="maps_storage_downloaded">Hărți</string>
+    <!-- Free space out of total storage size in Maps Storage settings, e.g. "300 MB free of 2 GB" -->
+    <string name="maps_storage_free_size">%1$s liber de %2$s</string>
+    <!-- Question dialog for transferring maps from one storage to another -->
+    <string name="move_maps">Muți hărțile?</string>
+    <!-- Error moving map files from one storage to another -->
+    <string name="move_maps_error">Eroare la mutarea fișierelor de hartă</string>
+    <!-- Ask user to wait several minutes (some long process in modal dialog). -->
+    <string name="wait_several_minutes">Poate dura câteva minute.\nAșteaptă…</string>
+    <!-- Measurement units title in settings activity -->
+    <string name="measurement_units">Unități de măsură</string>
+    <!-- Detailed description of Measurement Units settings button -->
+    <string name="measurement_units_summary">Alege între mile și kilometri</string>
+
+    <!-- SECTION: Search categories -->
+    <!-- Search category for cafes, bars, restaurants; any changes should be duplicated in categories.txt @category_eat! -->
+    <string name="category_eat">Unde să mănânci</string>
+    <!-- Search category for grocery stores; any changes should be duplicated in categories.txt @category_food! -->
+    <string name="category_food">Alimentare</string>
+    <!-- Search category for public transport; any changes should be duplicated in categories.txt @category_transport! -->
+    <string name="category_transport">Transport</string>
+    <!-- Search category for fuel stations; any changes should be duplicated in categories.txt @category_fuel! -->
+    <string name="category_fuel">Benzinărie</string>
+    <!-- Search category for parking lots; any changes should be duplicated in categories.txt @category_parking! -->
+    <string name="category_parking">Parcare</string>
+    <!-- Search category for malls/clothes/shoes/gifts/jewellery/sport shops; any changes should be duplicated in categories.txt @category_shopping! -->
+    <string name="category_shopping">Cumpărături</string>
+    <!-- Search category for second_hand/charity/antique/auction shops; any changes should be duplicated in categories.txt @category_secondhand! -->
+    <string name="category_secondhand">La mâna a doua</string>
+    <!-- Search category for places to stay; any changes should be duplicated in categories.txt @category_hotel! -->
+    <string name="category_hotel">Hotel</string>
+    <!-- Search category sight seeings and touristic attractions; any changes should be duplicated in categories.txt @category_tourism! -->
+    <string name="category_tourism">Obiective turistice</string>
+    <!-- Search category for entertainment; any changes should be duplicated in categories.txt @category_entertainment! Also a bookmarks list group header when sorting by type. -->
+    <string name="category_entertainment">Divertisment</string>
+    <!-- Search category for ATMs; any changes should be duplicated in categories.txt @category_atm! -->
+    <string name="category_atm">Bancomat</string>
+    <!-- Search category for nightclubs/bars; any changes should be duplicated in categories.txt @category_nightlife! -->
+    <string name="category_nightlife">Viață nocturnă</string>
+    <!-- Search category for water park/disneyland/playground/toys store; any changes should be duplicated in categories.txt @category_children! -->
+    <string name="category_children">Divertisment cu copiii</string>
+    <!-- Search category for banks; any changes should be duplicated in categories.txt @category_bank! -->
+    <string name="category_bank">Bancă</string>
+    <!-- Search category for pharmacies; any changes should be duplicated in categories.txt @category_pharmacy! -->
+    <string name="category_pharmacy">Farmacie</string>
+    <!-- Search category for hospitals; any changes should be duplicated in categories.txt @category_hospital! -->
+    <string name="category_hospital">Spital</string>
+    <!-- Search category for toilets; any changes should be duplicated in categories.txt @category_toilet! -->
+    <string name="category_toilet">Toaletă</string>
+    <!-- Search category for post offices; any changes should be duplicated in categories.txt @category_post! -->
+    <string name="category_post">Poștă</string>
+    <!-- Search category for police; any changes should be duplicated in categories.txt @category_police! -->
+    <string name="category_police">Poliția</string>
+    <!-- Search category for recycling; any changes should be duplicated in categories.txt @category_recycling! -->
+    <string name="category_recycling">Reciclare</string>
+    <!-- Search category for water; any changes should be duplicated in categories.txt @category_water! Also a bookmarks list group header when sorting by type. -->
+    <string name="category_water">Apă</string>
+    <!-- Search category for RV facilities; any changes should be duplicated in categories.txt @category_rv! -->
+    <string name="category_rv">Pentru rulote</string>
+
+    <!-- SECTION: Other translations -->
+    <!-- Notes field in Bookmarks view -->
+    <string name="description">Detalii</string>
+    <!-- Email Subject when sharing bookmark list -->
+    <string name="share_bookmarks_email_subject">Îți trimit locurile mele preferate din Organic Maps</string>
+    <string name="share_bookmarks_email_body">Bună!\n\nȚi-am atașat locurile mele preferate din aplicația Organic Maps. Deschide-le dacă ai instalată Organic Maps. Dacă nu, o poți descărca pentru iOS sau Android de aici: https://organicmaps.app/</string>
+    <!-- message title of loading file -->
+    <string name="load_kmz_title">Se încarcă locurile preferate</string>
+    <!-- Kmz file successful loading -->
+    <string name="load_kmz_successful">Locuri preferate încărcate cu succes! Le poți găsi pe hartă sau în „Gestionare Locuri preferate”.</string>
+    <!-- Kml file loading failed -->
+    <string name="load_kmz_failed">Încărcarea locurilor preferate a eșuat. Fișierul poate fi defect.</string>
+    <!-- Failed to recognize the format of a bookmarks or tracks file. -->
+    <string name="unknown_file_type">Tipul de fișier nu este recunoscut de aplicație:\n%1$s</string>
+    <!-- Failed to open a bookmarks or tracks file in Organic Maps. -->
+    <string name="failed_to_open_file">Nu a reușit să deschidă fișierul %1$s\n\n%2$s</string>
+    <!-- resource for context menu -->
+    <string name="edit">Modifică</string>
+    <!-- Warning message when doing search around current position -->
+    <string name="unknown_current_position">Poziția ta nu a fost stabilită încă</string>
+    <!-- Alert message that we can't run Map Storage settings due to some reasons. -->
+    <string name="cant_change_this_setting">Opțiunile pentru stocarea hărților sunt dezactivate în acest moment.</string>
+    <!-- Alert message that downloading is in progress. -->
+    <string name="downloading_is_active">Harta este în curs de descărcare.</string>
+    <!-- Share button text which opens menu with more buttons, like Message, EMail, Facebook etc. -->
+    <string name="share">Trimite</string>
+    <!-- Email subject when sharing a place. %1$@ is the place name or address. -->
+    <string name="share_place_subject">%1$s pe Organic Maps</string>
+    <!-- Email subject when sharing a place that has no name or address. -->
+    <string name="share_place_subject_default">Un loc pe Organic Maps</string>
+    <!-- Share by email button text, also used in editor and About. -->
+    <string name="email">E-mail</string>
+    <!-- Text for message when used successfully copied something -->
+    <string name="copied_to_clipboard">Copiat în notițe: %s</string>
+    <!-- Used for bookmark editing -->
+    <string name="done">Gata</string>
+    <!-- Data version in «About» screen, %@ is replaced by a local, human readable date. -->
+    <string name="data_version">Date OpenStreetMap: %s</string>
+    <!-- Confirmation for OpenStreetMap log out. -->
+    <string name="osm_log_out_confirmation">Sigur doriți să vă deconectați din contul OpenStreetMap?</string>
+    <!-- Title for tracks category in bookmarks manager -->
+    <string name="tracks_title">Trasee</string>
+    <!-- Length of track in cell that describes route -->
+    <string name="length">Lungime</string>
+    <string name="share_my_location">Trimite poziția mea</string>
+    <!-- Settings general group in settings screen -->
+    <string name="prefs_group_general">Opțiuni generale</string>
+    <!-- Settings information group in settings screen -->
+    <string name="prefs_group_information">Informații</string>
+    <string name="prefs_group_route">Navigare</string>
+    <!-- Setting name which enables or disables zoom buttons on the map screen. -->
+    <string name="pref_zoom_title">Butoanele „+” și „-” pe hartă</string>
+    <string name="pref_zoom_summary">Arată pe hartă</string>
+    <string name="pref_auto_night_in_navigation_title">Stil de noapte atunci când navigați în întuneric</string>
+    <!-- Settings «Map» category: «Night style» title -->
+    <string name="pref_map_style_title">Mod nocturn</string>
+    <!-- Generic «Off» string -->
+    <string name="off">Oprit</string>
+    <!-- Generic «On» string -->
+    <string name="on">Pornit</string>
+    <!-- Generic «Auto» string -->
+    <string name="auto">Automat</string>
+    <!-- Settings «Map» category: «Perspective view» title -->
+    <string name="pref_map_3d_title">Vedere în perspectivă</string>
+    <!-- Settings «Map» category: «3D buildings» title -->
+    <string name="pref_map_3d_buildings_title">Clădiri 3D</string>
+    <!-- A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled -->
+    <string name="pref_map_3d_buildings_disabled_summary">Clădirile 3D sunt oprite în modul de economisire a energiei</string>
+    <!-- Settings: title of the satellite imagery (custom raster tiles) screen -->
+    <string name="pref_bg_tiles_title">Imagini din satelit</string>
+    <!-- Settings «Satellite Imagery»: title of the tile server URL input field -->
+    <string name="pref_bg_tiles_url_title">URL-ul serverului</string>
+    <!-- Settings «Satellite Imagery»: shown under the Server URL field when its value is malformed (must start with http(s):// and contain the {z}/{x}/{y} placeholders) -->
+    <string name="pref_bg_tiles_url_error">Introduceți un URL valid cu {z}/{x}/{y}</string>
+    <!-- Settings «Satellite Imagery»: title of the on-disk tile cache size limit (in megabytes) -->
+    <string name="pref_bg_tiles_size_title">Dimensiunea cache-ului (MB)</string>
+    <!-- Settings «Satellite Imagery»: opacity of vector area objects drawn over the imagery (0% hides them) -->
+    <string name="pref_bg_tiles_opacity_title">Opacitatea obiectelor de suprafață</string>
+    <!-- Settings «Satellite Imagery»: legal note that the user is responsible for the custom tile source they configure -->
+    <string name="pref_bg_tiles_disclaimer">Sursele de dale personalizate sunt furnizate de dvs. Folosiți doar servicii pe care aveți dreptul să le accesați. Sunteți responsabil pentru atribuire, termenii licenței, cheile API, cotele și limitele de utilizare.</string>
+    <!-- Settings «Route» category: «Tts enabled» title -->
+    <string name="pref_tts_enable_title">Instrucțiuni vocale</string>
+    <!-- Settings «Route» category: «Tts announce street names» title -->
+    <string name="pref_tts_street_names_title">Anunțați numele străzilor</string>
+    <!-- Settings «Route» category: «Tts announce street names» description -->
+    <string name="pref_tts_street_names_description">Când este activată, numele străzii sau al ieșirii pe care să o pornim va fi rostit cu voce tare.</string>
+    <!-- Settings «Route» category: «Tts language» title -->
+    <string name="pref_tts_language_title">Limba ghidului vocal</string>
+    <!-- Settings «Route» category: «Test Voice Directions» title -->
+    <string name="pref_tts_test_voice_title">Testarea indicațiilor vocale (TTS, Text-To-Speech)</string>
+    <!-- Settings «Route» category: Pop-up message when clicking «Test Voice Directions» -->
+    <string name="pref_tts_playing_test_voice">Dacă nu auziți vocea acum, verificați volumul sau setările sistemului text-to-speech.</string>
+    <!-- Settings «Route» category: «Tts unavailable» subtitle. Also used as a CarToast in Android Auto when the user taps the muted voice icon. -->
+    <string name="pref_tts_unavailable">Nu există</string>
+    <string name="pref_map_auto_zoom">Zoom automat</string>
+    <string name="placepage_distance">Distanță</string>
+    <string name="search_show_on_map">Vezi pe hartă</string>
+    <!-- Menu button -->
+    <string name="menu">Meniu</string>
+    <!-- Text in menu -->
+    <string name="website">Site web</string>
+    <!-- Text in About menu, opens Organic Maps news website -->
+    <string name="news">Știri</string>
+    <!-- Settings: Send feedback button and dialog title -->
+    <string name="feedback">Părere</string>
+    <!-- Text in menu -->
+    <string name="rate_the_app">Evaluează aplicația</string>
+    <!-- Text in menu -->
+    <string name="help">Ajutor</string>
+    <!-- Button in the main Help dialog -->
+    <string name="faq">Întrebări frecvente</string>
+    <!-- Button in the main menu -->
+    <string name="donate">Donează</string>
+    <string name="already_donated">Deja donat</string>
+    <string name="remind_me_later">Amintește mai târziu</string>
+    <string name="support_organic_maps">Susține Organic Maps</string>
+    <!-- Button in the main Help dialog -->
+    <string name="how_to_support_us">Susține proiectul</string>
+    <!-- Button in the main Help dialog -->
+    <string name="copyright">Drepturi de autor</string>
+    <!-- Text in menu + Button in the main Help dialog. Used in home screen quick actions. -->
+    <string name="report_a_bug">Raportează o eroare</string>
+    <!-- Toast text when compass calibration may improve the correctness of the current position arrow -->
+    <string name="compass_calibration_recommended">Îmbunătățiți direcția săgeții prin mișcarea telefonului într-o mișcare în opt pentru a calibra busola.</string>
+    <!-- Toast text when compass calibration may improve the correctness of the current position arrow -->
+    <string name="compass_calibration_required">Mișcați telefonul într-o mișcare în formă de opt pentru a calibra busola și a fixa direcția săgeții pe hartă.</string>
+    <!-- Toast text when user hides UI with a long tap anywhere on the map -->
+    <string name="long_tap_toast">Atingeți lung pe hartă din nou pentru a vedea interfața</string>
+    <!-- Update all button text -->
+    <string name="downloader_update_all_button">Actualizează tot</string>
+    <!-- Cancel all button text -->
+    <string name="downloader_cancel_all">Anulează tot</string>
+    <!-- Downloaded maps list header -->
+    <string name="downloader_downloaded_subtitle">Descărcate</string>
+    <!-- Country queued for download -->
+    <string name="downloader_queued">În așteptare</string>
+    <string name="downloader_near_me_subtitle">Lângă mine</string>
+    <!-- In maps downloader and country place page shows how many maps are downloaded / to download, e.g. "Maps: 3 of 10" -->
+    <string name="downloader_status_maps">Hărți</string>
+    <string name="downloader_download_all_button">Descarcă tot</string>
+    <string name="downloader_downloading">Se descarcă:</string>
+    <!-- Displayed in a dialog that appears when a user tries to delete a map while the app is in the follow route mode -->
+    <string name="downloader_delete_map_while_routing_dialog">Pentru a șterge harta, oprește navigarea.</string>
+    <!-- Context menu item for downloader. -->
+    <string name="downloader_download_map">Descarcă harta</string>
+    <!-- Item status in downloader. -->
+    <string name="downloader_retry">Mai încearcă</string>
+    <!-- Item in context menu. -->
+    <string name="downloader_delete_map">Șterge harta</string>
+    <!-- Item in context menu. -->
+    <string name="downloader_update_map">Actualizează harta</string>
+    <!-- Preference title -->
+    <string name="google_play_services">Servicii de localizare Google Play</string>
+    <!-- Preference text -->
+    <string name="pref_use_google_play">Determinați rapid locația dvs. aproximativă prin Bluetooth, WiFi sau rețea mobilă</string>
+    <!-- Text for routing error dialog -->
+    <string name="routing_not_enough_space">Spațiu insuficient</string>
+    <!-- location service disabled -->
+    <string name="enable_location_services">Activează serviciile de localizare</string>
+    <string name="save">Salvează</string>
+    <string name="create">creează</string>
+    <!-- Settings «Map» category: «Appearance» title -->
+    <string name="pref_appearance_title">Aspect</string>
+    <!-- Settings "Appearance" category: "Light" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_light">Luminos</string>
+    <!-- Settings "Appearance" category: "Dark" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_dark">Întunecat</string>
+    <!-- Settings "Appearance" category: "Scheduled" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_scheduled">Deschis de la răsărit până la apus</string>
+    <!-- Tex label above the Donate button -->
+    <string name="donate_description">Oferiți hărți gratuite fără reclame pentru milioane de utilizatori!</string>
+
+    <!-- SECTION: Routing dialogs strings -->
+    <string name="dialog_routing_disclaimer_title">Când parcurgi traseul, ai în vedere următoarele:</string>
+    <string name="dialog_routing_disclaimer_priority">— Condițiile de drum, legile și semnele rutiere sunt mai importante decât indicațiile navigatorului;</string>
+    <string name="dialog_routing_disclaimer_precision">— Harta poate conține greșeli, iar traseul sugerat pentru a ajunge la destinație nu e întotdeauna cel mai bun;</string>
+    <string name="dialog_routing_disclaimer_recommendations">— Traseele sugerate sunt doar niște recomandări;</string>
+    <string name="dialog_routing_disclaimer_borders">— Ai grijă în zonele de graniță: traseele create de aplicația noastră pot trece granița prin locuri nepermise;</string>
+    <string name="dialog_routing_disclaimer_beware">Fii vigilent și condu în siguranță!</string>
+    <string name="dialog_routing_location_turn_wifi">Verifică semnalul GPS. Pentru a îmbunătăți precizia localizării, activează Wi-Fi.</string>
+    <string name="dialog_routing_system_error">Eroare de sistem</string>
+    <string name="not_now">Nu acum</string>
+
+    <!-- SECTION: Strings for downloading map from search -->
+    <string name="search_without_internet_advertisement">Pentru a putea începe căutarea și crearea unor trasee, descarcă harta. După aceasta nu vei mai avea nevoie de conexiune la internet.</string>
+    <string name="search_select_map">Alege harta</string>
+    <!-- «Show» context menu -->
+    <string name="show">Arată</string>
+    <!-- «Hide» context menu -->
+    <string name="hide">Ascunde</string>
+    <string name="categories">Categorii</string>
+    <string name="history">Cronologie</string>
+    <string name="search_not_found">Nu s-a găsit nimic.</string>
+    <!-- The message when user did not find anything in the search. -->
+    <string name="search_not_found_query">Descărcați regiunea în care căutați sau încercați să adăugați numele unei localități din apropiere.</string>
+    <string name="search_history_title">Istoricul căutărilor</string>
+    <!-- Tracks are recorded or imported GPS paths. -->
+    <string name="bookmarks_backup_title">Backup pentru locurile preferate și trasee</string>
+    <!-- Tracks are recorded or imported GPS paths. -->
+    <string name="bookmarks_backup_description">Locurile preferate și traseele pot fi incluse în backupurile de sistem Android, dacă backupul este activat pe acest dispozitiv și nu depășesc limita sa de dimensiune.</string>
+    <string name="search_history_text">Arată căutările recente.</string>
+    <string name="clear_search">Șterge istoricul căutărilor</string>
+    <!-- Place Page link to Wikipedia article (if map object has it). -->
+    <string name="read_in_wikipedia">Wikipedia</string>
+    <!-- Source attribution for Wikipedia articles displayed in the place description screen. -->
+    <string name="article_from_wikipedia">Articol de pe wikipedia.org</string>
+    <!-- Place Page link to Wikimedia Commons. -->
+    <string name="wikimedia_commons">Wikimedia Commons</string>
+    <string name="p2p_your_location">Poziția ta</string>
+    <string name="p2p_start">Pornește</string>
+    <string name="p2p_from_here">De la</string>
+    <string name="p2p_to_here">La</string>
+    <string name="p2p_only_from_current">Navigația este disponibilă doar având ca punct de plecare poziția ta actuală.</string>
+    <string name="p2p_reroute_from_current">Vrei să planifici un traseu din poziția ta actuală?</string>
+    <!-- Edit open hours/set time and minutes dialog -->
+    <string name="next_button">Următorul</string>
+    <!-- Tab title in the Edit Opening Hours time picker -->
+    <string name="editor_time_from">De la</string>
+    <!-- Tab title in the Edit Opening Hours time picker -->
+    <string name="editor_time_to">La</string>
+    <string name="editor_time_add">Adaugă planificare</string>
+    <string name="editor_time_delete">Elimină planificarea</string>
+    <!-- Text for allday switch. -->
+    <string name="editor_time_allday">Toată ziua (24 ore)</string>
+    <string name="editor_time_open">Deschis</string>
+    <string name="editor_time_close">Închis</string>
+    <string name="editor_time_add_closed">Adaugă ore de închidere</string>
+    <string name="editor_time_title">Ore de deschidere</string>
+    <string name="editor_time_advanced">Mod Avansat</string>
+    <string name="editor_time_simple">Mod simplu</string>
+    <string name="editor_hours_closed">Ore de închidere</string>
+    <string name="editor_example_values">Exemple</string>
+    <string name="editor_correct_mistake">Corectare greșeală</string>
+    <string name="editor_add_select_location">Selectați locația</string>
+    <string name="editor_report_problem_send_button">Trimite</string>
+    <string name="autodownload">Descărcare automată</string>
+    <!-- Place Page opening hours text -->
+    <string name="daily">Zilnic</string>
+    <string name="twentyfour_seven">24/7</string>
+    <string name="day_off_today">Închis astăzi</string>
+    <string name="day_off">Închis</string>
+    <string name="midnight">Miezul nopții</string>
+    <string name="noon">Amiază</string>
+    <string name="opens_in">Deschide în %s</string>
+    <string name="closes_in">Închide în %s</string>
+    <string name="closed">Închis</string>
+    <string name="edit_opening_hours">Modifică orele de funcționare</string>
+    <string name="no_osm_account">Nu ai un cont OpenStreetMap?</string>
+    <string name="register_at_openstreetmap">Înscrie-te</string>
+    <string name="login">Autentificare</string>
+    <!-- Status message indicating that user did not login to OSM profile yet. -->
+    <string name="not_signed_in">Neautentificat</string>
+    <string name="login_osm">Conectați-vă la OpenStreetMap</string>
+    <string name="password">Parola</string>
+    <string name="forgot_password">Ai uitat parola?</string>
+    <string name="logout">Deconectare</string>
+    <string name="edit_place">Modifică locul</string>
+    <string name="add_language">Adaugă o limbă</string>
+    <string name="street">Stradă</string>
+    <!-- Editable House Number text field (in address block). -->
+    <string name="house_number">Număr</string>
+    <string name="details">Detalii</string>
+    <string name="social_media">Rețele sociale</string>
+    <string name="building">Clădire</string>
+    <!-- Text field to enter non-existing street name, below list of known streets around -->
+    <string name="add_street">Adaugă o stradă</string>
+    <!-- Error to display when a new street name is not entered in the New street dialog -->
+    <string name="empty_street_name_error">Introdu numele străzii</string>
+    <string name="choose_language">Alege o limbă</string>
+    <string name="choose_street">Alege o stradă</string>
+    <string name="cuisine">Bucătărie</string>
+    <string name="select_cuisine">Alege bucătăria</string>
+    <!-- login text field -->
+    <string name="email_or_username">E-mail sau nume de utilizator</string>
+    <!-- Building level -->
+    <string name="level_value_generic">Nivel: %s</string>
+    <string name="downloader_delete_map_dialog">Toate modificările aduse hărții vor fi șterse împreună cu harta.</string>
+    <string name="downloader_update_maps">Actualizează hărțile</string>
+    <string name="downloader_search_field_hint">Caută harta</string>
+    <string name="common_check_internet_connection_dialog">Verifică dacă dispozitivul tău este conectat la internet.</string>
+    <string name="downloader_no_space_title">Spațiu insuficient</string>
+    <!-- Message shown when there is not enough space to download maps -->
+    <string name="downloader_no_space_message">Șterge datele care nu sunt necesare</string>
+    <string name="editor_profile_changes">Modificări confirmate</string>
+    <string name="editor_focus_map_on_location">Trageți harta pentru a plasa crucea acolo unde vreți să adăugați un loc sau o afacere.</string>
+    <string name="editor_edit_place_title">Modifică</string>
+    <string name="editor_add_place_title">Adaugă</string>
+    <string name="editor_edit_place_name_hint">Numele locului</string>
+    <!-- The second part of the editor_edit_place_name_hint to explain that name should be entered in a local language, see https://wiki.openstreetmap.org/wiki/Key:name -->
+    <string name="editor_default_language_hint">Așa cum este scris în limba locală</string>
+    <string name="editor_edit_place_category_title">Categorie</string>
+    <string name="placepage_add_business_button">Adaugă o firmă</string>
+    <string name="message_invalid_feature_position">Niciun obiect nu poate fi poziționat aici</string>
+    <!-- Text in About and OSM Login screens. First %@ is replaced by a local, human readable date. -->
+    <string name="osm_presentation">Date OpenStreetMap create de comunitate la data de %s. Aflați mai multe despre cum să editați și să actualizați harta la OpenStreetMap.org</string>
+    <!-- OSM explanation on Android login screen -->
+    <string name="login_osm_presentation">OpenStreetMap.org (OSM) este un proiect comunitar pentru construirea unei hărți libere și deschise. Este principala sursă de date cartografice în Organic Maps și funcționează similar cu Wikipedia. Puteți adăuga sau edita locuri, iar acestea devin disponibile pentru milioane de utilizatori din întreaga lume.\nAlăturați-vă comunității și ajutați la crearea unei hărți mai bune pentru toată lumea!</string>
+    <string name="login_to_make_edits_visible">Creați un cont OpenStreetMap sau conectați-vă pentru a vă publica edițiile de hartă în întreaga lume.</string>
+    <!-- Downloaded 10 **of** 20 <- it is that "of" -->
+    <string name="downloader_of">%1$d din %2$d</string>
+    <string name="download_over_mobile_header">Vrei să descarci prin rețeaua de telefonie mobilă?</string>
+    <string name="download_over_mobile_message">Aceasta poate fi destul de costisitoare în cazul unor abonamente sau în roaming.</string>
+    <string name="error_enter_correct_house_number">Introdu un număr corect</string>
+    <string name="editor_storey_number">Număr de etaje (maximum %d)</string>
+    <!-- Error message in Editor when a user tries to set the number of floors for a building higher than %d floors -->
+    <string name="error_enter_correct_storey_number">Numărul de etaje nu trebuie să depășească %d</string>
+    <string name="editor_zip_code">Cod poștal</string>
+    <string name="error_enter_correct_zip_code">Introdu codul poștal corect</string>
+    <!-- Title for OSM note section in the editor -->
+    <string name="editor_other_info">Notă pentru voluntarii OpenStreetMap (opțional)</string>
+    <!-- Hint of the input field in the OSM note section of the editor -->
+    <string name="editor_note_hint">Descrieți erorile de pe hartă sau lucrurile care nu pot fi editate cu Organic Maps</string>
+    <!-- Information about OSM at the top of the editing page -->
+    <string name="editor_about_osm">Edițiile dvs. sunt încărcate în baza de date publică <a href="https://wiki.openstreetmap.org/wiki/About_OpenStreetMap">OpenStreetMap</a>. Vă rugăm să nu adăugați informații personale sau protejate prin drepturi de autor.</string>
+    <string name="editor_more_about_osm">Mai multe despre OpenStreetMap</string>
+    <string name="editor_osm_history">Istoricul dvs. de editare</string>
+    <string name="editor_osm_notes">Note privind datele hărții dvs.</string>
+    <string name="editor_operator">Operator</string>
+    <!-- To indicate the operator of ATMs, bicycle rentals, electric vehicle charging stations… -->
+    <string name="operator">Operator: %s</string>
+    <string name="editor_category_unsuitable_title">Nu găsiți o categorie potrivită?</string>
+    <string name="editor_category_unsuitable_text">Organic Maps permite adăugarea doar a unor categorii de puncte simple, ceea ce înseamnă că nu există orașe, drumuri, lacuri, contururi de clădiri, etc. Vă rugăm să adăugați astfel de categorii direct la <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Consultați <a href="https://organicmaps.app/faq/editing/advanced-map-editing">ghidul nostru</a> pentru instrucțiuni detaliate pas cu pas.</string>
+    <string name="downloader_no_downloaded_maps_title">Nu ai descărcat nicio hartă</string>
+    <string name="downloader_no_downloaded_maps_message">Descarcă hărți pentru a căuta un loc și a naviga fără conectare la internet.</string>
+    <string name="current_location_unknown_error_title">Poziția actuală este necunoscută.</string>
+    <!-- abbreviation for kilometers per hour -->
+    <string name="kilometers_per_hour">km/h</string>
+    <!-- Short label for miles per hour (1 mile = 1609.344 m), placed after a number; e.g. mph or mi/h -->
+    <string name="miles_per_hour">mph</string>
+    <!-- Short label for hours (time unit), placed after a number -->
+    <string name="hour">h</string>
+    <!-- Short label for minutes (time unit), placed after a number -->
+    <string name="minute">min</string>
+    <!-- Short label for days (time unit), placed after a number -->
+    <string name="day">z</string>
+    <!-- Short label for seconds (time unit), placed after a number -->
+    <string name="second">s</string>
+    <string name="placepage_more_button">Mai mult</string>
+    <!-- Toolbar title of the Edit Bookmark screen. -->
+    <string name="placepage_edit_bookmark_button">Modifică locul preferat</string>
+    <string name="placepage_personal_notes_hint">Însemnări personale (text sau html)</string>
+    <string name="editor_comment_hint">Comentariu…</string>
+    <string name="editor_reset_edits_message">Ștergi toate modificările locale?</string>
+    <string name="editor_reset_edits_button">Șterge</string>
+    <string name="editor_remove_place_message">Elimini locul adăugat?</string>
+    <string name="editor_remove_place_button">Elimină</string>
+    <string name="editor_place_doesnt_exist">Locul nu există</string>
+    <!-- Error message for "Place doesn't exist" dialog when comment is empty -->
+    <string name="delete_place_empty_comment_error">Indică motivul pentru care ai eliminat locul</string>
+    <!-- Phone number error message -->
+    <string name="error_enter_correct_phone">Introdu un număr de telefon corect</string>
+    <string name="error_enter_correct_web">Introdu o adresă web corectă</string>
+    <string name="error_enter_correct_email">Introdu un e-mail valabil</string>
+    <string name="error_enter_correct_facebook_page">Introdu o adresă web, un cont sau un nume de pagină Facebook valabil</string>
+    <string name="error_enter_correct_instagram_page">Introdu o adresă web sau un nume de cont Instagram valabil</string>
+    <string name="error_enter_correct_twitter_page">Introdu o adresă web sau un nume de utilizator Twitter valabil</string>
+    <string name="error_enter_correct_vk_page">Introdu o adresă web sau un nume de cont VK valabil</string>
+    <string name="error_enter_correct_line_page">Introdu o adresă web LINE valabilă sau un ID LINE</string>
+    <string name="placepage_add_place_button">Adaugă un loc pe OpenStreetMap</string>
+    <string name="osm_note_hint">Sau, alternativ, lăsați o notă comunității OpenStreetMap, astfel încât altcineva să poată adăuga sau repara un loc aici.</string>
+    <string name="osm_note_toast">Nota va fi trimisă la OpenStreetMap</string>
+    <!-- Displayed when saving some edits to the map to warn against publishing personal data -->
+    <string name="editor_share_to_all_dialog_title">Vrei să-l trimiți tuturor utilizatorilor?</string>
+    <!-- Dialog before publishing the modifications to the public map. -->
+    <string name="editor_share_to_all_dialog_message_1">Asigură-te că nu ai introdus niciun fel de date personale.</string>
+    <string name="editor_share_to_all_dialog_message_2">Editorii OpenStreetMap vor verifica modificările și vor lua legătura cu dvs. dacă au întrebări.</string>
+    <string name="navigation_stop_button">Oprește</string>
+    <!-- Shown while a track is being recorded: the start toast, the notification title and the home screen widget status. -->
+    <string name="track_recording">Înregistrarea traseului</string>
+    <!-- For the first routing -->
+    <string name="accept">Acceptă</string>
+    <!-- For the first routing -->
+    <string name="decline">Refuză</string>
+    <string name="mobile_data_dialog">Folosești internetul mobil pentru a vedea informații detaliate?</string>
+    <string name="mobile_data_option_always">Folosește mereu</string>
+    <string name="mobile_data_option_today">Doar astăzi</string>
+    <string name="mobile_data_option_not_today">Nu folosi astăzi</string>
+    <string name="mobile_data">Internet mobil</string>
+    <!-- NOTE to translators: please synchronize your translation with the English one. -->
+    <string name="mobile_data_description">Internetul mobil este necesar pentru a afișa informații detaliate despre locuri generale și cele preferate.</string>
+    <string name="mobile_data_option_never">Nu utiliza niciodată</string>
+    <string name="mobile_data_option_ask">Întreabă întotdeauna</string>
+    <string name="big_font">Mărește dimensiunea literelor pe hartă</string>
+    <string name="enable_logging">Activează jurnalizarea</string>
+    <!-- Settings: "Send general feedback" button -->
+    <string name="feedback_general">Părere generală</string>
+    <string name="prefs_languages_information">Pentru instrucțiuni vocale utilizăm sistemul TTS. Multe dispozitive Android folosesc Google TTS. Poți descărca sau actualiza aplicația din Google Play</string>
+    <string name="prefs_languages_information_off">Pentru unele limbi trebuie să instalezi alt sintetizator de voce sau un pachet lingvistic suplimentar din Magazinul de aplicații (Google Play, Galaxy Store, App Gallery, FDroid).\nDeschide setările dispozitivului → Limbă → Transformare text în vorbire → Motor preferat.\nAici poți alege motorul de transformare a textului în vorbire și poți descărca o limbă pentru utilizare fără internet.</string>
+    <string name="prefs_languages_information_off_link">Consultă acest ghid pentru informații suplimentare.</string>
+    <string name="transliteration_title">Transcrie în alfabet latin</string>
+    <string name="learn_more">Mai multe</string>
+    <string name="placepage_remove_stop">Scoateți opritorul</string>
+    <!-- Keep it short: route planner button below the destination, PlacePage button, search field hint and full-screen map point picker title shown while choosing another destination. The picked place becomes the new destination, the previous one becomes a stop. -->
+    <string name="route_add_destination">Adaugă destinație</string>
+    <!-- Keep it short: PlacePage button, search field hint and full-screen map point picker title shown while choosing a new intermediate stop of a route. -->
+    <string name="placepage_add_stop">Adaugă oprire</string>
+    <string name="drag_to_reorder">Reordonare</string>
+    <!-- Alert to ask user relogin to OpenStreetMap with OAuth2 flow after OAuth1 authentication is deprecated. -->
+    <string name="alert_reauth_message">Vă rugăm să vă conectați la OpenStreetMap pentru a încărca automat toate modificările aduse hărții. Aflați mai multe <a href="https://github.com/organicmaps/organicmaps/issues/6144">aici</a>.</string>
+    <string name="dialog_error_storage_title">Problemă de acces la spațiul de stocare</string>
+    <string name="dialog_error_storage_message">Spațiul de stocare extern nu este disponibil. Probabil cardul SD nu este introdus, este deteriorat sau sistemul de fișiere este doar pentru citire. Verifică sau contactează-ne la support\@organicmaps.app</string>
+    <string name="setting_emulate_bad_storage">Simulare arhivă deteriorată</string>
+    <string name="error_enter_correct_name">Introdu un nume corect</string>
+    <string name="bookmark_lists">Liste</string>
+    <!-- Do not display all bookmark lists on the map -->
+    <string name="bookmark_lists_hide_all">Ascunde tot</string>
+    <string name="bookmark_lists_show_all">Arată tot</string>
+    <plurals name="bookmarks_places">
+        <item quantity="one">%d preferat</item>
+        <item quantity="other">%d preferate</item>
+    </plurals>
+    <string name="bookmarks_create_new_group">Creează o listă nouă</string>
+    <!-- Bookmark categories screen, button that opens folder selection dialog to import KML/KMZ/GPX/KMB files -->
+    <string name="bookmarks_import">Importați marcaje și piese</string>
+    <string name="bookmarks_error_message_share_general">Nu poate fi trimis din cauza unei erori a aplicației</string>
+    <string name="bookmarks_error_title_share_empty">Eroare de trimitere</string>
+    <string name="bookmarks_error_message_share_empty">Nu poate fi trimisă o listă goală</string>
+    <string name="bookmarks_error_title_empty_list_name">Numele listei nu poate fi gol</string>
+    <string name="bookmarks_error_message_empty_list_name">Introdu numele listei</string>
+    <string name="bookmarks_new_list_hint">Listă nouă</string>
+    <string name="bookmarks_error_title_list_name_already_taken">Acest nume este deja folosit</string>
+    <string name="bookmarks_error_message_list_name_already_taken">Alege un alt nume</string>
+    <string name="please_wait">Așteaptă…</string>
+    <!-- Placeholder for phone input in editor UI -->
+    <string name="phone_number">Număr de telefon</string>
+    <string name="profile">Profil OpenStreetMap</string>
+    <plurals name="bookmarks_detect_message">
+        <item quantity="one">A fost găsit %d fișier. Îl vei vedea după conversiune.</item>
+        <item quantity="other">Au fost găsite %d fișiere. Le vei vedea după conversiune.</item>
+    </plurals>
+    <string name="restore">Restabilește</string>
+    <!-- Number of imported polygon areas (zones or regions) saved in a bookmark list, not their surface size. -->
+    <plurals name="areas">
+        <item quantity="one">%d zonă</item>
+        <item quantity="few">%d zone</item>
+        <item quantity="other">%d de zone</item>
+    </plurals>
+    <plurals name="tracks">
+        <item quantity="one">%d traseu</item>
+        <item quantity="other">%d trasee</item>
+    </plurals>
+    <!-- Settings privacy group in settings screen -->
+    <string name="privacy">Intimitate</string>
+    <string name="privacy_policy">Confidențialitate</string>
+    <string name="terms_of_use">Termeni de utilizare</string>
+    <string name="button_layer_traffic">Trafic</string>
+    <!-- Hiking routes layer name in the Styles and Layers dialog -->
+    <string name="button_layer_hiking">Drumeții</string>
+    <!-- Cycling routes layer name in the Styles and Layers dialog -->
+    <string name="button_layer_cycling">Ciclism</string>
+    <!-- Map layers menu: toggle button for the satellite imagery layer -->
+    <string name="button_layer_satellite">Satelit</string>
+    <!-- Subway map layer button; also the spoken name of the subway (metro, underground) transport type, read by screen readers before a line number on transit line badges. -->
+    <string name="button_layer_subway">Metrou</string>
+    <string name="layers_title">Stiluri și straturi de hartă</string>
+    <string name="bookmarks_empty_list_title">Lista este goală</string>
+    <string name="bookmarks_empty_list_message">Pentru a adăuga un loc preferat, ține apăsat un loc pe hartă și după aceea atinge simbolul în formă de stea</string>
+    <!-- Button to change the color of all bookmarks in the current list -->
+    <string name="change_all_bookmarks_color">Schimbă culoarea tuturor marcajelor</string>
+    <!-- Button to change the color of all tracks in the current list -->
+    <string name="change_all_tracks_color">Schimbă culoarea tuturor traseelor</string>
+    <string name="category_desc_more">…mai mult</string>
+    <!-- Menu title for exporting a file in the default KMZ format -->
+    <string name="export_file">Export KMZ</string>
+    <!-- Menu title for exporting a file in GPX format -->
+    <string name="export_file_gpx">Exportați GPX</string>
+    <!-- Menu title for exporting a file in GeoJSON format -->
+    <string name="export_file_geojson">Export GeoJSON</string>
+    <string name="delete_list">Șterge lista</string>
+    <string name="speedcams_alert_title">Radare</string>
+    <string name="place_description_title">Descrierea locului</string>
+    <!-- this text will be shown in application notification preferences opposite checkbox which enable/disable downloader notifications. Devices on Android 8+ are affected. -->
+    <string name="notification_channel_downloader">Descărcarea hărților</string>
+    <!-- "Speed cameras" settings menu option (should be short! no more than 47-50 chars) to warn a driver if there is a risk of exceeding the speed limit -->
+    <string name="pref_tts_speedcams_auto">Avertizează la depășirea limitei de viteză</string>
+    <!-- Speed camera settings menu option - Always warn (about speedcams) -->
+    <string name="pref_tts_speedcams_always">Avertizează mereu</string>
+    <!-- Speed camera settings menu option - Never warn (about speedcams) -->
+    <string name="pref_tts_speedcams_never">Nu avertiza niciodată</string>
+    <string name="power_managment_title">Economisire a energiei</string>
+    <string name="power_managment_description">Dacă este pornit modul de economisire a energiei, aplicația va deconecta funcțiile care consumă multă energie în dependență de nivelul de încărcare a bateriei.</string>
+    <string name="power_managment_setting_never">Niciodată</string>
+    <string name="power_managment_setting_auto">Automat</string>
+    <string name="power_managment_setting_manual_max">Economisire maximă a energiei</string>
+    <!-- Settings/Bookmark Text Placement -->
+    <string name="bookmarks_text_placement_title">Nume de marcaje pe hartă</string>
+    <string name="bookmarks_text_placement_description">Dacă există prea multe marcaje, afișarea numelor acestora pe hartă poate încetini aplicația.</string>
+    <string name="show_to_the_right">Afișează în partea dreaptă</string>
+    <string name="show_at_the_bottom">Afișează în partea de jos</string>
+    <string name="enable_logging_warning_message">Opțiunea activează jurnalizarea în scopuri de diagnosticare. Aceasta poate fi utilă echipei noastre pentru a rezolva problemele cu aplicația. Activează temporar această opțiune pentru a înregistra și a ne trimite jurnale detaliate despre problema ta.</string>
+    <!-- Driving profile in routing options settings. -->
+    <string name="routing_options_driving">Cu mașina</string>
+    <!-- Cycling profile in routing options settings. -->
+    <string name="routing_options_cycling">Cu bicicleta</string>
+    <!-- Walking profile in routing options settings; also the label of a walking leg in transit route details. -->
+    <string name="routing_options_walking">Pe jos</string>
+    <!-- Section heading for routing settings shared by every routing mode. -->
+    <string name="routing_options_all_modes">Toate modurile de deplasare</string>
+    <string name="driving_options_title">Opțiuni de ocolire</string>
+    <!-- Routing setting that automatically reorders intermediate stops -->
+    <string name="route_optimization">Optimizarea traseului</string>
+    <!-- Explains that route optimization automatically reorders intermediate stops -->
+    <string name="route_optimization_description">Reordonează automat opririle intermediare pentru a crea un traseu mai eficient.</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_tolls">Evitați drumurile cu taxă</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_unpaved">Evită drumurile neasfaltate</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_ferry">Evită trecerile cu bac</string>
+    <!-- Walking routing option to avoid paths mapped as difficult, expert, or hard to see. -->
+    <string name="avoid_difficult_trails">Evită traseele dificile</string>
+    <!-- Routing option to avoid stairs on walking and cycling routes -->
+    <string name="avoid_steps">Evită scările</string>
+    <string name="avoid_motorways">Evitați autostrăzile</string>
+    <string name="unable_to_calc_alert_title">Nu poate fi creat un traseu</string>
+    <string name="unable_to_calc_alert_subtitle">Din păcate, nu putem elabora un traseu cu opțiunile alese. Modifică-le și încearcă din nou.</string>
+    <string name="toll_road">Drum cu plată</string>
+    <string name="unpaved_road">Drum neasfaltat</string>
+    <string name="ferry_crossing">Trecere cu bac</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_steps">Scări</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_gate">Poartă</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_lift_gate">Barieră cu braț</string>
+    <!-- A generic "Yes" button in dialogs -->
+    <string name="yes">Da</string>
+    <!-- A generic "No" button in dialogs -->
+    <string name="no">Nu</string>
+    <!-- E.g. "WiFi:Yes" -->
+    <string name="yes_available">Da</string>
+    <!-- E.g. "WiFi:No" -->
+    <string name="no_available">Nu</string>
+    <!-- To indicate the capacity of car parkings, bicycle parkings, electric vehicle charging stations… -->
+    <string name="capacity">Capacitate: %s</string>
+    <!-- To indicate the network of ATMs, bicycle rentals, electric vehicle charging stations… -->
+    <string name="network">Rețea: %s</string>
+    <string name="trip_finished">Ai ajuns!</string>
+    <string name="ok">Bine</string>
+    <!-- max. 10 symbols, both iOS and Android -->
+    <string name="sort">Sortare…</string>
+    <!-- Android, title, max 20-22 symbols -->
+    <string name="sort_bookmarks">Sortează preferatele</string>
+    <!-- Android -->
+    <string name="by_default">Prestabilit</string>
+    <!-- Android -->
+    <string name="by_type">După tip</string>
+    <!-- Android -->
+    <string name="by_distance">După distanță</string>
+    <!-- Android -->
+    <string name="by_date">După dată</string>
+    <!-- Android -->
+    <string name="by_name">După nume</string>
+    <string name="week_ago_sorttype">Acum o săptămână</string>
+    <string name="month_ago_sorttype">Acum o lună</string>
+    <string name="moremonth_ago_sorttype">Acum mai mult de o lună</string>
+    <string name="moreyear_ago_sorttype">Cu mai mult de un an în urmă</string>
+    <string name="near_me_sorttype">Lângă mine</string>
+    <string name="others_sorttype">Altele</string>
+    <!-- Failed planning route message in navigation view -->
+    <string name="routing_planning_error">Planificarea traseului a eșuat</string>
+    <!-- Place Page opening hours text -->
+    <string name="closed_now">Închis acum</string>
+    <string name="opens_tomorrow_at">Deschide mâine la %s</string>
+    <string name="opens_dayoftheweek_at">Deschide %1$s la %2$s</string>
+    <string name="opens_at">Deschide la %s</string>
+    <string name="closes_at">Închide la %s</string>
+    <string name="editor_add_select_category_all_subtitle">Toate categoriile</string>
+    <string name="placepage_replace_stop">Înlocuiți oprirea</string>
+
+    <!-- SECTION: Bookmark types used for sorting -->
+    <string name="food_places">Mâncare</string>
+    <string name="tourist_places">Obiective turistice</string>
+    <string name="museums">Muzee</string>
+    <string name="parks">Parcuri</string>
+    <string name="swim_places">Înot</string>
+    <string name="mountains">Munți</string>
+    <string name="animals">Animale</string>
+    <string name="hotels">Hoteluri</string>
+    <string name="buildings">Clădiri</string>
+    <string name="money">Bani</string>
+    <string name="shops">Magazine</string>
+    <string name="parkings">Parcări</string>
+    <string name="fuel_places">Benzinării</string>
+    <string name="medicine">Farmacii</string>
+    <string name="search_in_the_list">Caută în listă</string>
+    <string name="religious_places">Locuri sfinte</string>
+    <!-- Button that starts multi-selection in a bookmark list. -->
+    <string name="select">Selectează</string>
+    <!-- Action that selects every bookmark and track in a bookmark list. -->
+    <string name="select_all">Selectează tot</string>
+    <!-- Action that clears the multi-selection in a bookmark list. -->
+    <string name="deselect_all">Deselectează tot</string>
+    <string name="select_list">Alege lista</string>
+    <!-- Layers menu: label of the 3D terrain layer button -->
+    <string name="button_layer_terrain">Relief 3D</string>
+    <string name="isolines_location_error_dialog">Actualizați această regiune pentru a vedea curbele de nivel</string>
+    <string name="elevation_profile_ascent">Urcare</string>
+    <string name="elevation_profile_descent">Coborâre</string>
+    <string name="elevation_profile_min_elevation">Min. altitudine</string>
+    <string name="elevation_profile_max_elevation">Max. altitudine</string>
+    <string name="elevation_profile_difficulty">Dificultate</string>
+    <string name="isolines_toast_zooms_1_10">Mărește harta pentru a vedea izoliniile</string>
+    <string name="downloader_loading_ios">Se descarcă</string>
+    <string name="download_map_title">Descarcă harta lumii</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disk_error">Imposibilitatea de a crea foldere și de a muta fișiere pe memoria internă a dispozitivului sau pe cardul sd</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disk_error_title">Eroare de disc</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="connection_failure">Eroare de conectare</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disconnect_usb_cable_title">Deconectează cablul USB</string>
+    <string name="enable_keep_screen_on">Păstrați ecranul pornit</string>
+    <!-- Description in preferences -->
+    <string name="enable_keep_screen_on_description">Atunci când este activat, ecranul va fi întotdeauna aprins la afișarea hărții.</string>
+    <!-- A preference title; keep short! -->
+    <string name="enable_show_on_lock_screen">Arată pe ecranul de blocare</string>
+    <!-- Description in preferences -->
+    <string name="enable_show_on_lock_screen_description">Când este activată, nu trebuie să deblochezi telefonul de fiecare dată când aplicația este în funcțiune.</string>
+    <!-- Current language of the map! -->
+    <string name="change_map_locale">Limbă hartă</string>
+    <!-- OpenStreetMap text on splash screen -->
+    <string name="splash_subtitle">Date cartografice din OpenStreetMap</string>
+    <!-- A number of bookmarks and a number of tracks, separated by comma, like: 1 bookmark, 5 tracks -->
+    <string name="comma_separated_pair">%1$s, %2$s</string>
+    <!-- App Tip #00 -->
+    <string name="app_tip_00">Vă mulțumim că utilizați hărțile create de comunitatea noastră!</string>
+    <!-- App tip #01 -->
+    <string name="app_tip_01">Cu donațiile și sprijinul dumneavoastră, putem crea cele mai bune hărți din lume!</string>
+    <!-- App tip #02 -->
+    <string name="app_tip_02">Îți place aplicația noastră? Vă rugăm să donați pentru a sprijini dezvoltarea! Nu-ți place încă? Vă rugăm să ne anunțați și vom remedia!</string>
+    <!-- App tip #03 -->
+    <string name="app_tip_03">Dacă cunoașteți un dezvoltator de software, îi puteți cere să implementeze o caracteristică de care aveți nevoie.</string>
+    <!-- App tip #04 -->
+    <string name="app_tip_04">Atingeți oriunde pe hartă pentru a selecta orice. Atingeți lung pentru a ascunde și a reda interfața.</string>
+    <!-- App tip #05 -->
+    <string name="app_tip_05">Știți că vă puteți selecta locația curentă pe hartă?</string>
+    <!-- App tip #06 -->
+    <string name="app_tip_06">Puteți ajuta la traducerea aplicației noastre în limba dvs.</string>
+    <!-- App tip #07 -->
+    <string name="app_tip_07">Aplicația noastră este dezvoltată de câțiva entuziaști și de comunitate.</string>
+    <!-- App tip #08 -->
+    <string name="app_tip_08">Puteți remedia și îmbunătăți cu ușurință datele hărții.</string>
+    <!-- App tip #09 -->
+    <string name="app_tip_09">Scopul nostru principal este să construim hărți rapide, axate pe confidențialitate și ușor de utilizat, care să vă placă.</string>
+    <!-- Text on the Android Auto or CarPlay placeholder screen that maps are displayed on the phone screen -->
+    <string name="car_used_on_the_phone_screen">Acum utilizați Organic Maps pe ecranul telefonului</string>
+    <!-- Text on the phone placeholder screen that maps are displayed on the car screen -->
+    <string name="car_used_on_the_car_screen">Acum utilizați Organic Maps pe ecranul mașinii</string>
+    <!-- Displayed on the phone screen. Android Auto connected -->
+    <string name="aa_connected_title">Sunteți conectat la Android Auto</string>
+    <!-- Displayed on the phone screen. Button to display maps on the phone screen instead of a car -->
+    <string name="car_continue_on_the_phone">Continuați în telefon</string>
+    <!-- Displayed on the Android Auto or CarPlay screen. Button to display maps on the car screen instead of a phone. Must be no more than 18 symbols! -->
+    <string name="car_continue_in_the_car">La ecranul mașinii</string>
+    <!-- Ask user to grant location permissions -->
+    <string name="aa_location_permissions_request">Organic Maps are nevoie de acces la locație. Când este sigur, verificați notificarea de pe telefon.</string>
+    <!-- Notification title for permission request from AA. -->
+    <string name="aa_request_permission_notification">Această aplicație are nevoie de permisiunea dvs.</string>
+    <!-- Grant Permissions button. -->
+    <string name="aa_grant_permissions">Acordarea de permisiuni</string>
+    <!-- Outdoors/hiking map style (activity) name in the Styles and Layers dialog -->
+    <string name="button_layer_outdoor">Drumeție</string>
+    <!-- Text displayed when a webview or a browser are disabled, and external links can't be opened. -->
+    <string name="browser_not_available">Browserul web nu este disponibil</string>
+    <string name="volume">Volum</string>
+    <!-- Bookmark categories screen, button that opens share dialog to export all bookmarks and tracks -->
+    <string name="bookmarks_export">Exportați toate marcajele și piesele</string>
+    <!-- button in (app) TTS settings, to open the system TTS settings. -->
+    <string name="pref_tts_open_system_settings">Setări ale sistemului de sinteză vocală</string>
+    <!-- toast displayed when pressing the "Speech synthesis system settings" button, and the system settings aren't found. -->
+    <string name="pref_tts_no_system_tts">Nu au fost găsite setările de sinteză vocală, sunteți sigur că dispozitivul dvs. le acceptă?</string>
+    <string name="drive_through">Servire în mașină</string>
+    <string name="clear_the_search">Ștergeți căutarea</string>
+    <!-- Accessibility text for the zoom-in button on the map and visible title for the CarPlay dashboard button. Keep it short. -->
+    <string name="zoom_in">Mărire</string>
+    <!-- Accessibility text for the zoom-out button on the map and visible title for the CarPlay dashboard button. Keep it short. -->
+    <string name="zoom_out">Micșorare</string>
+    <!-- Restaurant or other food place's menu URL field in the Editor -->
+    <string name="website_menu">Legătura de meniu</string>
+    <!-- Button in the Place Page which opens a restaurant or other food place's menu in a browser -->
+    <string name="view_menu">Vezi meniul</string>
+    <!-- To indicate if the place proposed self service… -->
+    <string name="self_service">Autoservire</string>
+    <string name="select_option">Selectați opțiunea</string>
+    <!-- To indicate if restaurant or other place has outdoor seating -->
+    <string name="outdoor_seating">Scaune în aer liber</string>
+    <!-- Disclaimer summary shown when Power Saving Mode is enabled -->
+    <string name="power_save_dialog_summary">Pentru o navigare cât mai precisă, vă recomandăm să dezactivați modul de economisire a energiei în setările pentru baterie ale telefonului.</string>
+    <!-- Title of the one-time Android dialog shown when starting track recording, warning that battery restrictions may interrupt it. -->
+    <string name="background_recording_warning_title">Înregistrarea traseului se poate opri</string>
+    <!-- One-time warning when starting track recording on Android. "Never sleeping apps" is a Samsung setting. The Settings button opens Samsung's list when available, with fallbacks to Android battery optimization settings or general settings. -->
+    <string name="background_recording_warning_message">Pentru a evita întreruperea înregistrării traseului când ecranul este stins, excludeți Organic Maps de la optimizarea bateriei. Pe dispozitivele Samsung, adăugați aplicația la lista „Aplicații care nu intră niciodată în repaus”.</string>
+    <!-- Prompt to start recording a track. -->
+    <string name="start_track_recording">Înregistrați traseul</string>
+    <!-- Prompt for stopping a track recording. -->
+    <string name="stop_track_recording">Opriți înregistrarea traseului</string>
+    <!-- Subtitle of the place page of the track being recorded, and the name and title of the home screen widget. -->
+    <string name="track_recording_title">Înregistrare traseu</string>
+    <!-- Message for the toast when saving the track recording is finished but nothing to save. -->
+    <string name="track_recording_toast_nothing_to_save">Traseul este gol - nu este nimic de salvat</string>
+    <!-- Error message when there are no File Manager apps installed to select a folder when importing Bookmarks and Tracks -->
+    <string name="error_no_file_manager_app">Nu se poate afișa dialogul de selectare a dosarelor deoarece pe dispozitivul dvs. nu este instalată nicio aplicație adecvată. Vă rugăm să instalați o aplicație de gestionare a fișierelor și să încercați din nou</string>
+    <string name="choose_color">Alegeți culoarea</string>
+    <string name="edit_track">Editează traseul</string>
+    <string name="uri_open_location_failed">Nu există nicio aplicație instalată care să poată deschide locația</string>
+    <!-- Setting option to sync the app's theme with the operating system's dark/light mode -->
+    <string name="follow_system">Urmează sistemul</string>
+    <!-- Title of the bottom sheet when sharing the track -->
+    <string name="share_track">Partajează traseul</string>
+    <!-- Title for the dialog when deleting a track with the track name passed in %@ -->
+    <string name="delete_track_dialog_title">Ștergeți %s?</string>
+    <!-- Bookmark list title in multi-selection mode. %d is the number of selected bookmarks and tracks. -->
+    <plurals name="n_items_selected">
+        <item quantity="one">Selectat: %d</item>
+        <item quantity="few">Selectate: %d</item>
+        <item quantity="other">Selectate: %d</item>
+    </plurals>
+    <!-- Title for the dialog when deleting several bookmarks and tracks at once. %d is their number. -->
+    <plurals name="delete_n_items_dialog_title">
+        <item quantity="one">Ștergeți %d element?</item>
+        <item quantity="few">Ștergeți %d elemente?</item>
+        <item quantity="other">Ștergeți %d de elemente?</item>
+    </plurals>
+    <!-- move track or bookmark from the list button text -->
+    <string name="move">Mută</string>
+    <!-- Text for the editing the Track's color button. -->
+    <string name="change_color">Schimbă culoarea</string>
+    <!-- Text for the hiding track. -->
+    <string name="hide_track">Ascundeți traseul</string>
+    <!-- Text for the showing track. -->
+    <string name="show_track">Afișează traseul</string>
+
+    <!-- SECTION: Uncategorized -->
+    <!-- Short label of the user's position marker on the elevation profile chart. Where a bare pronoun would be unnatural or gendered, a location noun ("My location") is preferred. -->
+    <string name="you">Tu</string>
+
+    <!-- SECTION: gps strings -->
+    <!-- Editor section title that shows recently used categories (types of objects) when adding a place on the map -->
+    <string name="editor_add_select_category_recent_subtitle">Folosite recent</string>
+    <!-- Toast message shown when bookmark colors are changed in category settings -->
+    <string name="toast_bookmarks_color_changed">Culoarea marcajelor a fost schimbată</string>
+    <!-- Toast message shown when track colors are changed in category settings -->
+    <string name="toast_tracks_color_changed">Culoarea traseelor a fost schimbată</string>
+    <!-- Tab label for the spectrum color picker mode -->
+    <string name="color_picker_spectrum">Spectru</string>
+    <!-- Tab label for the RGB sliders color picker mode -->
+    <string name="color_picker_sliders">Glisoare</string>
+    <!-- Label for the red channel slider in the color picker -->
+    <string name="color_picker_red">ROȘU</string>
+    <!-- Label for the green channel slider in the color picker -->
+    <string name="color_picker_green">VERDE</string>
+    <!-- Label for the blue channel slider in the color picker -->
+    <string name="color_picker_blue">ALBASTRU</string>
+    <!-- Label for the hex color input field in the color picker -->
+    <string name="color_picker_hex_label">Culoare Hex sRGB #</string>
+    <!-- Tab label for the grid color picker mode -->
+    <string name="color_picker_grid">Grilă</string>
+    <!-- Accessibility label for the voice-search mic button in the search bar -->
+    <string name="voice_search">Căutare vocală</string>
+    <!-- Accessibility label of the icon-only button beside the search field, shown while choosing or replacing a route point; it opens a full-screen map picker with a crosshair -->
+    <string name="choose_on_map">Alege pe hartă</string>
+    <!-- Search field hint and full-screen map point picker title shown while choosing the starting point of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="choose_start_location">Plecare</string>
+    <!-- Search field hint and full-screen map point picker title shown while choosing the destination of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="choose_destination">Destinație</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing the already set starting point of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_start_location">Schimbă plecarea</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing the already set destination of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_destination">Schimbă destinația</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing an already added intermediate stop of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_stop_along_route">Schimbă oprirea</string>
+    <!-- Toast shown when the user tries to add one more intermediate stop to a route that already holds the maximum allowed number -->
+    <string name="routing_max_stops_reached">S-a atins numărul maxim de opriri</string>
+    <!-- Toast shown when saving a planned route as a bookmark track fails -->
+    <string name="routing_save_route_error">Nu s-a putut salva ruta ca traseu</string>
+    <!-- Hint under the title of the full-screen route point picker: a crosshair stays fixed in the centre of the screen while the user moves the map under it -->
+    <string name="choose_point_on_map_hint">Deplasați și măriți/micșorați harta pentru a poziționa crucea</string>
+    <!-- Track recording notification button: stops the recording and saves the recorded track. -->
+    <string name="track_recording_stop_and_save">Oprire și salvare</string>
+    <!-- Track recording home screen widget button: opens the app to save or delete the recorded track. -->
+    <string name="track_recording_finish">Finalizare</string>
+    <!-- Accessibility label for the button that reverses the complete planned route, including intermediate stops. -->
+    <string name="reverse_route">Inversează traseul</string>
+    <!-- Title of the transit route details screen, shown when the user taps the public transport summary tile. -->
+    <string name="transit_details_title">Detalii traseu</string>
+    <!-- Heading for a user-added intermediate point (Add Stop) in the transit details breakdown (%1$d = its order in the route, starting at 1). -->
+    <string name="transit_waypoint_label">Oprire %1$d</string>
+    <!-- Number of stops ridden on a single transit line. -->
+    <plurals name="transit_stops_count">
+        <item quantity="one">%d oprire</item>
+        <item quantity="few">%d opriri</item>
+        <item quantity="other">%d de opriri</item>
+    </plurals>
+    <!-- Spoken name of the bus transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_bus">Autobuz</string>
+    <!-- Spoken name of the train transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_train">Tren</string>
+    <!-- Spoken name of the tram (streetcar) transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_tram">Tramvai</string>
+    <!-- Error message in Editor when a user enters an invalid floor (level) of a place -->
+    <string name="error_enter_correct_level">Introdu un număr de etaj valid</string>
+    <!-- Hint for the floor (level) field in the place editor. In OpenStreetMap the ground floor is level 0, basements are negative -->
+    <string name="editor_level">Etaj (parterul este 0)</string>
+    <!-- Start navigation along the selected track. -->
+    <string name="navigate_track">Navighează</string>
+    <!-- Route planner label for the selected entry point on an unnamed track. -->
+    <string name="navigate_track_entry">Punct selectat</string>
+    <!-- Destination when following a track backwards to the start of a section after a gap. -->
+    <string name="navigate_track_section_start">Începutul segmentului</string>
+    <!-- Destination when following a track forwards to the end of a section before a gap. -->
+    <string name="navigate_track_section_finish">Sfârșitul segmentului</string>
+    <!-- Track start point label. -->
+    <string name="navigate_track_start">Începutul traseului</string>
+    <!-- Track finish point label. -->
+    <string name="navigate_track_finish">Sfârșitul traseului</string>
+    <!-- Error when the selected connected track section has no geometry left in the requested direction. -->
+    <string name="track_no_remaining_geometry">Nu mai există traseu în această direcție. Alege alt punct.</string>
+</resources>

@@ -1,0 +1,12 @@
+• 3D na lupain, lalim ng dagat, linyang kontur (m/ft), taas sa bawat punto
+• OSM: Nobyembre 10
+• I-import at ipakita ang mga lugar sa KML/KMZ/GeoJSON
+• Detalye ng ruta ng pampublikong sasakyan
+• Bagong display ng bilis
+• Widget sa pag-record ng track
+• Taas ng GPS sa itaas ng antas ng dagat
+• Mga arrow at highlight ng track
+• Hiwalay na opsyon sa kotse, bisikleta at paglakad
+• Baliktarin ang ruta pati mga hintuan
+• Inayos ang kontrol sa recording, ETA at mga crash sa Android Auto
+…omaps.org/news

@@ -1,0 +1,45 @@
+Az Organic Maps egy gyors, részletes offline térkép- és GPS navigációs alkalmazás utazáshoz, túrázáshoz és kerékpározáshoz. Tervezzen, importáljon és rögzítsen útvonalakat, és élvezze a zökkenőmentes navigációt anélkül, hogy lemerítené az akkumulátort vagy internetkapcsolatra lenne szüksége. Fedezze fel a helyeket és navigáljon biztonságosan a kültéri kalandjai és utazásai során világszerte. Az alkalmazás korlátlan térképletöltést és kétheti frissítéseket kínál. Az OpenStreetMap alapú, önkéntesek által készített, adatvédelmi szempontokat előtérbe helyező, 100% offline és 100% ingyenes.
+
+OFFLINE: Az alkalmazás 100%-ban offline működik — beleértve a keresést és a navigációt is. Felfedezheti a térképet és navigálhat internetkapcsolat nélkül, megtakarítva a mobiladatot és a roaming költségeket. Háttéradat átvitel nélkül az akkumulátor sokkal tovább bírja.
+
+GYORS: A nagyítás, a keresés és az útvonal-kiszámítás észrevehetően gyorsan működik.
+
+RÉSZLETES ÉS FRISSÍTETT: A térképek gazdagok részletekben, és havonta kétszer frissítik őket a valós világ állapotának tükrözésére. Sok ismert versenytárssal ellentétben tartalmazzák az épületek címkéit, padokat, túraútvonalakat és más hasznos információkat.
+
+ADATVÉDELEM ELŐSZÖR: Nem gyűjtünk adatokat vagy azonosítókat. Ez azt jelenti, hogy nincs adatszivárgás kockázata, és nincsenek zavaró tényezők, mint például reklámok vagy hangos értesítések — csak egy tiszta, privát térképélmény.
+
+FONTOS FUNKCIÓK:
+
+HELYEK FELFEDEZÉSE: Keresés cím, név vagy kategória szerint, fedezze fel a millió POI-t, és tekintse meg a részletes információkat, például nyitvatartási idő, Wikipedia-cikkek, akadálymentesség és egyéb hasznos részletek.
+
+GPS NAVIGÁCIÓ: Élvezze a hangvezérelt, kanyarról-kanyarra navigációt. Hozzon létre gyalogos, túrázó, kerékpáros vagy autós útvonalakat — beleértve városok, országok és több útvonalpont közötti útvonalakat. Keresse meg a legjobb útvonalakat a metró- és ingázási utakhoz. CarPlay támogatott.
+
+TÚRA- ÉS KERÉKPÁROS ÚTVONALAK A VILÁG MINDEN TÁJÁRÓL: Kapcsolja be a speciális térképrétegeket, hogy felfedezze a népszerű túra- és kerékpáros útvonalakat világszerte, mind az OpenStreetMap forrásából. Váltson a rétegek között, hogy színes kerékpár- és MTB útvonalakat, valamint hivatalos túraútvonalakat lásson.
+
+3D DOMBORZAT ÉS MÉLYSÉGEK: Tekintse meg a hegyek magasságát, a tengerek mélységét és a szintvonalakat. Koppintson bárhol a térképen a magasság megtekintéséhez.
+
+KÖZLEKEDÉS: Tömegközlekedési útvonalak tervezése. Az élő menetrendek kidolgozása folyamatban van.
+
+TÉRKÉP STÍLUSOK: Válassza ki a tevékenységéhez illő térképrétegeket — Kültér, Szintvonalak, Túrázás, Kerékpározás vagy Metró.
+
+ÚTVONAL FELVEVŐ: Rögzítse, importálja, exportálja és ossza meg útvonalait és kedvenc helyeit. Támogatja a KML, KMZ, GPX és GeoJSON formátumokat.
+
+WIKIPEDIA CIKKEK: Fedezze fel a térképen talált helyek Wikipedia-cikkeit. Írja be a "?wiki" keresésbe, hogy megtalálja az összes helyet Wikipedia-cikkel.
+
+TÉRKÉPSZERKESZTŐ: Hozzájárulhat az OpenStreetMap-hez hiányzó helyek hozzáadásával vagy a térkép szerkesztésével közvetlenül az Organic Maps alkalmazásból.
+
+SÖTÉT MÓD: Váltson sötét témára az éjszakai kényelmes megtekintés érdekében.
+
+iCLOUD SZINKRONIZÁCIÓ: Készítsen biztonsági másolatot és szinkronizálja könnyedén az összes könyvjelzőt és útvonalat az iCloudon keresztül.
+
+Próbálja ki az alkalmazást — 100% ingyenes, reklámmentes, gyors és teljesen offline.
+Az Organic Maps egy indie, közösség által vezérelt, nyílt forráskódú projekt, amelyben százak járulnak hozzá új funkciók fejlesztéséhez, hibák javításához, fordításhoz és a projekt előremozdításához.
+
+Vagy ismerje meg a projekt támogatásának egyéb módjait: https://organicmaps.app/contribute/
+
+Az áruházban írt értékelései motiválnak minket!
+
+Kérdése van? További részletekért és a GYIK-ért látogasson el az organicmaps.app weboldalra.
+
+Instagram: @organicmaps.app
+Telegram: @OrganicMapsApp

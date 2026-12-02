@@ -1,0 +1,12 @@
+• 3D-maasto, meren syvyydet, korkeuskäyrät (m/ft) ja korkeus missä tahansa
+• OSM-tiedot 10. marraskuuta asti
+• KML-/KMZ-/GeoJSON-alueiden tuonti ja näyttö
+• Julkisen liikenteen reittitiedot
+• Uusi nopeusnäyttö
+• Reitin tallennuspienoisohjelma
+• GPS-korkeus merenpinnan yläpuolella
+• Reitin suuntanuolet ja korostus
+• Eri asetukset autoiluun, pyöräilyyn ja kävelyyn
+• Reitin kääntö välipisteineen
+• Korjattu tallennuksen painikkeet, saapumisajat ja Android Auton kaatumiset
+…omaps.org/news

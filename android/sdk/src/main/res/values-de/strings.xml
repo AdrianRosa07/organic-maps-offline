@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SECTION: Other translations -->
+    <!-- Text shown before a shared "my position" link, and the email subject when sharing the current location. -->
+    <string name="share_my_position">Ich bin hier in Organic Maps</string>
+    <!-- Shared email link text; opens the shared place in Organic Maps or in a web browser. -->
+    <string name="share_open_in_om_or_browser">In Organic Maps oder im Browser öffnen</string>
+    <!-- Shared email link text; leads to the Organic Maps download page. -->
+    <string name="share_get_om">Organic Maps herunterladen</string>
+    <!-- Title for the "Open in Another App" button on the PlacePage; also shared email link text: opens the shared place in another (geo:) maps app. -->
+    <string name="open_in_app">In einer anderen App öffnen</string>
+
+    <!-- SECTION: Uncategorized -->
+    <!-- Settings/Downloader - size string, only strings different from English should be translated -->
+    <string name="mb">MB</string>
+    <string name="gb">GB</string>
+    <!-- A text for current gps location point/arrow selected on the map -->
+    <string name="core_my_position">Mein Standort</string>
+    <!-- Default bookmark list name -->
+    <string name="core_my_places">Meine Orte</string>
+    <!-- Internal storage type in Maps Storage settings (not accessible by the user) -->
+    <string name="maps_storage_internal">Interner persönlicher Speicher</string>
+    <!-- Shared storage type in Maps Storage settings (a primary storage usually) -->
+    <string name="maps_storage_shared">Interner gemeinsamer Speicher</string>
+    <!-- Removable external storage type in Maps Storage settings, e.g. an SD card -->
+    <string name="maps_storage_removable">SD-Karte</string>
+    <!-- Generic external storage type in Maps Storage settings -->
+    <string name="maps_storage_external">Externer gemeinsamer Speicher</string>
+    <!-- Search category for WiFi access; any changes should be duplicated in categories.txt @category_wifi! -->
+    <string name="category_wifi">WLAN</string>
+    <string name="postal_code">Postleitzahl</string>
+    <!-- Place Page title for long tap -->
+    <string name="core_placepage_unknown_place">Kartenpunkt</string>
+    <!-- abbreviation for meters -->
+    <string name="m">m</string>
+    <!-- abbreviation for kilometers -->
+    <string name="km">km</string>
+    <!-- Short label for miles (length unit, 1 mi = 1609.344 m), placed after a number -->
+    <string name="mi">mi</string>
+    <!-- Short label for feet (1 ft = 0.3048 m), after numbers; local abbreviations and uninflected unit names are allowed -->
+    <string name="ft">ft</string>
+    <!-- Toast text when the maps version should be updated to display the OSM hiking and cycling routes -->
+    <string name="routes_update_maps_text">Um Routen anzuzeigen, muss die Karte aktualisiert werden.</string>
+    <!-- Subway exits for public transport marks on the map -->
+    <string name="core_exit">Ausgang</string>
+    <string name="core_entrance">Eingang</string>
+    <string name="subway_data_unavailable">Die U-Bahn-Karte steht nicht zur Verfügung</string>
+    <!-- Settings/Highlight downloaded regions on the map -->
+    <string name="show_downloaded_regions">Heruntergeladene Regionen farblich markieren</string>
+</resources>

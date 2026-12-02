@@ -1,0 +1,12 @@
+• Teren 3D, głębokość oceanów, poziomice (m/ft), wysokość w dowolnym punkcie
+• Dane OSM z 10 listopada
+• Import i wyświetlanie obszarów KML/KMZ/GeoJSON
+• Szczegóły tras transportu publicznego
+• Nowy wskaźnik prędkości
+• Widżet nagrywania śladów
+• Wysokość GPS n.p.m.
+• Strzałki kierunku i wyróżnianie śladów
+• Osobne opcje dla kierowców, rowerzystów i pieszych
+• Odwracanie tras z punktami pośrednimi
+• Poprawki przycisków nagrywania, czasów dotarcia i awarii Android Auto
+…omaps.org/pl/news

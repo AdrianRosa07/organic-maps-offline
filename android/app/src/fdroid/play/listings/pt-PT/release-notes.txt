@@ -1,0 +1,12 @@
+• Relevo 3D, fundos oceânicos, curvas de nível (m/pés), altitude em qualquer ponto
+• Dados OSM de 10 de novembro
+• Importar e ver áreas KML/KMZ/GeoJSON
+• Detalhes do transporte público
+• Novo indicador de velocidade
+• Widget para gravar trajetos
+• Altitude GPS acima do nível do mar
+• Setas e realce dos trajetos
+• Opções separadas para carro, bicicleta e marcha a pé
+• Inverter percursos com paragens
+• Controlos de gravação, tempos de chegada e falhas do Android Auto corrigidos
+…omaps.org/pt/news

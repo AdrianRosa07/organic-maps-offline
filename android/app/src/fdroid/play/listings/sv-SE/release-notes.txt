@@ -1,0 +1,12 @@
+• 3D-terräng och havsdjup, höjdkurvor (m/ft), höjd på varje kartpunkt
+• OSM-data per den 10 november
+• Importera och visa KML/KMZ/GeoJSON-områden
+• Detaljer om kollektivtrafikrutter
+• Ny hastighetsvisning
+• Widget för spårinspelning
+• GPS-höjd över medelhavsnivån
+• Riktningspilar och markering av spår
+• Separata alternativ för bilkörning, cykling och promenader
+• Vänd rutter med mellanstopp
+• Inspelningsreglage, ankomsttider och krascher i Android Auto åtgärdade
+…mer på omaps.org/sv/news

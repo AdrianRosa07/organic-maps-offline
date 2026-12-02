@@ -1,0 +1,12 @@
+• Địa hình 3D, độ sâu đại dương, đường đẳng cao (m/ft), độ cao các điểm trên bản đồ
+• OSM: Ngày 10 tháng 11
+• Nhập và hiển thị vùng KML/KMZ/GeoJSON
+• Chi tiết tuyến giao thông công cộng
+• Giao diện hiển thị tốc độ mới
+• Widget ghi lại hành trình
+• Độ cao GPS so với mực nước biển
+• Mũi tên chỉ hướng và tô sáng hành trình
+• Cài đặt riêng biệt cho ô tô, xe đạp và đi bộ
+• Đảo ngược lộ trình có điểm dừng
+• Sửa nút ghi hành trình, giờ đến và lỗi treo Android Auto
+…omaps.org/news

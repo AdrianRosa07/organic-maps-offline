@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="trip_route_stops">Find stops along route</string>
+  <string name="trip_route_stop_categories">Categories</string>
+  <string name="trip_route_stop_searching">Checking detours on downloaded maps…</string>
+  <string name="trip_route_stop_unavailable">Calculate a driving, walking, or cycling route to find stops.</string>
+  <string name="trip_route_stop_no_results">No reachable stops found along the next 30 km of this route.</string>
+  <string name="trip_route_stop_distance_detour">%1$s ahead · about +%2$d min</string>
+  <string name="trip_route_stop_add">Add stop</string>
+  <string name="trip_route_stop_search_anywhere">Search all downloaded maps</string>
+  <string name="trip_bookmark_backup">Back up bookmarks and tracks</string>
+  <string name="trip_bookmark_backup_never">No backup file has been saved from this device.</string>
+  <string name="trip_bookmark_backup_last">Last backup saved on %1$s at %2$s.</string>
+  <string name="trip_bookmark_backup_save">Save backup</string>
+  <string name="trip_bookmark_backup_restore">Restore backup</string>
+  <string name="trip_bookmark_backup_preview">Lists in this backup: %1$d\n\n%2$s\n\nRestoring imports these lists into the app. Existing lists are kept. You may see duplicates.</string>
+  <string name="trip_bookmark_backup_saved">Backup saved.</string>
+  <string name="trip_bookmark_backup_failed">Could not save the backup.</string>
+  <string name="trip_bookmark_backup_invalid">Could not read this KMZ backup.</string>
+</resources>

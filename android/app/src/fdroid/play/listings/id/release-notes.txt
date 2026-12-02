@@ -1,0 +1,12 @@
+• Medan 3D, kedalaman laut, garis kontur (m/ft), ketinggian di mana saja
+• Data OSM per 10 November
+• Impor dan tampilkan area KML/KMZ/GeoJSON
+• Rincian rute angkutan umum
+• Tampilan kecepatan baru
+• Widget perekaman jejak
+• Ketinggian GPS di atas permukaan laut rata-rata
+• Panah arah dan sorotan jejak
+• Opsi terpisah untuk berkendara, bersepeda, dan berjalan kaki
+• Balik arah rute dan perhentiannya
+• Perbaikan kontrol rekam, waktu tiba, dan crash Android Auto
+…omaps.org/id/news

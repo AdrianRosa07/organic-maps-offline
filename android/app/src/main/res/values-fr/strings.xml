@@ -1,0 +1,980 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SECTION: Strings -->
+    <!-- Button text (should be short) -->
+    <string name="back">Retour</string>
+    <!-- Button text (should be short) -->
+    <string name="cancel">Annuler</string>
+    <!-- Button which deletes downloaded country -->
+    <string name="delete">Supprimer</string>
+    <string name="download_maps">Télécharger des cartes</string>
+    <!-- Settings/Downloader - info for country when download fails -->
+    <string name="download_has_failed">Échec lors du téléchargement. Appuyer pour réessayer.</string>
+    <!-- Settings/Downloader - info for country which started downloading -->
+    <string name="downloading">Téléchargement…</string>
+    <!-- Choose measurement on first launch alert - choose metric system button -->
+    <string name="kilometres">Kilomètres</string>
+    <!-- Imperial measurement option: 1 mile = 1609.344 m; Swedish/Norwegian "mil" = 10 km -->
+    <string name="miles">Miles</string>
+    <!-- Update maps later button text -->
+    <string name="later">Plus tard</string>
+    <!-- View and button titles for accessibility. Also used in iPhone home screen quick actions. -->
+    <string name="search">Recherche</string>
+    <!-- Search box placeholder text; Used when searching on the map itself, not when searching for a map -->
+    <string name="search_map">Rechercher sur la carte</string>
+    <!-- Location services are disabled by user alert - message -->
+    <string name="location_is_disabled_long_text">Tous les services de localisation de cet appareil sont désactivés, ou ils le sont pour cette application. Veuillez les activer dans les paramètres.</string>
+    <!-- A dialog title, that warns a user that Precise Location is disabled and suggests to turn it on -->
+    <string name="limited_accuracy">Précision limitée</string>
+    <!-- A dialog text, that warns a user that Precise Location is disabled and suggests to turn it on -->
+    <string name="precise_location_is_disabled_long_text">Pour garantir une navigation précise, activez l\'option Position Exacte dans les paramètres.</string>
+    <!-- View and button titles for accessibility -->
+    <string name="zoom_to_country">Voir sur la carte</string>
+    <!-- Message to display at the center of the screen when the country download has failed -->
+    <string name="country_status_download_failed">Échec lors du téléchargement</string>
+    <!-- Button text for the button under the country_status_download_failed message -->
+    <string name="try_again">Réessayer</string>
+    <string name="about_menu_title">À propos de Organic Maps</string>
+    <!-- Text in About screen -->
+    <string name="about_headline">Gratuit pour tout le monde, fait avec amour</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_1">• Pas de pub, pas de suivi, pas de collecte de données</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_2">• Préserve la batterie, fonctionne hors ligne</string>
+    <!-- Text in About screen -->
+    <string name="about_proposition_3">• Rapide, minimaliste, développé par la communauté</string>
+    <!-- Text in About screen -->
+    <string name="about_developed_by_enthusiasts">Application open source créée par des amateurs et des bénévoles.</string>
+    <!-- The button that opens system location settings -->
+    <string name="location_settings">Paramètres de localisation</string>
+    <string name="close">Fermer</string>
+    <string name="unsupported_phone">L\'accélération OpenGL matérielle est exigée. Malheureusement, votre appareil n\'est pas pris en charge.</string>
+    <string name="download">Télécharger</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disconnect_usb_cable">Veuillez débrancher le câble USB ou insérer la carte SD pour utiliser Organic Maps</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="not_enough_free_space_on_sdcard">Veuillez d\'abord libérer de l\'espace sur la carte SD/le stockage USB afin d\'utiliser l\'appli</string>
+    <string name="download_resources">Avant d\'utiliser l\'application, veuillez télécharger la carte du monde sur votre appareil.\nElle utilisera %s d\'espace de stockage.</string>
+    <string name="download_resources_continue">Aller sur la carte</string>
+    <string name="downloading_country_can_proceed">%s en téléchargement. Vous pouvez\nmaintenant aller sur la carte.</string>
+    <string name="download_country_ask">Télécharger %s ?</string>
+    <string name="update_country_ask">Mettre %s à jour ?</string>
+    <!-- REMOVE THIS STRING AFTER REFACTORING -->
+    <string name="pause">Pause</string>
+    <!-- REMOVE THIS STRING AFTER REFACTORING -->
+    <string name="continue_button">Continuer</string>
+    <!-- Show popup notification on top of the map when country download has failed. -->
+    <string name="download_country_failed">%s, échec lors du téléchargement</string>
+    <!-- "Add new bookmark list" dialog title -->
+    <string name="add_new_set">Créer une nouvelle liste</string>
+    <!-- Add Bookmark list dialog - hint when the list name is empty -->
+    <string name="bookmark_set_name">Nom du groupe de signets</string>
+    <!-- Should be used in the bookmarks-only context, see bookmarks_and_tracks if tracks are also implied. -->
+    <string name="bookmarks">Signets</string>
+    <!-- "Bookmarks and Tracks" dialog title. Also used in iPhone home screen quick actions. -->
+    <string name="bookmarks_and_tracks">Signets et parcours</string>
+    <!-- Add bookmark dialog - bookmark name -->
+    <string name="name">Nom</string>
+    <!-- Editor title above street and house number, duplicates [type.building.address] in types_strings.txt -->
+    <string name="address">Adresse</string>
+    <!-- Add Bookmark dialog/Bookmark list; Bookmarks dialog/Bookmark list cell. -->
+    <string name="list">Liste</string>
+    <!-- Settings button in system menu -->
+    <string name="settings">Paramètres</string>
+    <!-- Header of settings activity where user defines storage path -->
+    <string name="maps_storage">Enregistrer les cartes dans</string>
+    <!-- Detailed description of Maps Storage settings button -->
+    <string name="maps_storage_summary">Sélectionner l\'emplacement où les cartes seront téléchargées.</string>
+    <!-- E.g. "Downloaded maps: 500Mb" in Maps Storage settings -->
+    <string name="maps_storage_downloaded">Cartes téléchargées</string>
+    <!-- Free space out of total storage size in Maps Storage settings, e.g. "300 MB free of 2 GB" -->
+    <string name="maps_storage_free_size">%1$s libres sur %2$s</string>
+    <!-- Question dialog for transferring maps from one storage to another -->
+    <string name="move_maps">Déplacer les cartes ?</string>
+    <!-- Error moving map files from one storage to another -->
+    <string name="move_maps_error">Erreur lors du déplacement des cartes</string>
+    <!-- Ask user to wait several minutes (some long process in modal dialog). -->
+    <string name="wait_several_minutes">Ceci peut prendre plusieurs minutes.\nVeuillez patienter…</string>
+    <!-- Measurement units title in settings activity -->
+    <string name="measurement_units">Unités de mesure</string>
+    <!-- Detailed description of Measurement Units settings button -->
+    <string name="measurement_units_summary">Choisir entre miles et kilomètres</string>
+
+    <!-- SECTION: Search categories -->
+    <!-- Search category for cafes, bars, restaurants; any changes should be duplicated in categories.txt @category_eat! -->
+    <string name="category_eat">Un endroit pour manger</string>
+    <!-- Search category for grocery stores; any changes should be duplicated in categories.txt @category_food! -->
+    <string name="category_food">Epiceries</string>
+    <!-- Search category for public transport; any changes should be duplicated in categories.txt @category_transport! -->
+    <string name="category_transport">Transport</string>
+    <!-- Search category for fuel stations; any changes should be duplicated in categories.txt @category_fuel! -->
+    <string name="category_fuel">Stations-service</string>
+    <!-- Search category for parking lots; any changes should be duplicated in categories.txt @category_parking! -->
+    <string name="category_parking">Stationnement</string>
+    <!-- Search category for malls/clothes/shoes/gifts/jewellery/sport shops; any changes should be duplicated in categories.txt @category_shopping! -->
+    <string name="category_shopping">Achats</string>
+    <!-- Search category for second_hand/charity/antique/auction shops; any changes should be duplicated in categories.txt @category_secondhand! -->
+    <string name="category_secondhand">D\'occasion</string>
+    <!-- Search category for places to stay; any changes should be duplicated in categories.txt @category_hotel! -->
+    <string name="category_hotel">Hôtel</string>
+    <!-- Search category sight seeings and touristic attractions; any changes should be duplicated in categories.txt @category_tourism! -->
+    <string name="category_tourism">Sites touristiques</string>
+    <!-- Search category for entertainment; any changes should be duplicated in categories.txt @category_entertainment! Also a bookmarks list group header when sorting by type. -->
+    <string name="category_entertainment">Divertissement</string>
+    <!-- Search category for ATMs; any changes should be duplicated in categories.txt @category_atm! -->
+    <string name="category_atm">DAB</string>
+    <!-- Search category for nightclubs/bars; any changes should be duplicated in categories.txt @category_nightlife! -->
+    <string name="category_nightlife">Vie nocturne</string>
+    <!-- Search category for water park/disneyland/playground/toys store; any changes should be duplicated in categories.txt @category_children! -->
+    <string name="category_children">Vacances en famille</string>
+    <!-- Search category for banks; any changes should be duplicated in categories.txt @category_bank! -->
+    <string name="category_bank">Banque</string>
+    <!-- Search category for pharmacies; any changes should be duplicated in categories.txt @category_pharmacy! -->
+    <string name="category_pharmacy">Pharmacie</string>
+    <!-- Search category for hospitals; any changes should be duplicated in categories.txt @category_hospital! -->
+    <string name="category_hospital">Hôpital</string>
+    <!-- Search category for toilets; any changes should be duplicated in categories.txt @category_toilet! -->
+    <string name="category_toilet">Toilettes</string>
+    <!-- Search category for post offices; any changes should be duplicated in categories.txt @category_post! -->
+    <string name="category_post">Poste</string>
+    <!-- Search category for police; any changes should be duplicated in categories.txt @category_police! -->
+    <string name="category_police">Police</string>
+    <!-- Search category for recycling; any changes should be duplicated in categories.txt @category_recycling! -->
+    <string name="category_recycling">Recyclage</string>
+    <!-- Search category for water; any changes should be duplicated in categories.txt @category_water! Also a bookmarks list group header when sorting by type. -->
+    <string name="category_water">Eau</string>
+    <!-- Search category for RV facilities; any changes should be duplicated in categories.txt @category_rv! -->
+    <string name="category_rv">Aménagements pour camping-car</string>
+
+    <!-- SECTION: Other translations -->
+    <!-- Notes field in Bookmarks view -->
+    <string name="description">Notes</string>
+    <!-- Email Subject when sharing bookmark list -->
+    <string name="share_bookmarks_email_subject">Signets Organic Maps partagés</string>
+    <string name="share_bookmarks_email_body">Bonjour !\n\nVous trouverez ci-joint mes signets de l\'appli Organic Maps. Veuillez les ouvrir si vous avez installé Organic Maps. Si vous ne l\'avez pas, téléchargez l\'application pour votre appareil iOS ou Android en suivant ce lien : https://omaps.app/get?kmz\n\nBon voyage avec Organic Maps !</string>
+    <!-- message title of loading file -->
+    <string name="load_kmz_title">Chargement des signets</string>
+    <!-- Kmz file successful loading -->
+    <string name="load_kmz_successful">Les signets ont été chargés avec succès ! Vous pouvez les trouver sur la carte ou sur l\'écran du Gestionnaire de signets.</string>
+    <!-- Kml file loading failed -->
+    <string name="load_kmz_failed">Échec lors du chargement des signets. Le fichier peut être corrompu ou défectueux.</string>
+    <!-- Failed to recognize the format of a bookmarks or tracks file. -->
+    <string name="unknown_file_type">Le type de fichier n\'est pas reconnu par l\'appli :\n%1$s</string>
+    <!-- Failed to open a bookmarks or tracks file in Organic Maps. -->
+    <string name="failed_to_open_file">Échec de l\'ouverture du fichier %1$s\n\n%2$s</string>
+    <!-- resource for context menu -->
+    <string name="edit">Modifier</string>
+    <!-- Warning message when doing search around current position -->
+    <string name="unknown_current_position">Votre position n\'a pas encore été déterminée</string>
+    <!-- Alert message that we can't run Map Storage settings due to some reasons. -->
+    <string name="cant_change_this_setting">Désolé, les paramètres de stockage des cartes sont actuellement désactivés.</string>
+    <!-- Alert message that downloading is in progress. -->
+    <string name="downloading_is_active">Le téléchargement de la carte est en cours.</string>
+    <!-- Share button text which opens menu with more buttons, like Message, EMail, Facebook etc. -->
+    <string name="share">Partager</string>
+    <!-- Email subject when sharing a place. %1$@ is the place name or address. -->
+    <string name="share_place_subject">%1$s sur Organic Maps</string>
+    <!-- Email subject when sharing a place that has no name or address. -->
+    <string name="share_place_subject_default">Un lieu sur Organic Maps</string>
+    <!-- Share by email button text, also used in editor and About. -->
+    <string name="email">Courriel</string>
+    <!-- Text for message when used successfully copied something -->
+    <string name="copied_to_clipboard">Copié dans le presse-papiers : %s</string>
+    <!-- Used for bookmark editing -->
+    <string name="done">Terminé</string>
+    <!-- Data version in «About» screen, %@ is replaced by a local, human readable date. -->
+    <string name="data_version">Données OpenStreetMap : %s</string>
+    <!-- Confirmation for OpenStreetMap log out. -->
+    <string name="osm_log_out_confirmation">Êtes-vous sûr de vouloir vous déconnecter de votre compte OpenStreetMap ?</string>
+    <!-- Title for tracks category in bookmarks manager -->
+    <string name="tracks_title">Parcours</string>
+    <!-- Length of track in cell that describes route -->
+    <string name="length">Longueur</string>
+    <string name="share_my_location">Partager ma position</string>
+    <!-- Settings general group in settings screen -->
+    <string name="prefs_group_general">Paramètres généraux</string>
+    <!-- Settings information group in settings screen -->
+    <string name="prefs_group_information">Information</string>
+    <string name="prefs_group_route">Navigation</string>
+    <!-- Setting name which enables or disables zoom buttons on the map screen. -->
+    <string name="pref_zoom_title">Boutons « + » et « - » sur la carte</string>
+    <string name="pref_zoom_summary">Afficher à l\'écran</string>
+    <string name="pref_auto_night_in_navigation_title">Style nocturne lorsque vous naviguez dans l\'obscurité</string>
+    <!-- Settings «Map» category: «Night style» title -->
+    <string name="pref_map_style_title">Mode nuit</string>
+    <!-- Generic «Off» string -->
+    <string name="off">Désactivé</string>
+    <!-- Generic «On» string -->
+    <string name="on">Activé</string>
+    <!-- Generic «Auto» string -->
+    <string name="auto">Automatique</string>
+    <!-- Settings «Map» category: «Perspective view» title -->
+    <string name="pref_map_3d_title">Vue en perspective</string>
+    <!-- Settings «Map» category: «3D buildings» title -->
+    <string name="pref_map_3d_buildings_title">Bâtiments en 3D</string>
+    <!-- A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled -->
+    <string name="pref_map_3d_buildings_disabled_summary">Les bâtiments 3D sont désactivés en mode d\'économie d\'énergie</string>
+    <!-- Settings: title of the satellite imagery (custom raster tiles) screen -->
+    <string name="pref_bg_tiles_title">Imagerie satellite</string>
+    <!-- Settings «Satellite Imagery»: title of the tile server URL input field -->
+    <string name="pref_bg_tiles_url_title">URL du serveur</string>
+    <!-- Settings «Satellite Imagery»: shown under the Server URL field when its value is malformed (must start with http(s):// and contain the {z}/{x}/{y} placeholders) -->
+    <string name="pref_bg_tiles_url_error">Saisissez une URL valide avec {z}/{x}/{y}</string>
+    <!-- Settings «Satellite Imagery»: title of the on-disk tile cache size limit (in megabytes) -->
+    <string name="pref_bg_tiles_size_title">Taille du cache (Mo)</string>
+    <!-- Settings «Satellite Imagery»: opacity of vector area objects drawn over the imagery (0% hides them) -->
+    <string name="pref_bg_tiles_opacity_title">Opacité des objets surfaciques</string>
+    <!-- Settings «Satellite Imagery»: legal note that the user is responsible for the custom tile source they configure -->
+    <string name="pref_bg_tiles_disclaimer">Les sources de tuiles personnalisées sont fournies par vous. N\'utilisez que les services auxquels vous êtes autorisé à accéder. Vous êtes responsable de l\'attribution, des conditions de licence, des clés API, des quotas et des limites d\'utilisation.</string>
+    <!-- Settings «Route» category: «Tts enabled» title -->
+    <string name="pref_tts_enable_title">Instructions vocales</string>
+    <!-- Settings «Route» category: «Tts announce street names» title -->
+    <string name="pref_tts_street_names_title">Annoncer les noms de rue</string>
+    <!-- Settings «Route» category: «Tts announce street names» description -->
+    <string name="pref_tts_street_names_description">Lorsqu\'il est activé, le nom de la rue ou de la sortie vers laquelle tourner sera prononcé à haute voix.</string>
+    <!-- Settings «Route» category: «Tts language» title -->
+    <string name="pref_tts_language_title">Langue vocale</string>
+    <!-- Settings «Route» category: «Test Voice Directions» title -->
+    <string name="pref_tts_test_voice_title">Teste les instructions vocales (TTS, Text-To-Speech)</string>
+    <!-- Settings «Route» category: Pop-up message when clicking «Test Voice Directions» -->
+    <string name="pref_tts_playing_test_voice">Vérifiez le volume ou les paramètres de synthèse vocale du système si vous n\'entendez pas la voix maintenant.</string>
+    <!-- Settings «Route» category: «Tts unavailable» subtitle. Also used as a CarToast in Android Auto when the user taps the muted voice icon. -->
+    <string name="pref_tts_unavailable">Non disponible</string>
+    <string name="pref_map_auto_zoom">Zoom automatique</string>
+    <string name="placepage_distance">Distance</string>
+    <string name="search_show_on_map">Voir sur la carte</string>
+    <!-- Menu button -->
+    <string name="menu">Menu</string>
+    <!-- Text in menu -->
+    <string name="website">Site internet</string>
+    <!-- Text in About menu, opens Organic Maps news website -->
+    <string name="news">Nouvelles</string>
+    <!-- Settings: Send feedback button and dialog title -->
+    <string name="feedback">Retour d\'information</string>
+    <!-- Text in menu -->
+    <string name="rate_the_app">Évaluer l\'appli</string>
+    <!-- Text in menu -->
+    <string name="help">Aide</string>
+    <!-- Button in the main Help dialog -->
+    <string name="faq">Foire aux questions</string>
+    <!-- Button in the main menu -->
+    <string name="donate">Faire un don</string>
+    <string name="already_donated">Déjà donné</string>
+    <string name="remind_me_later">Rappeler plus tard</string>
+    <string name="support_organic_maps">Soutenir Organic Maps</string>
+    <!-- Button in the main Help dialog -->
+    <string name="how_to_support_us">Soutenir le projet</string>
+    <!-- Button in the main Help dialog -->
+    <string name="copyright">Tous droits réservés</string>
+    <!-- Text in menu + Button in the main Help dialog. Used in home screen quick actions. -->
+    <string name="report_a_bug">Signaler un bug</string>
+    <!-- Toast text when compass calibration may improve the correctness of the current position arrow -->
+    <string name="compass_calibration_recommended">Améliorez la direction de la flèche en déplaçant le téléphone en huit pour calibrer la boussole.</string>
+    <!-- Toast text when compass calibration may improve the correctness of the current position arrow -->
+    <string name="compass_calibration_required">Déplacez le téléphone en huit pour calibrer la boussole et fixer la direction de la flèche sur la carte.</string>
+    <!-- Toast text when user hides UI with a long tap anywhere on the map -->
+    <string name="long_tap_toast">Appuyer à nouveau longuement sur la carte pour afficher l\'interface</string>
+    <!-- Update all button text -->
+    <string name="downloader_update_all_button">Tout mettre à jour</string>
+    <!-- Cancel all button text -->
+    <string name="downloader_cancel_all">Tout annuler</string>
+    <!-- Downloaded maps list header -->
+    <string name="downloader_downloaded_subtitle">Téléchargé</string>
+    <!-- Country queued for download -->
+    <string name="downloader_queued">En file d\'attente</string>
+    <string name="downloader_near_me_subtitle">Près de moi</string>
+    <!-- In maps downloader and country place page shows how many maps are downloaded / to download, e.g. "Maps: 3 of 10" -->
+    <string name="downloader_status_maps">Cartes</string>
+    <string name="downloader_download_all_button">Tout télécharger</string>
+    <string name="downloader_downloading">Téléchargement en cours :</string>
+    <!-- Displayed in a dialog that appears when a user tries to delete a map while the app is in the follow route mode -->
+    <string name="downloader_delete_map_while_routing_dialog">Veuillez arrêter la navigation pour supprimer la carte.</string>
+    <!-- Context menu item for downloader. -->
+    <string name="downloader_download_map">Télécharger la carte</string>
+    <!-- Item status in downloader. -->
+    <string name="downloader_retry">Réessayer</string>
+    <!-- Item in context menu. -->
+    <string name="downloader_delete_map">Supprimer carte</string>
+    <!-- Item in context menu. -->
+    <string name="downloader_update_map">Mise à jour carte</string>
+    <!-- Preference title -->
+    <string name="google_play_services">Services de localisation de Google Play</string>
+    <!-- Preference text -->
+    <string name="pref_use_google_play">Détermine rapidement votre position approximative via Bluetooth, WiFi ou le réseau mobile</string>
+    <!-- Text for routing error dialog -->
+    <string name="routing_not_enough_space">Pas assez d\'espace</string>
+    <!-- location service disabled -->
+    <string name="enable_location_services">Veuillez activer les services de localisation</string>
+    <string name="save">Sauvegarder</string>
+    <string name="create">créer</string>
+    <!-- Settings «Map» category: «Appearance» title -->
+    <string name="pref_appearance_title">Apparence</string>
+    <!-- Settings "Appearance" category: "Light" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_light">Claire</string>
+    <!-- Settings "Appearance" category: "Dark" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_dark">Sombre</string>
+    <!-- Settings "Appearance" category: "Scheduled" title, should be consistent with the pref_appearance_title translation. -->
+    <string name="pref_appearance_scheduled">Clair de l\'aube au crépuscule</string>
+    <!-- Tex label above the Donate button -->
+    <string name="donate_description">Offrez des cartes gratuites et sans pub à des millions d\'utilisateurs !</string>
+
+    <!-- SECTION: Routing dialogs strings -->
+    <string name="dialog_routing_disclaimer_title">Lorsque vous suivez l\'itinéraire, gardez à l\'esprit les points suivants :</string>
+    <string name="dialog_routing_disclaimer_priority">— Les conditions de circulation, le code de la route et les panneaux de signalisation ont la priorité sur l\'appareil de navigation ;</string>
+    <string name="dialog_routing_disclaimer_precision">— La carte peut être imprécise et l\'itinéraire proposé n\'est pas forcément le plus direct pour arriver à destination ;</string>
+    <string name="dialog_routing_disclaimer_recommendations">— L\'itinéraire proposé doit être considéré comme une simple recommandation ;</string>
+    <string name="dialog_routing_disclaimer_borders">— Faites attention aux itinéraires traversant des zones frontalières : les itinéraires générés par l\'application peuvent parfois franchir des frontières étatiques dans des zones interdites.</string>
+    <string name="dialog_routing_disclaimer_beware">Restez vigilant et soyez prudent sur la route !</string>
+    <string name="dialog_routing_location_turn_wifi">Vérifiez le signal GPS. Activez le Wi-Fi pour améliorer la précision de votre localisation.</string>
+    <string name="dialog_routing_system_error">Erreur système</string>
+    <string name="not_now">Pas maintenant</string>
+
+    <!-- SECTION: Strings for downloading map from search -->
+    <string name="search_without_internet_advertisement">Pour commencer à rechercher et à créer des itinéraires, veuillez télécharger la carte. Après cela, vous n\'aurez plus besoin d\'une connexion Internet.</string>
+    <string name="search_select_map">Sélectionner la carte</string>
+    <!-- «Show» context menu -->
+    <string name="show">Afficher</string>
+    <!-- «Hide» context menu -->
+    <string name="hide">Masquer</string>
+    <string name="categories">Catégories</string>
+    <string name="history">Historique</string>
+    <string name="search_not_found">Oups, aucun résultat trouvé.</string>
+    <!-- The message when user did not find anything in the search. -->
+    <string name="search_not_found_query">Téléchargez la région dans laquelle vous effectuez votre recherche ou essayez d\'ajouter le nom d\'une ville ou d\'un village proche.</string>
+    <string name="search_history_title">Historique de recherche</string>
+    <!-- Tracks are recorded or imported GPS paths. -->
+    <string name="bookmarks_backup_title">Sauvegarde des signets et des parcours</string>
+    <!-- Tracks are recorded or imported GPS paths. -->
+    <string name="bookmarks_backup_description">Les signets et les parcours peuvent être inclus dans les sauvegardes système d\'Android si la sauvegarde est activée sur cet appareil et qu\'ils ne dépassent pas sa limite de taille.</string>
+    <string name="search_history_text">Accédez rapidement aux dernières recherches.</string>
+    <string name="clear_search">Effacer l\'historique de recherche</string>
+    <!-- Place Page link to Wikipedia article (if map object has it). -->
+    <string name="read_in_wikipedia">Wikipédia</string>
+    <!-- Source attribution for Wikipedia articles displayed in the place description screen. -->
+    <string name="article_from_wikipedia">Article de wikipedia.org</string>
+    <!-- Place Page link to Wikimedia Commons. -->
+    <string name="wikimedia_commons">Wikimedia Commons</string>
+    <string name="p2p_your_location">Votre emplacement</string>
+    <string name="p2p_start">Démarrer</string>
+    <string name="p2p_from_here">Depuis</string>
+    <string name="p2p_to_here">Itinéraire vers</string>
+    <string name="p2p_only_from_current">La navigation est uniquement disponible à partir de votre emplacement actuel.</string>
+    <string name="p2p_reroute_from_current">Souhaitez-vous que nous planifiions un itinéraire à partir de votre emplacement actuel ?</string>
+    <!-- Edit open hours/set time and minutes dialog -->
+    <string name="next_button">Suivant</string>
+    <!-- Tab title in the Edit Opening Hours time picker -->
+    <string name="editor_time_from">De</string>
+    <!-- Tab title in the Edit Opening Hours time picker -->
+    <string name="editor_time_to">À</string>
+    <string name="editor_time_add">Ajouter un horaire d\'ouverture</string>
+    <string name="editor_time_delete">Supprimer un horaire d\'ouverture</string>
+    <!-- Text for allday switch. -->
+    <string name="editor_time_allday">Toute la journée (24 heures)</string>
+    <string name="editor_time_open">Ouvert</string>
+    <string name="editor_time_close">Fermé</string>
+    <string name="editor_time_add_closed">Ajouter les heures de fermeture</string>
+    <string name="editor_time_title">Heures d\'ouverture</string>
+    <string name="editor_time_advanced">Mode avancé</string>
+    <string name="editor_time_simple">Mode simplifié</string>
+    <string name="editor_hours_closed">Heures de fermeture</string>
+    <string name="editor_example_values">Exemple de valeurs</string>
+    <string name="editor_correct_mistake">Corriger l\'erreur</string>
+    <string name="editor_add_select_location">Sélectionnez un lieu</string>
+    <string name="editor_report_problem_send_button">Envoyer</string>
+    <string name="autodownload">Téléchargement automatique</string>
+    <!-- Place Page opening hours text -->
+    <string name="daily">Quotidien</string>
+    <string name="twentyfour_seven">24/24 et 7/7</string>
+    <string name="day_off_today">Fermé aujourd\'hui</string>
+    <string name="day_off">Fermé</string>
+    <string name="midnight">Minuit</string>
+    <string name="noon">Midi</string>
+    <string name="opens_in">Ouvert dans %s</string>
+    <string name="closes_in">Fermé dans %s</string>
+    <string name="closed">Fermé</string>
+    <string name="edit_opening_hours">Modifier les heures d\'ouverture</string>
+    <string name="no_osm_account">Vous n\'avez pas de compte sur OpenStreetMap ?</string>
+    <string name="register_at_openstreetmap">S\'inscrire sur OpenStreetMap</string>
+    <string name="login">Connexion</string>
+    <!-- Status message indicating that user did not login to OSM profile yet. -->
+    <string name="not_signed_in">Non connecté(e)</string>
+    <string name="login_osm">Se connecter à OpenStreetMap</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="logout">Déconnexion</string>
+    <string name="edit_place">Modifier le lieu</string>
+    <string name="add_language">Ajouter une langue</string>
+    <string name="street">Rue</string>
+    <!-- Editable House Number text field (in address block). -->
+    <string name="house_number">Numéro de la maison</string>
+    <string name="details">Détails</string>
+    <string name="social_media">Réseaux sociaux</string>
+    <string name="building">Bâtiment</string>
+    <!-- Text field to enter non-existing street name, below list of known streets around -->
+    <string name="add_street">Ajouter une rue</string>
+    <!-- Error to display when a new street name is not entered in the New street dialog -->
+    <string name="empty_street_name_error">Veuillez entrer un nom de rue</string>
+    <string name="choose_language">Choisir une langue</string>
+    <string name="choose_street">Choisir une rue</string>
+    <string name="cuisine">Cuisine</string>
+    <string name="select_cuisine">Sélectionner une cuisine</string>
+    <!-- login text field -->
+    <string name="email_or_username">Email ou nom d\'utilisateur</string>
+    <!-- Building level -->
+    <string name="level_value_generic">Niveau : %s</string>
+    <string name="downloader_delete_map_dialog">Toutes vos modifications de la carte seront supprimées avec elle.</string>
+    <string name="downloader_update_maps">Mettre à jour les cartes</string>
+    <string name="downloader_search_field_hint">Trouver la carte</string>
+    <string name="common_check_internet_connection_dialog">Veuillez vérifier vos paramètres et vous assurer que votre appareil est bien connecté à Internet.</string>
+    <string name="downloader_no_space_title">Espace insuffisant</string>
+    <!-- Message shown when there is not enough space to download maps -->
+    <string name="downloader_no_space_message">Veuillez supprimer les données inutiles</string>
+    <string name="editor_profile_changes">Modifications vérifiées</string>
+    <string name="editor_focus_map_on_location">Déplacer la carte pour placer la croix à l\'emplacement du lieu ou de l\'entreprise.</string>
+    <string name="editor_edit_place_title">Modification</string>
+    <string name="editor_add_place_title">Ajout</string>
+    <string name="editor_edit_place_name_hint">Nom du lieu</string>
+    <!-- The second part of the editor_edit_place_name_hint to explain that name should be entered in a local language, see https://wiki.openstreetmap.org/wiki/Key:name -->
+    <string name="editor_default_language_hint">Comme c\'est écrit dans la langue locale</string>
+    <string name="editor_edit_place_category_title">Catégorie</string>
+    <string name="placepage_add_business_button">Ajouter une entreprise</string>
+    <string name="message_invalid_feature_position">Aucun objet ne peut être localisé ici</string>
+    <!-- Text in About and OSM Login screens. First %@ is replaced by a local, human readable date. -->
+    <string name="osm_presentation">Données OpenStreetMap créées par la communauté en date du %s. Pour en savoir plus sur la façon de modifier et de mettre à jour la carte, consultez le site OpenStreetMap.org.</string>
+    <!-- OSM explanation on Android login screen -->
+    <string name="login_osm_presentation">OpenStreetMap.org (OSM) est un projet communautaire visant à créer une carte libre et ouverte. C\'est la principale source de données cartographiques d\'Organic Maps et son fonctionnement est similaire à celui de Wikipédia. Vous pouvez ajouter ou modifier des lieux et ils deviennent accessibles à des millions d\'utilisateurs dans le monde entier.\nRejoignez la communauté et aidez-nous à créer une meilleure carte pour tout le monde !</string>
+    <string name="login_to_make_edits_visible">Créez un compte OpenStreetMap ou connectez-vous pour publier vos modifications de cartes dans le monde entier.</string>
+    <!-- Downloaded 10 **of** 20 <- it is that "of" -->
+    <string name="downloader_of">%1$d sur %2$d</string>
+    <string name="download_over_mobile_header">Téléchargement avec une connexion réseau cellulaire ?</string>
+    <string name="download_over_mobile_message">Cela pourrait être très cher avec certains abonnements ou si vous êtes en déplacement.</string>
+    <string name="error_enter_correct_house_number">Saisir un numéro de maison correct</string>
+    <string name="editor_storey_number">Nombre d\'étages (max %d)</string>
+    <!-- Error message in Editor when a user tries to set the number of floors for a building higher than %d floors -->
+    <string name="error_enter_correct_storey_number">Le nombre d\'étages ne doit pas dépasser %d</string>
+    <string name="editor_zip_code">Code postal</string>
+    <string name="error_enter_correct_zip_code">Entrer un code postal correct</string>
+    <!-- Title for OSM note section in the editor -->
+    <string name="editor_other_info">Note aux volontaires OpenStreetMap (facultatif)</string>
+    <!-- Hint of the input field in the OSM note section of the editor -->
+    <string name="editor_note_hint">Décrivez les erreurs sur la carte ou les éléments qui ne peuvent pas être modifiés avec Organic Maps.</string>
+    <!-- Information about OSM at the top of the editing page -->
+    <string name="editor_about_osm">Vos modifications sont téléchargées dans la base de données publique <a href="https://wiki.openstreetmap.org/wiki/FR:About_OpenStreetMap">OpenStreetMap</a>. Veuillez ne pas ajouter d\'informations personnelles ou protégées par le droit d\'auteur.</string>
+    <string name="editor_more_about_osm">En savoir plus sur OpenStreetMap</string>
+    <string name="editor_osm_history">Votre historique d\'édition</string>
+    <string name="editor_osm_notes">Vos notes sur les données cartographiques</string>
+    <string name="editor_operator">Opérateur</string>
+    <!-- To indicate the operator of ATMs, bicycle rentals, electric vehicle charging stations… -->
+    <string name="operator">Opérateur : %s</string>
+    <string name="editor_category_unsuitable_title">Vous ne trouvez pas de catégorie appropriée ?</string>
+    <string name="editor_category_unsuitable_text">Organic Maps ne permet d\'ajouter que des catégories de points simples, c\'est-à-dire pas de villes, de routes, de lacs, de contours de bâtiments, etc. Merci d\'ajouter ces catégories directement sur <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Consultez notre <a href="https://organicmaps.app/faq/editing/advanced-map-editing">guide</a> pour obtenir des instructions détaillées étape par étape.</string>
+    <string name="downloader_no_downloaded_maps_title">Vous n\'avez téléchargé aucune carte</string>
+    <string name="downloader_no_downloaded_maps_message">Téléchargez des cartes pour rechercher un lieu et utiliser la navigation hors ligne</string>
+    <string name="current_location_unknown_error_title">L\'emplacement actuel est inconnu.</string>
+    <!-- abbreviation for kilometers per hour -->
+    <string name="kilometers_per_hour">km/h</string>
+    <!-- Short label for miles per hour (1 mile = 1609.344 m), placed after a number; e.g. mph or mi/h -->
+    <string name="miles_per_hour">mph</string>
+    <!-- Short label for hours (time unit), placed after a number -->
+    <string name="hour">h</string>
+    <!-- Short label for minutes (time unit), placed after a number -->
+    <string name="minute">min</string>
+    <!-- Short label for days (time unit), placed after a number -->
+    <string name="day">j</string>
+    <!-- Short label for seconds (time unit), placed after a number -->
+    <string name="second">s</string>
+    <string name="placepage_more_button">Plus</string>
+    <!-- Toolbar title of the Edit Bookmark screen. -->
+    <string name="placepage_edit_bookmark_button">Éditer le signet</string>
+    <string name="placepage_personal_notes_hint">Remarques personnelles (texte ou html)</string>
+    <string name="editor_comment_hint">Commentaire…</string>
+    <string name="editor_reset_edits_message">Abandonner toutes les modifications locales ?</string>
+    <string name="editor_reset_edits_button">Réinitialiser</string>
+    <string name="editor_remove_place_message">Supprimer le lieu ajouté ?</string>
+    <string name="editor_remove_place_button">Supprimer</string>
+    <string name="editor_place_doesnt_exist">Ce lieu n\'existe pas</string>
+    <!-- Error message for "Place doesn't exist" dialog when comment is empty -->
+    <string name="delete_place_empty_comment_error">Veuillez indiquer la raison pour laquelle vous supprimez cet endroit</string>
+    <!-- Phone number error message -->
+    <string name="error_enter_correct_phone">Saisissez un numéro de téléphone valide</string>
+    <string name="error_enter_correct_web">Saisissez une adresse Internet valide</string>
+    <string name="error_enter_correct_email">Saisissez un email valide</string>
+    <string name="error_enter_correct_facebook_page">Saisissez une adresse web, un compte ou un nom de page Facebook valide</string>
+    <string name="error_enter_correct_instagram_page">Saisissez une adresse web, un nom de compte Instagram valide</string>
+    <string name="error_enter_correct_twitter_page">Saisissez une adresse web, un nom de compte Twitter valide</string>
+    <string name="error_enter_correct_vk_page">Saisissez une adresse web, un nom de compte VK valide</string>
+    <string name="error_enter_correct_line_page">Entrez une adresse web ou un ID de LINE valide</string>
+    <string name="placepage_add_place_button">Ajouter un lieu sur OpenStreetMap</string>
+    <string name="osm_note_hint">Ou alors laissez une note à la communauté OpenStreetMap pour que quelqu\'un d\'autre puisse ajouter ou corriger un endroit ici.</string>
+    <string name="osm_note_toast">Votre note sera envoyée à OpenStreetMap</string>
+    <!-- Displayed when saving some edits to the map to warn against publishing personal data -->
+    <string name="editor_share_to_all_dialog_title">Souhaitez-vous l’envoyer à tous les utilisateurs ?</string>
+    <!-- Dialog before publishing the modifications to the public map. -->
+    <string name="editor_share_to_all_dialog_message_1">Assurez-vous de n’avoir pas saisi de données personnelles.</string>
+    <string name="editor_share_to_all_dialog_message_2">Les contributeurs d\'OpenStreetMap vérifieront vos modifications et vous contacteront s\'ils ont des questions.</string>
+    <string name="navigation_stop_button">Arrêter</string>
+    <!-- Shown while a track is being recorded: the start toast, the notification title and the home screen widget status. -->
+    <string name="track_recording">Enregistreur de traces</string>
+    <!-- For the first routing -->
+    <string name="accept">Accepter</string>
+    <!-- For the first routing -->
+    <string name="decline">Refuser</string>
+    <string name="mobile_data_dialog">Utiliser l\'Internet mobile pour afficher les informations détaillées ?</string>
+    <string name="mobile_data_option_always">Toujours utiliser</string>
+    <string name="mobile_data_option_today">Aujourd\'hui seulement</string>
+    <string name="mobile_data_option_not_today">Ne pas utiliser aujourd\'hui</string>
+    <string name="mobile_data">Internet mobile</string>
+    <!-- NOTE to translators: please synchronize your translation with the English one. -->
+    <string name="mobile_data_description">L\'Internet mobile est nécessaire pour afficher des informations détaillées sur les lieux, telles que les photos, les prix et les avis.</string>
+    <string name="mobile_data_option_never">Ne jamais utiliser</string>
+    <string name="mobile_data_option_ask">Toujours demander</string>
+    <string name="big_font">Augmenter la taille de police sur la carte</string>
+    <string name="enable_logging">Activer le journal</string>
+    <!-- Settings: "Send general feedback" button -->
+    <string name="feedback_general">Feedback général</string>
+    <string name="prefs_languages_information">Nous utilisons le système TTS pour les instructions vocales. De nombreux appareils Android utilisent Google TTS, vous pouvez le télécharger ou le mettre à jour depuis Google Play</string>
+    <string name="prefs_languages_information_off">Pour certaines langues, vous devrez installer un synthétiseur vocal ou un pack de langue supplémentaire depuis une boutique d\'applications (Google Play, Galaxy Store, App Gallery, F-Droid).\nOuvrez les paramètres de votre appareil → Langue et saisie → Parole → Synthèse vocale.\nVous pourrez alors gérer les paramètres de synthèse vocale (par exemple, télécharger un pack de langue pour une utilisation hors ligne) et sélectionner un autre moteur de synthèse vocale.</string>
+    <string name="prefs_languages_information_off_link">Pour plus d’informations, veuillez consulter ce guide.</string>
+    <string name="transliteration_title">Translittéré en alphabet latin</string>
+    <string name="learn_more">En savoir plus</string>
+    <string name="placepage_remove_stop">Supprimer l\'arrêt</string>
+    <!-- Keep it short: route planner button below the destination, PlacePage button, search field hint and full-screen map point picker title shown while choosing another destination. The picked place becomes the new destination, the previous one becomes a stop. -->
+    <string name="route_add_destination">Ajouter une destination</string>
+    <!-- Keep it short: PlacePage button, search field hint and full-screen map point picker title shown while choosing a new intermediate stop of a route. -->
+    <string name="placepage_add_stop">Ajouter un arrêt</string>
+    <string name="drag_to_reorder">Réorganiser</string>
+    <!-- Alert to ask user relogin to OpenStreetMap with OAuth2 flow after OAuth1 authentication is deprecated. -->
+    <string name="alert_reauth_message">Connectez-vous à OpenStreetMap pour télécharger automatiquement toutes vos modifications de cartes. En savoir plus <a href="https://github.com/organicmaps/organicmaps/issues/6144">ici</a>.</string>
+    <string name="dialog_error_storage_title">Problème d\'accès au stockage</string>
+    <string name="dialog_error_storage_message">Le stockage externe n\'est pas disponible. La carte SD a probablement été enlevée, endommagée ou le système est en lecture seule. Veuillez vérifier votre carte SD ou nous contacter via support\@organicmaps.app</string>
+    <string name="setting_emulate_bad_storage">Émuler le mauvais stockage</string>
+    <string name="error_enter_correct_name">Veuillez entrer un nom correct</string>
+    <string name="bookmark_lists">Listes</string>
+    <!-- Do not display all bookmark lists on the map -->
+    <string name="bookmark_lists_hide_all">Tout masquer</string>
+    <string name="bookmark_lists_show_all">Tout afficher</string>
+    <plurals name="bookmarks_places">
+        <item quantity="one">%d signet</item>
+        <item quantity="other">%d signets</item>
+    </plurals>
+    <string name="bookmarks_create_new_group">Créer une nouvelle liste</string>
+    <!-- Bookmark categories screen, button that opens folder selection dialog to import KML/KMZ/GPX/KMB files -->
+    <string name="bookmarks_import">Importer des signets et des parcours</string>
+    <string name="bookmarks_error_message_share_general">Impossible de partager en raison d\'une erreur d\'application</string>
+    <string name="bookmarks_error_title_share_empty">Erreur de partage</string>
+    <string name="bookmarks_error_message_share_empty">Impossible de partager une liste vide</string>
+    <string name="bookmarks_error_title_empty_list_name">Le nom ne peut pas être vide</string>
+    <string name="bookmarks_error_message_empty_list_name">Veuillez entrer le nom de la liste</string>
+    <string name="bookmarks_new_list_hint">Nouvelle liste</string>
+    <string name="bookmarks_error_title_list_name_already_taken">Ce nom est déjà pris</string>
+    <string name="bookmarks_error_message_list_name_already_taken">Merci de choisir un autre nom</string>
+    <string name="please_wait">Veuillez patienter…</string>
+    <!-- Placeholder for phone input in editor UI -->
+    <string name="phone_number">Numéro de téléphone</string>
+    <string name="profile">Profil OpenStreetMap</string>
+    <plurals name="bookmarks_detect_message">
+        <item quantity="zero">%d fichier ont été trouvé. Vous n\'en verrez pas après la conversion.</item>
+        <item quantity="one">%d fichier a été trouvé. Vous le verrez après la conversion.</item>
+        <item quantity="many">%d fichiers ont été trouvés. Vous les verrez après la conversion.</item>
+        <item quantity="other">%d fichiers ont été trouvés. Vous les verrez après la conversion.</item>
+    </plurals>
+    <string name="restore">Restaurer</string>
+    <!-- Number of imported polygon areas (zones or regions) saved in a bookmark list, not their surface size. -->
+    <plurals name="areas">
+        <item quantity="one">%d zone</item>
+        <item quantity="many">%d de zones</item>
+        <item quantity="other">%d zones</item>
+    </plurals>
+    <plurals name="tracks">
+        <item quantity="zero">%d voie</item>
+        <item quantity="one">%d voie</item>
+        <item quantity="many">%d voies</item>
+        <item quantity="other">%d voies</item>
+    </plurals>
+    <!-- Settings privacy group in settings screen -->
+    <string name="privacy">Vie privée</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="terms_of_use">Conditions d\'utilisation</string>
+    <string name="button_layer_traffic">Trafic</string>
+    <!-- Hiking routes layer name in the Styles and Layers dialog -->
+    <string name="button_layer_hiking">Itinéraires de randonnée</string>
+    <!-- Cycling routes layer name in the Styles and Layers dialog -->
+    <string name="button_layer_cycling">Cyclisme</string>
+    <!-- Map layers menu: toggle button for the satellite imagery layer -->
+    <string name="button_layer_satellite">Satellite</string>
+    <!-- Subway map layer button; also the spoken name of the subway (metro, underground) transport type, read by screen readers before a line number on transit line badges. -->
+    <string name="button_layer_subway">Métro</string>
+    <string name="layers_title">Styles et couches de cartes</string>
+    <string name="bookmarks_empty_list_title">Cette liste est vide</string>
+    <string name="bookmarks_empty_list_message">Pour ajouter un signet, appuyez sur un lieu sur la carte, puis appuyez sur l\'icône étoile</string>
+    <!-- Button to change the color of all bookmarks in the current list -->
+    <string name="change_all_bookmarks_color">Changer la couleur de tous les signets</string>
+    <!-- Button to change the color of all tracks in the current list -->
+    <string name="change_all_tracks_color">Changer la couleur de tous les tracés</string>
+    <string name="category_desc_more">…plus</string>
+    <!-- Menu title for exporting a file in the default KMZ format -->
+    <string name="export_file">Exporter KMZ</string>
+    <!-- Menu title for exporting a file in GPX format -->
+    <string name="export_file_gpx">Exporter GPX</string>
+    <!-- Menu title for exporting a file in GeoJSON format -->
+    <string name="export_file_geojson">Exporter GeoJSON</string>
+    <string name="delete_list">Supprimer la liste</string>
+    <string name="speedcams_alert_title">Radars de vitesse</string>
+    <string name="place_description_title">Description d\'endroit</string>
+    <!-- this text will be shown in application notification preferences opposite checkbox which enable/disable downloader notifications. Devices on Android 8+ are affected. -->
+    <string name="notification_channel_downloader">Téléchargeur carte</string>
+    <!-- "Speed cameras" settings menu option (should be short! no more than 47-50 chars) to warn a driver if there is a risk of exceeding the speed limit -->
+    <string name="pref_tts_speedcams_auto">Avertir en cas de dépassement de la limite de vitesse</string>
+    <!-- Speed camera settings menu option - Always warn (about speedcams) -->
+    <string name="pref_tts_speedcams_always">Toujours avertir</string>
+    <!-- Speed camera settings menu option - Never warn (about speedcams) -->
+    <string name="pref_tts_speedcams_never">Jamais avertir</string>
+    <string name="power_managment_title">Mode économie d\'énergie</string>
+    <string name="power_managment_description">Si le mode d\'économie d\'énergie est activé, l\'application désactive les fonctions consommant de l\'énergie en fonction de la charge actuelle du téléphone</string>
+    <string name="power_managment_setting_never">Jamais</string>
+    <string name="power_managment_setting_auto">Automatique</string>
+    <string name="power_managment_setting_manual_max">Économie d\'énergie maximale</string>
+    <!-- Settings/Bookmark Text Placement -->
+    <string name="bookmarks_text_placement_title">Marquer les noms sur la carte</string>
+    <string name="bookmarks_text_placement_description">S\'il y a trop de signets, l\'affichage de leurs noms sur la carte peut ralentir l\'application.</string>
+    <string name="show_to_the_right">Afficher à droite</string>
+    <string name="show_at_the_bottom">Afficher en bas</string>
+    <string name="enable_logging_warning_message">Cette option est activée pour l\'identification des actions à des fins de diagnostic. Cela aide l’équipe à identifier les problèmes liés à l’application. Activez cette option uniquement à la demande du support Organic Maps.</string>
+    <!-- Driving profile in routing options settings. -->
+    <string name="routing_options_driving">En voiture</string>
+    <!-- Cycling profile in routing options settings. -->
+    <string name="routing_options_cycling">À vélo</string>
+    <!-- Walking profile in routing options settings; also the label of a walking leg in transit route details. -->
+    <string name="routing_options_walking">À pied</string>
+    <!-- Section heading for routing settings shared by every routing mode. -->
+    <string name="routing_options_all_modes">Tous les modes de déplacement</string>
+    <string name="driving_options_title">Paramètres des itinéraires</string>
+    <!-- Routing setting that automatically reorders intermediate stops -->
+    <string name="route_optimization">Optimisation de l’itinéraire</string>
+    <!-- Explains that route optimization automatically reorders intermediate stops -->
+    <string name="route_optimization_description">Réorganise automatiquement les étapes intermédiaires afin de créer un itinéraire plus efficace.</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_tolls">Éviter les routes à péage</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_unpaved">Éviter les routes non pavées</string>
+    <!-- Recommended length for CarPlay and Android Auto is around 25-27 characters -->
+    <string name="avoid_ferry">Éviter les ferries</string>
+    <!-- Walking routing option to avoid paths mapped as difficult, expert, or hard to see. -->
+    <string name="avoid_difficult_trails">Éviter les sentiers difficiles</string>
+    <!-- Routing option to avoid stairs on walking and cycling routes -->
+    <string name="avoid_steps">Éviter les escaliers</string>
+    <string name="avoid_motorways">Éviter les autoroutes</string>
+    <string name="unable_to_calc_alert_title">Impossible de calculer l\'itinéraire</string>
+    <string name="unable_to_calc_alert_subtitle">Un tracé n\'a pu être établi. Cela peut être causé par les options choisies ou des données OpenStreetMap incomplètes. Merci de modifier vos options et de réessayer.</string>
+    <string name="toll_road">Route à péage</string>
+    <string name="unpaved_road">Routes non revêtues</string>
+    <string name="ferry_crossing">Traversées en ferry</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_steps">Escaliers</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_gate">Porte</string>
+    <!-- Route warning shown on the map for this obstacle type. -->
+    <string name="road_warning_lift_gate">Barrière levante</string>
+    <!-- A generic "Yes" button in dialogs -->
+    <string name="yes">Oui</string>
+    <!-- A generic "No" button in dialogs -->
+    <string name="no">Non</string>
+    <!-- E.g. "WiFi:Yes" -->
+    <string name="yes_available">Oui</string>
+    <!-- E.g. "WiFi:No" -->
+    <string name="no_available">Non</string>
+    <!-- To indicate the capacity of car parkings, bicycle parkings, electric vehicle charging stations… -->
+    <string name="capacity">Capacité : %s</string>
+    <!-- To indicate the network of ATMs, bicycle rentals, electric vehicle charging stations… -->
+    <string name="network">Réseau : %s</string>
+    <string name="trip_finished">Vous êtes arrivé !</string>
+    <string name="ok">Ok</string>
+    <!-- max. 10 symbols, both iOS and Android -->
+    <string name="sort">Trier…</string>
+    <!-- Android, title, max 20-22 symbols -->
+    <string name="sort_bookmarks">Trier les signets</string>
+    <!-- Android -->
+    <string name="by_default">Par défaut</string>
+    <!-- Android -->
+    <string name="by_type">Par type</string>
+    <!-- Android -->
+    <string name="by_distance">Par distance</string>
+    <!-- Android -->
+    <string name="by_date">Par date</string>
+    <!-- Android -->
+    <string name="by_name">Par nom</string>
+    <string name="week_ago_sorttype">Il y a une semaine</string>
+    <string name="month_ago_sorttype">Il y a un mois</string>
+    <string name="moremonth_ago_sorttype">Il y a plus d\'un mois</string>
+    <string name="moreyear_ago_sorttype">Il y a plus d\'un an</string>
+    <string name="near_me_sorttype">Près de moi</string>
+    <string name="others_sorttype">Autres</string>
+    <!-- Failed planning route message in navigation view -->
+    <string name="routing_planning_error">La planification de l\'itinéraire a échoué</string>
+    <!-- Place Page opening hours text -->
+    <string name="closed_now">Fermé actuellement</string>
+    <string name="opens_tomorrow_at">Ouvre demain à %s</string>
+    <string name="opens_dayoftheweek_at">Ouvre le %1$s à %2$s</string>
+    <string name="opens_at">Ouvre à %s</string>
+    <string name="closes_at">Ferme à %s</string>
+    <string name="editor_add_select_category_all_subtitle">Toutes les catégories</string>
+    <string name="placepage_replace_stop">Remplacer l\'arrêt</string>
+
+    <!-- SECTION: Bookmark types used for sorting -->
+    <string name="food_places">Aliments</string>
+    <string name="tourist_places">Choses à voir</string>
+    <string name="museums">Musées</string>
+    <string name="parks">Parcs</string>
+    <string name="swim_places">Natation</string>
+    <string name="mountains">Montagnes</string>
+    <string name="animals">Animaux</string>
+    <string name="hotels">Hôtels</string>
+    <string name="buildings">Bâtiments</string>
+    <string name="money">Argent</string>
+    <string name="shops">Magasins</string>
+    <string name="parkings">Parkings</string>
+    <string name="fuel_places">Stations-service</string>
+    <string name="medicine">Médicament</string>
+    <string name="search_in_the_list">Chercher dans la liste</string>
+    <string name="religious_places">Lieux saints</string>
+    <!-- Button that starts multi-selection in a bookmark list. -->
+    <string name="select">Sélectionner</string>
+    <!-- Action that selects every bookmark and track in a bookmark list. -->
+    <string name="select_all">Tout sélectionner</string>
+    <!-- Action that clears the multi-selection in a bookmark list. -->
+    <string name="deselect_all">Tout désélectionner</string>
+    <string name="select_list">Sélectionner une liste</string>
+    <!-- Layers menu: label of the 3D terrain layer button -->
+    <string name="button_layer_terrain">Relief 3D</string>
+    <string name="isolines_location_error_dialog">Mettez à jour cette région pour voir les courbes de niveau</string>
+    <string name="elevation_profile_ascent">Montée</string>
+    <string name="elevation_profile_descent">Descente</string>
+    <string name="elevation_profile_min_elevation">Min. élévation</string>
+    <string name="elevation_profile_max_elevation">Max. élévation</string>
+    <string name="elevation_profile_difficulty">Difficulté</string>
+    <string name="isolines_toast_zooms_1_10">Zoomez pour voir les courbes de niveaux</string>
+    <string name="downloader_loading_ios">Téléchargement</string>
+    <string name="download_map_title">Télécharger la carte générale du monde</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disk_error">Impossible de créer un dossier et de déplacer les fichiers vers la mémoire interne de l\'appareil ou la carte SD</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disk_error_title">Erreur disque</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="connection_failure">Erreur de connexion</string>
+    <!-- Used in DownloadResources startup screen -->
+    <string name="disconnect_usb_cable_title">Déconnectez le câble USB</string>
+    <string name="enable_keep_screen_on">Laisser l\'écran allumé</string>
+    <!-- Description in preferences -->
+    <string name="enable_keep_screen_on_description">Lorsque cette option est activée, l\'écran sera toujours allumé lors de l\'affichage de la carte.</string>
+    <!-- A preference title; keep short! -->
+    <string name="enable_show_on_lock_screen">Afficher sur l\'écran de verrouillage</string>
+    <!-- Description in preferences -->
+    <string name="enable_show_on_lock_screen_description">Lorsqu\'il est activé, vous n\'avez pas besoin de déverrouiller votre appareil à chaque fois que l\'application est en fonctionnement.</string>
+    <!-- Current language of the map! -->
+    <string name="change_map_locale">Langue de la carte</string>
+    <!-- OpenStreetMap text on splash screen -->
+    <string name="splash_subtitle">Données cartographiques d\'OpenStreetMap</string>
+    <!-- Telegram group url for the "?" About page -->
+    <string name="telegram_url">https://t.me/OrganicMapsFR</string>
+    <!-- Instagram account url for the "?" About page -->
+    <string name="instagram_url">https://www.instagram.com/organicmaps.app</string>
+    <!-- A link to the TTS FAQ -->
+    <string name="tts_info_link">https://organicmaps.app/fr/faq/voice/text-to-speech-android-tts/</string>
+    <!-- Include only languages supported on the website, add new translations here: https://github.com/organicmaps/website/tree/master/content -->
+    <string name="translated_om_site_url">https://organicmaps.app/fr/</string>
+    <!-- Link to OSM wiki for Editor, Profile and About pages -->
+    <string name="osm_wiki_about_url">https://wiki.openstreetmap.org/wiki/FR:About_OpenStreetMap</string>
+    <!-- A number of bookmarks and a number of tracks, separated by comma, like: 1 bookmark, 5 tracks -->
+    <string name="comma_separated_pair">%1$s, %2$s</string>
+    <!-- App Tip #00 -->
+    <string name="app_tip_00">Merci d\'utiliser nos cartes créées par la communauté !</string>
+    <!-- App tip #01 -->
+    <string name="app_tip_01">Avec vos dons et votre soutien, nous pouvons créer les meilleures cartes du monde !</string>
+    <!-- App tip #02 -->
+    <string name="app_tip_02">Aimez-vous notre application ? Veuillez faire un don pour soutenir le développement ! Vous ne l\'aimez pas encore ? S\'il vous plaît laissez-nous savoir et nous y remédierons !</string>
+    <!-- App tip #03 -->
+    <string name="app_tip_03">Si vous connaissez un développeur de logiciels, vous pouvez lui demander d\'implémenter une fonctionnalité dont vous avez besoin.</string>
+    <!-- App tip #04 -->
+    <string name="app_tip_04">Tapez n\'importe où sur la carte pour sélectionner quelque chose. Touchez longuement pour masquer et réafficher l\'interface.</string>
+    <!-- App tip #05 -->
+    <string name="app_tip_05">Savez-vous que vous pouvez sélectionner votre position actuelle sur la carte ?</string>
+    <!-- App tip #06 -->
+    <string name="app_tip_06">Vous pouvez nous aider à traduire notre application dans votre langue.</string>
+    <!-- App tip #07 -->
+    <string name="app_tip_07">Notre application est développée par quelques passionnés et la communauté.</string>
+    <!-- App tip #08 -->
+    <string name="app_tip_08">Vous pouvez facilement corriger et améliorer les données cartographiques.</string>
+    <!-- App tip #09 -->
+    <string name="app_tip_09">Notre objectif principal est de créer des cartes rapides, axées sur la confidentialité et faciles à utiliser que vous allez adorer.</string>
+    <!-- Text on the Android Auto or CarPlay placeholder screen that maps are displayed on the phone screen -->
+    <string name="car_used_on_the_phone_screen">Vous utilisez maintenant Organic Maps sur le téléphone</string>
+    <!-- Text on the phone placeholder screen that maps are displayed on the car screen -->
+    <string name="car_used_on_the_car_screen">Vous utilisez maintenant Organic Maps dans la voiture</string>
+    <!-- Displayed on the phone screen. Android Auto connected -->
+    <string name="aa_connected_title">Vous êtes connecté à Android Auto</string>
+    <!-- Displayed on the phone screen. Button to display maps on the phone screen instead of a car -->
+    <string name="car_continue_on_the_phone">Aller sur le téléphone</string>
+    <!-- Displayed on the Android Auto or CarPlay screen. Button to display maps on the car screen instead of a phone. Must be no more than 18 symbols! -->
+    <string name="car_continue_in_the_car">Afficher dans la voiture</string>
+    <!-- Ask user to grant location permissions -->
+    <string name="aa_location_permissions_request">Organic Maps a besoin d\'un accès à la localisation. Lorsque c\'est sûr, vérifiez la notification sur votre téléphone.</string>
+    <!-- Notification title for permission request from AA. -->
+    <string name="aa_request_permission_notification">Cette application a besoin de votre permission</string>
+    <!-- Grant Permissions button. -->
+    <string name="aa_grant_permissions">Accorder l\'accès</string>
+    <!-- Outdoors/hiking map style (activity) name in the Styles and Layers dialog -->
+    <string name="button_layer_outdoor">Plein air</string>
+    <!-- Text displayed when a webview or a browser are disabled, and external links can't be opened. -->
+    <string name="browser_not_available">Le navigateur Web n\'est pas disponible</string>
+    <string name="volume">Volume</string>
+    <!-- Bookmark categories screen, button that opens share dialog to export all bookmarks and tracks -->
+    <string name="bookmarks_export">Exporter tous les signets et toutes les pistes</string>
+    <!-- button in (app) TTS settings, to open the system TTS settings. -->
+    <string name="pref_tts_open_system_settings">Paramètres du système de synthèse vocale</string>
+    <!-- toast displayed when pressing the "Speech synthesis system settings" button, and the system settings aren't found. -->
+    <string name="pref_tts_no_system_tts">Les paramètres de la synthèse vocale n\'ont pas été trouvés, êtes-vous sûr que votre appareil la prend en charge ?</string>
+    <string name="drive_through">Au volant</string>
+    <string name="clear_the_search">Efface la recherche</string>
+    <!-- Accessibility text for the zoom-in button on the map and visible title for the CarPlay dashboard button. Keep it short. -->
+    <string name="zoom_in">Zoom avant</string>
+    <!-- Accessibility text for the zoom-out button on the map and visible title for the CarPlay dashboard button. Keep it short. -->
+    <string name="zoom_out">Zoom arrière</string>
+    <!-- Restaurant or other food place's menu URL field in the Editor -->
+    <string name="website_menu">Lien vers le menu</string>
+    <!-- Button in the Place Page which opens a restaurant or other food place's menu in a browser -->
+    <string name="view_menu">Voir le menu</string>
+    <!-- To indicate if the place proposed self service… -->
+    <string name="self_service">Libre-service</string>
+    <string name="select_option">Sélectionner une option</string>
+    <!-- To indicate if restaurant or other place has outdoor seating -->
+    <string name="outdoor_seating">Places en terrasse</string>
+    <!-- Disclaimer summary shown when Power Saving Mode is enabled -->
+    <string name="power_save_dialog_summary">Pour une navigation plus précise, nous vous recommandons de désactiver le mode d\'économie d\'énergie dans les paramètres de la batterie du téléphone.</string>
+    <!-- Title of the one-time Android dialog shown when starting track recording, warning that battery restrictions may interrupt it. -->
+    <string name="background_recording_warning_title">L\'enregistrement de la trace peut s\'interrompre</string>
+    <!-- One-time warning when starting track recording on Android. "Never sleeping apps" is a Samsung setting. The Settings button opens Samsung's list when available, with fallbacks to Android battery optimization settings or general settings. -->
+    <string name="background_recording_warning_message">Pour éviter que l’enregistrement de la trace ne s’arrête lorsque l’écran est éteint, veuillez exclure Organic Maps de l’optimisation de la batterie. Sur les appareils Samsung, ajoutez l’application à la liste « Applications jamais en veille ».</string>
+    <!-- Prompt to start recording a track. -->
+    <string name="start_track_recording">Enregistrer le trajet</string>
+    <!-- Prompt for stopping a track recording. -->
+    <string name="stop_track_recording">Arrêter l\'enregistrement de la trace</string>
+    <!-- Subtitle of the place page of the track being recorded, and the name and title of the home screen widget. -->
+    <string name="track_recording_title">Enregistrement de la trace</string>
+    <!-- Message for the toast when saving the track recording is finished but nothing to save. -->
+    <string name="track_recording_toast_nothing_to_save">L\'itinéraire est vide - il n\'y a rien à sauvegarder</string>
+    <!-- Error message when there are no File Manager apps installed to select a folder when importing Bookmarks and Tracks -->
+    <string name="error_no_file_manager_app">Impossible d\'afficher la boîte de dialogue de sélection des dossiers car aucune application appropriée n\'est installée sur votre appareil. Veuillez installer une application de gestion de fichiers et réessayer.</string>
+    <string name="choose_color">Choisir la couleur</string>
+    <string name="edit_track">Modifier le trace</string>
+    <string name="uri_open_location_failed">Aucune application installée ne permet d\'ouvrir l\'emplacement</string>
+    <!-- Setting option to sync the app's theme with the operating system's dark/light mode -->
+    <string name="follow_system">Suivre le système</string>
+    <!-- Title of the bottom sheet when sharing the track -->
+    <string name="share_track">Partager la piste</string>
+    <!-- Title for the dialog when deleting a track with the track name passed in %@ -->
+    <string name="delete_track_dialog_title">Supprimer %s ?</string>
+    <!-- Bookmark list title in multi-selection mode. %d is the number of selected bookmarks and tracks. -->
+    <plurals name="n_items_selected">
+        <item quantity="one">%d sélectionné</item>
+        <item quantity="other">%d sélectionnés</item>
+    </plurals>
+    <!-- Title for the dialog when deleting several bookmarks and tracks at once. %d is their number. -->
+    <plurals name="delete_n_items_dialog_title">
+        <item quantity="one">Supprimer %d élément ?</item>
+        <item quantity="other">Supprimer %d éléments ?</item>
+    </plurals>
+    <!-- move track or bookmark from the list button text -->
+    <string name="move">Déplacer</string>
+    <!-- Text for the editing the Track's color button. -->
+    <string name="change_color">Change de couleur</string>
+    <!-- Text for the hiding track. -->
+    <string name="hide_track">Cacher le tracé</string>
+    <!-- Text for the showing track. -->
+    <string name="show_track">Afficher le tracé</string>
+
+    <!-- SECTION: Uncategorized -->
+    <!-- Short label of the user's position marker on the elevation profile chart. Where a bare pronoun would be unnatural or gendered, a location noun ("My location") is preferred. -->
+    <string name="you">Vous</string>
+
+    <!-- SECTION: gps strings -->
+    <!-- Editor section title that shows recently used categories (types of objects) when adding a place on the map -->
+    <string name="editor_add_select_category_recent_subtitle">Récemment utilisées</string>
+    <!-- Toast message shown when bookmark colors are changed in category settings -->
+    <string name="toast_bookmarks_color_changed">Couleur des signets modifiée</string>
+    <!-- Toast message shown when track colors are changed in category settings -->
+    <string name="toast_tracks_color_changed">Couleur des tracés modifiée</string>
+    <!-- Tab label for the spectrum color picker mode -->
+    <string name="color_picker_spectrum">Spectre</string>
+    <!-- Tab label for the RGB sliders color picker mode -->
+    <string name="color_picker_sliders">Glissières</string>
+    <!-- Label for the red channel slider in the color picker -->
+    <string name="color_picker_red">ROUGE</string>
+    <!-- Label for the green channel slider in the color picker -->
+    <string name="color_picker_green">VERT</string>
+    <!-- Label for the blue channel slider in the color picker -->
+    <string name="color_picker_blue">BLEU</string>
+    <!-- Label for the hex color input field in the color picker -->
+    <string name="color_picker_hex_label">Couleur hexagonale sRGB</string>
+    <!-- Tab label for the grid color picker mode -->
+    <string name="color_picker_grid">Grille</string>
+    <!-- Accessibility label for the voice-search mic button in the search bar -->
+    <string name="voice_search">Recherche vocale</string>
+    <!-- Accessibility label of the icon-only button beside the search field, shown while choosing or replacing a route point; it opens a full-screen map picker with a crosshair -->
+    <string name="choose_on_map">Choisir sur la carte</string>
+    <!-- Search field hint and full-screen map point picker title shown while choosing the starting point of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="choose_start_location">Départ</string>
+    <!-- Search field hint and full-screen map point picker title shown while choosing the destination of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="choose_destination">Destination</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing the already set starting point of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_start_location">Changer le départ</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing the already set destination of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_destination">Changer la destination</string>
+    <!-- Search field hint and full-screen map point picker title shown while replacing an already added intermediate stop of a route. Kept short because shortcut and voice-search buttons narrow the field -->
+    <string name="change_stop_along_route">Changer l\'arrêt</string>
+    <!-- Toast shown when the user tries to add one more intermediate stop to a route that already holds the maximum allowed number -->
+    <string name="routing_max_stops_reached">Nombre maximal d\'arrêts atteint</string>
+    <!-- Toast shown when saving a planned route as a bookmark track fails -->
+    <string name="routing_save_route_error">Impossible d’enregistrer l’itinéraire comme trace</string>
+    <!-- Hint under the title of the full-screen route point picker: a crosshair stays fixed in the centre of the screen while the user moves the map under it -->
+    <string name="choose_point_on_map_hint">Déplacez et zoomez sur la carte pour positionner la croix</string>
+    <!-- Track recording notification button: stops the recording and saves the recorded track. -->
+    <string name="track_recording_stop_and_save">Arrêter et sauvegarder</string>
+    <!-- Track recording home screen widget button: opens the app to save or delete the recorded track. -->
+    <string name="track_recording_finish">Terminer</string>
+    <!-- Accessibility label for the button that reverses the complete planned route, including intermediate stops. -->
+    <string name="reverse_route">Inverser l\'itinéraire</string>
+    <!-- Title of the transit route details screen, shown when the user taps the public transport summary tile. -->
+    <string name="transit_details_title">Détails du trajet</string>
+    <!-- Heading for a user-added intermediate point (Add Stop) in the transit details breakdown (%1$d = its order in the route, starting at 1). -->
+    <string name="transit_waypoint_label">Arrêt %1$d</string>
+    <!-- Number of stops ridden on a single transit line. -->
+    <plurals name="transit_stops_count">
+        <item quantity="one">%d arrêt</item>
+        <item quantity="other">%d arrêts</item>
+    </plurals>
+    <!-- Spoken name of the bus transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_bus">Bus</string>
+    <!-- Spoken name of the train transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_train">Train</string>
+    <!-- Spoken name of the tram (streetcar) transport type, read by screen readers before a line number on transit line badges (route summary and details). -->
+    <string name="transit_type_tram">Tramway</string>
+    <!-- Error message in Editor when a user enters an invalid floor (level) of a place -->
+    <string name="error_enter_correct_level">Veuillez saisir un numéro d\'étage valide</string>
+    <!-- Hint for the floor (level) field in the place editor. In OpenStreetMap the ground floor is level 0, basements are negative -->
+    <string name="editor_level">Étage (le rez-de-chaussée est 0)</string>
+    <!-- Start navigation along the selected track. -->
+    <string name="navigate_track">Naviguer</string>
+    <!-- Route planner label for the selected entry point on an unnamed track. -->
+    <string name="navigate_track_entry">Point sélectionné</string>
+    <!-- Destination when following a track backwards to the start of a section after a gap. -->
+    <string name="navigate_track_section_start">Début du tronçon</string>
+    <!-- Destination when following a track forwards to the end of a section before a gap. -->
+    <string name="navigate_track_section_finish">Fin du tronçon</string>
+    <!-- Track start point label. -->
+    <string name="navigate_track_start">Début de la trace</string>
+    <!-- Track finish point label. -->
+    <string name="navigate_track_finish">Fin de la trace</string>
+    <!-- Error when the selected connected track section has no geometry left in the requested direction. -->
+    <string name="track_no_remaining_geometry">Il ne reste plus de trace dans ce sens. Sélectionnez un autre point.</string>
+</resources>

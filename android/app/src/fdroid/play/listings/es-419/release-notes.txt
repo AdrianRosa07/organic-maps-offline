@@ -1,0 +1,12 @@
+• Relieve 3D, fondos marinos, curvas de nivel (m/ft), altitud en cada punto
+• Datos OSM del 10 de noviembre
+• Importa y muestra áreas KML/KMZ/GeoJSON
+• Detalles del transporte público
+• Nuevo indicador de velocidad
+• Widget para grabar pistas
+• Altitud GPS sobre el nivel del mar
+• Flechas y resaltado de pistas
+• Ajustes propios para auto, bici y a pie
+• Invierte rutas con sus paradas
+• Corregidos controles de grabación, horas de llegada y fallos de Android Auto
+…omaps.org/es/news
