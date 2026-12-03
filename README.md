@@ -6,6 +6,12 @@ AMAPS é um aplicativo de navegação offline para Android de Adrian Rosa, basea
 
 O AMAPS usa dados do OpenStreetMap. Os créditos e avisos de licença do projeto original estão preservados neste repositório.
 
+## Responsável pelo AMAPS
+
+Adrian Rosa ([AdrianRosa07](https://github.com/AdrianRosa07)) é o responsável pela manutenção do AMAPS e pelas versões publicadas neste repositório. O aplicativo de teste para Android usa o identificador `app.adrianrosa.amaps.web.debug`.
+
+O AMAPS é uma versão derivada do Organic Maps. As licenças e atribuições estão em [LICENSE](LICENSE), [NOTICE](NOTICE) e [DATA_LICENSE.txt](DATA_LICENSE.txt).
+
 ## Projeto original
 
 <div align="center">
