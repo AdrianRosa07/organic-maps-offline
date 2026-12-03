@@ -39,7 +39,6 @@ import app.organicmaps.BuildConfig;
 import app.organicmaps.MwmActivity;
 import app.organicmaps.R;
 import app.organicmaps.sdk.routing.FollowTrackResult;
-import app.organicmaps.sdk.util.Config;
 import app.organicmaps.sdk.util.Constants;
 import app.organicmaps.sdk.util.Distance;
 import app.organicmaps.sdk.util.concurrency.UiThread;
@@ -63,6 +62,11 @@ public class Utils
   public static final int INVALID_ID = 0;
   public static final String UTF_8 = "utf-8";
   public static final String TEXT_HTML = "text/html; charset=utf-8";
+  public static final String AMAPS_PROJECT_URL = "https://github.com/AdrianRosa07/organic-maps-offline";
+  public static final String AMAPS_RELEASES_URL = AMAPS_PROJECT_URL + "/releases";
+  public static final String AMAPS_SUPPORT_URL = AMAPS_PROJECT_URL + "/issues";
+  public static final String AMAPS_MAINTAINER_URL = "https://github.com/AdrianRosa07";
+
   public static final String ZIP_MIME_TYPE = "application/x-zip";
   public static final String EMAIL_MIME_TYPE = "message/rfc822";
 
@@ -204,7 +208,7 @@ public class Utils
   {
     final android.content.ClipboardManager clipboard =
         (android.content.ClipboardManager) context.getSystemService(Context.CLIPBOARD_SERVICE);
-    final ClipData clip = ClipData.newPlainText("Organic Maps: " + text, text);
+    final ClipData clip = ClipData.newPlainText(context.getString(app.organicmaps.branding.R.string.app_name), text);
     clipboard.setPrimaryClip(clip);
   }
   public static Uri buildMailUri(String to, String subject, String body)
@@ -243,20 +247,6 @@ public class Utils
 
     // Check that an app exists to open URL
     return intent.resolveActivity(context.getPackageManager()) != null;
-  }
-
-  public static void showFacebookPage(Activity activity)
-  {
-    try
-    {
-      // Exception is thrown if we don't have installed Facebook application.
-      getPackageInfo(activity.getPackageManager(), Constants.Package.FB_PACKAGE, 0);
-      activity.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Url.FB_OM_COMMUNITY_NATIVE)));
-    }
-    catch (final Exception e)
-    {
-      activity.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Url.FB_OM_COMMUNITY_HTTP)));
-    }
   }
 
   public static void openUrl(@NonNull Context context, @Nullable String url)
@@ -308,18 +298,9 @@ public class Utils
   public static void sendBugReport(@NonNull ActivityResultLauncher<SharingUtils.SharingIntent> launcher,
                                    @NonNull Activity activity, @NonNull String subject, @NonNull String body)
   {
-    subject = "Organic Maps Bugreport" + (TextUtils.isEmpty(subject) ? "" : ": " + subject);
+    subject = "AMAPS" + (TextUtils.isEmpty(subject) ? "" : ": " + subject);
     LogsManager.INSTANCE.zipLogs(
-        new SupportInfoWithLogsCallback(launcher, activity, subject, body, BuildConfig.SUPPORT_MAIL));
-  }
-
-  // TODO: Don't send logs with general feedback, send system information only (version, device name, connectivity,
-  // etc.)
-  public static void sendFeedback(@NonNull ActivityResultLauncher<SharingUtils.SharingIntent> launcher,
-                                  @NonNull Activity activity)
-  {
-    LogsManager.INSTANCE.zipLogs(
-        new SupportInfoWithLogsCallback(launcher, activity, "Organic Maps Feedback", "", BuildConfig.SUPPORT_MAIL));
+        new SupportInfoWithLogsCallback(launcher, activity, subject, body));
   }
 
   public static void navigateToParent(@NonNull Activity activity)
@@ -401,17 +382,13 @@ public class Utils
     private final String mSubject;
     @NonNull
     private final String mBody;
-    @NonNull
-    private final String mEmail;
 
     private SupportInfoWithLogsCallback(@NonNull ActivityResultLauncher<SharingUtils.SharingIntent> launcher,
-                                        @NonNull Activity activity, @NonNull String subject, @NonNull String body,
-                                        @NonNull String email)
+                                        @NonNull Activity activity, @NonNull String subject, @NonNull String body)
     {
       mActivityRef = new WeakReference<>(activity);
       mSubject = subject;
       mBody = body;
-      mEmail = email;
       mLauncher = launcher;
     }
 
@@ -426,7 +403,6 @@ public class Utils
 
         SharingUtils.ShareInfo info = new SharingUtils.ShareInfo();
 
-        info.mMail = mEmail;
         info.mSubject = "[" + BuildConfig.VERSION_NAME + "] " + mSubject;
         info.mText = mBody;
 
@@ -437,7 +413,7 @@ public class Utils
         }
         else
         {
-          info.mMimeType = EMAIL_MIME_TYPE;
+          info.mMimeType = "text/plain";
         }
 
         SharingUtils.shareFile(activity.getApplicationContext(), mLauncher, info);
@@ -521,16 +497,4 @@ public class Utils
     return android.text.format.DateFormat.getTimeFormat(context).format(arrival);
   }
 
-  @NonNull
-  public static String getDonateUrl(@NonNull Context context)
-  {
-    // The same l11n logic as in Framework::GetDonateUrl()
-
-    final String url = Config.getDonateUrl();
-    // Enable donations by default if not Google or Huawei. Replace organicmaps.app/donate/ with localized page.
-    if ((url.isEmpty() && !BuildConfig.FLAVOR.equals("google") && !BuildConfig.FLAVOR.equals("huawei"))
-        || url.endsWith("organicmaps.app/donate/"))
-      return context.getString(R.string.translated_om_site_url) + "donate/";
-    return url;
-  }
 }

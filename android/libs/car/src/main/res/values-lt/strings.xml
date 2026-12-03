@@ -106,7 +106,7 @@
     <string name="downloader_loading_ios">Atsiunčiama</string>
     <string name="download_map_title">Atsisiųsti bendrą pasaulio žemėlapį</string>
     <!-- The text in the activity for location permission request. -->
-    <string name="aa_request_permission_activity_text">Kad „Android Auto“ sistemoje „Organic Maps“ veiktų efektyviai, reikia leidimo nustatyti buvimo vietą</string>
+    <string name="aa_request_permission_activity_text">Kad „Android Auto“ sistemoje „AMAPS“ veiktų efektyviai, reikia leidimo nustatyti buvimo vietą</string>
     <!-- Grant Permissions button. -->
     <string name="aa_grant_permissions">Suteikti leidimą</string>
 </resources>

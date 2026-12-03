@@ -23,7 +23,7 @@
     <string name="zoom_to_country">Amosar nel mapa</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Tentar de nueves</string>
-    <string name="about_menu_title">Tocante a Organic Maps</string>
+    <string name="about_menu_title">Tocante a AMAPS</string>
     <string name="close">Zarrar</string>
     <string name="download">Baxar</string>
     <string name="download_resources_continue">Dir al mapa</string>
@@ -79,13 +79,13 @@
     <!-- SECTION: Other translations -->
     <!-- Notes field in Bookmarks view -->
     <string name="description">Notes</string>
-    <string name="share_bookmarks_email_body">¡Hola!\n\nLos mios marcadores tán axuntos; ábrilos n’Organic Maps. Si nun lu tienes instaláu, te lu puedes baxar equí: https://omaps.app/get?kmz\n\n¡Gocia viaxar con Organic Maps!</string>
+    <string name="share_bookmarks_email_body">¡Hola!\n\nLos mios marcadores tán axuntos; ábrilos n’AMAPS. Si nun lu tienes instaláu, te lu puedes baxar equí: https://github.com/AdrianRosa07/organic-maps-offline/releases\n\n¡Gocia viaxar con AMAPS!</string>
     <!-- resource for context menu -->
     <string name="edit">Editar</string>
     <!-- Email subject when sharing a place. %1$@ is the place name or address. -->
-    <string name="share_place_subject">%1$s n’Organic Maps</string>
+    <string name="share_place_subject">%1$s n’AMAPS</string>
     <!-- Email subject when sharing a place that has no name or address. -->
-    <string name="share_place_subject_default">Un llugar n’Organic Maps</string>
+    <string name="share_place_subject_default">Un llugar n’AMAPS</string>
     <!-- Text for message when used successfully copied something -->
     <string name="copied_to_clipboard">Copióse nel cartafueyu: %s</string>
     <!-- Used for bookmark editing -->
@@ -375,9 +375,9 @@
     <!-- App tip #06 -->
     <string name="app_tip_06">Pues ayudar a traducir la nuesa aplicación na to llingua.</string>
     <!-- Text on the Android Auto or CarPlay placeholder screen that maps are displayed on the phone screen -->
-    <string name="car_used_on_the_phone_screen">Agora tas utilizando Organic Maps na pantalla del teléfonu</string>
+    <string name="car_used_on_the_phone_screen">Agora tas utilizando AMAPS na pantalla del teléfonu</string>
     <!-- Text on the phone placeholder screen that maps are displayed on the car screen -->
-    <string name="car_used_on_the_car_screen">Agora tas utilizando Organic Maps na pantalla del coche</string>
+    <string name="car_used_on_the_car_screen">Agora tas utilizando AMAPS na pantalla del coche</string>
     <!-- Displayed on the phone screen. Button to display maps on the phone screen instead of a car -->
     <string name="car_continue_on_the_phone">Siguir nel móvil</string>
     <!-- Text displayed when a webview or a browser are disabled, and external links can't be opened. -->
@@ -392,7 +392,7 @@
     <!-- Title of the one-time Android dialog shown when starting track recording, warning that battery restrictions may interrupt it. -->
     <string name="background_recording_warning_title">La grabación del trayeutu pue parase</string>
     <!-- One-time warning when starting track recording on Android. "Never sleeping apps" is a Samsung setting. The Settings button opens Samsung's list when available, with fallbacks to Android battery optimization settings or general settings. -->
-    <string name="background_recording_warning_message">Pa evitar que la grabación del trayeutu se pare cuando la pantalla tea apagada, desactiva la optimización de la batería pa Organic Maps. Nos preseos Samsung, amiesta Organic Maps a la llista «Aplicaciones que nunca entren en suspensión».</string>
+    <string name="background_recording_warning_message">Pa evitar que la grabación del trayeutu se pare cuando la pantalla tea apagada, desactiva la optimización de la batería pa AMAPS. Nos preseos Samsung, amiesta AMAPS a la llista «Aplicaciones que nunca entren en suspensión».</string>
     <!-- Prompt to start recording a track. -->
     <string name="start_track_recording">Grabar trayeutu</string>
     <!-- Prompt for stopping a track recording. -->

@@ -6,7 +6,6 @@ import android.content.Context;
 import android.content.res.Configuration;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
-import android.text.TextUtils;
 import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -34,9 +33,7 @@ import app.organicmaps.sdk.maplayer.traffic.TrafficManager;
 import app.organicmaps.sdk.routing.RoutingController;
 import app.organicmaps.sdk.util.Config;
 import app.organicmaps.search.SearchPageViewModel;
-import app.organicmaps.util.ThemeUtils;
 import app.organicmaps.util.UiUtils;
-import app.organicmaps.util.Utils;
 import app.organicmaps.util.WindowInsetUtils;
 import app.organicmaps.widget.menu.MyPositionButton;
 import app.organicmaps.widget.placepage.PlacePageViewModel;
@@ -298,23 +295,8 @@ public class MapButtonsController extends Fragment
     if (!(view instanceof FloatingActionButton helpButton))
       return;
 
-    if (Framework.nativeCanShowCrowdfundingPromo() && !TextUtils.isEmpty(Utils.getDonateUrl(requireContext())))
-    {
-      helpButton.setImageResource(R.drawable.ic_crowdfunding);
-      helpButton.getDrawable().setTintList(null);
-    }
-    else if (Config.isNY() && !TextUtils.isEmpty(Utils.getDonateUrl(requireContext())))
-    {
-      helpButton.setImageResource(R.drawable.ic_christmas_tree);
-      helpButton.getDrawable().setTintList(null);
-    }
-    else
-    {
-      helpButton.setImageResource(app.organicmaps.branding.R.drawable.logo);
-      // Keep this button colorful in normal theme.
-      if (!ThemeUtils.isDarkTheme(requireContext()))
-        helpButton.getDrawable().setTintList(null);
-    }
+    helpButton.setImageResource(app.organicmaps.branding.R.drawable.logo);
+    helpButton.setImageTintList(null);
   }
 
   public void updateLayerButton()

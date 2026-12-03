@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+  <string name="amaps_support">Suporte do AMAPS</string>
+  <string name="amaps_releases">Versões do AMAPS</string>
+  <string name="amaps_maintainer">Adrian Rosa no GitHub</string>
   <string name="amaps_about_credit">AMAPS por Adrian Rosa. Baseado no Organic Maps. Dados do mapa © colaboradores do OpenStreetMap.</string>
   <string name="trip_route_stops">Buscar paradas no trajeto</string>
   <string name="trip_route_stop_categories">Categorias</string>

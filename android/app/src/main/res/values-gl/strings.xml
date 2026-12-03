@@ -35,7 +35,7 @@
     <string name="country_status_download_failed">Erro durante a descarga</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Tentar de novo</string>
-    <string name="about_menu_title">Acerca de Organic Maps</string>
+    <string name="about_menu_title">Acerca de AMAPS</string>
     <!-- Text in About screen -->
     <string name="about_headline">Gratis para todos, feito con amor</string>
     <!-- Text in About screen -->
@@ -52,7 +52,7 @@
     <string name="unsupported_phone">A aplicación require OpenGL acelerado por hardware. Lamentablemente, o seu dispositivo non é compatible.</string>
     <string name="download">Descargar</string>
     <!-- Used in DownloadResources startup screen -->
-    <string name="disconnect_usb_cable">por favor, desconecte o cable USB ou insira unha tarxeta de memoria SD para usar Organic Maps</string>
+    <string name="disconnect_usb_cable">por favor, desconecte o cable USB ou insira unha tarxeta de memoria SD para usar AMAPS</string>
     <!-- Used in DownloadResources startup screen -->
     <string name="not_enough_free_space_on_sdcard">Libere espazo na memoria SD ou almacenamento USB para usar a aplicación</string>
     <string name="download_resources">Antes de comezar, permita que descarguemos no seu dispositivo un mapamundi xeral. \nRequírense %s de almacenamento.</string>
@@ -151,8 +151,8 @@
     <!-- Notes field in Bookmarks view -->
     <string name="description">Notas</string>
     <!-- Email Subject when sharing bookmark list -->
-    <string name="share_bookmarks_email_subject">Marcadores de Organic Maps compartidos con vostede</string>
-    <string name="share_bookmarks_email_body">Ola!\n\nAdxunto os meus marcadores. Por favor, ábraos en Organic Maps. Se non o tes instalado podes descargalo aquí:: https://omaps.app/get?kmz\n\nGozar viaxando con Organic Maps!</string>
+    <string name="share_bookmarks_email_subject">Marcadores de AMAPS compartidos con vostede</string>
+    <string name="share_bookmarks_email_body">Ola!\n\nAdxunto os meus marcadores. Por favor, ábraos en AMAPS. Se non o tes instalado podes descargalo aquí:: https://github.com/AdrianRosa07/organic-maps-offline/releases\n\nGozar viaxando con AMAPS!</string>
     <!-- message title of loading file -->
     <string name="load_kmz_title">Cargando marcadores</string>
     <!-- Kmz file successful loading -->
@@ -174,9 +174,9 @@
     <!-- Share button text which opens menu with more buttons, like Message, EMail, Facebook etc. -->
     <string name="share">Compartir</string>
     <!-- Email subject when sharing a place. %1$@ is the place name or address. -->
-    <string name="share_place_subject">%1$s en Organic Maps</string>
+    <string name="share_place_subject">%1$s en AMAPS</string>
     <!-- Email subject when sharing a place that has no name or address. -->
-    <string name="share_place_subject_default">Un lugar en Organic Maps</string>
+    <string name="share_place_subject_default">Un lugar en AMAPS</string>
     <!-- Share by email button text, also used in editor and About. -->
     <string name="email">Correo electrónico</string>
     <!-- Text for message when used successfully copied something -->
@@ -443,7 +443,7 @@
     <!-- Text in About and OSM Login screens. First %@ is replaced by a local, human readable date. -->
     <string name="osm_presentation">Datos de OpenStreetMap creados pola comunidade a data de %s. Máis información sobre como editar e actualizar o mapa en OpenStreetMap.org</string>
     <!-- OSM explanation on Android login screen -->
-    <string name="login_osm_presentation">OpenStreetMap.org (OSM) é un proxecto comunitario para construír un mapa libre e aberto. É a principal fonte de datos cartográficos de Organic Maps e funciona de forma similar a Wikipedia. Vostede pode engadir ou editar lugares e estes pasan a estar dispoñibles para millóns de usuarios de todo o mundo. \nÚnase á comunidade e axude a crear un mapa mellor para todos!</string>
+    <string name="login_osm_presentation">OpenStreetMap.org (OSM) é un proxecto comunitario para construír un mapa libre e aberto. É a principal fonte de datos cartográficos de AMAPS e funciona de forma similar a Wikipedia. Vostede pode engadir ou editar lugares e estes pasan a estar dispoñibles para millóns de usuarios de todo o mundo. \nÚnase á comunidade e axude a crear un mapa mellor para todos!</string>
     <string name="login_to_make_edits_visible">Cre unha conta OpenStreetMap ou inicie sesión para publicar as súas edicións de mapas en todo o mundo.</string>
     <!-- Downloaded 10 **of** 20 <- it is that "of" -->
     <string name="downloader_of">%1$d de %2$d</string>
@@ -458,7 +458,7 @@
     <!-- Title for OSM note section in the editor -->
     <string name="editor_other_info">Nota para os voluntarios de OpenStreetMap (opcional)</string>
     <!-- Hint of the input field in the OSM note section of the editor -->
-    <string name="editor_note_hint">Describa os erros no mapa ou as cousas que non se poden editar con Organic Maps</string>
+    <string name="editor_note_hint">Describa os erros no mapa ou as cousas que non se poden editar con AMAPS</string>
     <!-- Information about OSM at the top of the editing page -->
     <string name="editor_about_osm">As súas edicións cárganse na base de datos pública <a href="https://wiki.openstreetmap.org/wiki/About_OpenStreetMap">OpenStreetMap</a>. Por favor, non engada información persoal ou protexida por dereitos de autor.</string>
     <string name="editor_more_about_osm">Más acerca de OpenStreetMap</string>
@@ -468,7 +468,7 @@
     <!-- To indicate the operator of ATMs, bicycle rentals, electric vehicle charging stations… -->
     <string name="operator">Operador: %s</string>
     <string name="editor_category_unsuitable_title">Non acha unha categoría adecuada?</string>
-    <string name="editor_category_unsuitable_text">Organic Maps permite engadir unicamente categorías de puntos sinxelos, é dicir, non cidades, estradas, lagos, contornos de edificios, etc. Por favor, anada ditas categorías directamente <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Consulte nosa <a href="https://organicmaps.app/faq/editing/advanced-map-editing">guía</a> para obter instrucións detalladas paso a paso.</string>
+    <string name="editor_category_unsuitable_text">AMAPS permite engadir unicamente categorías de puntos sinxelos, é dicir, non cidades, estradas, lagos, contornos de edificios, etc. Por favor, anada ditas categorías directamente <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Consulte nosa <a href="https://wiki.openstreetmap.org/wiki/Editing">guía</a> para obter instrucións detalladas paso a paso.</string>
     <string name="downloader_no_downloaded_maps_title">Non descargou ningún mapa</string>
     <string name="downloader_no_downloaded_maps_message">Descargue mapas para atopar a localización e navegar sen conexión.</string>
     <string name="current_location_unknown_error_title">Descoñécese a localización actual.</string>
@@ -547,7 +547,7 @@
     <!-- Alert to ask user relogin to OpenStreetMap with OAuth2 flow after OAuth1 authentication is deprecated. -->
     <string name="alert_reauth_message">Por favor, Inicia sesión en OpenStreetMap para cargar automaticamente todas as túas edicións de mapas. Más información <a href="https://github.com/organicmaps/organicmaps/issues/6144">aquí</a>.</string>
     <string name="dialog_error_storage_title">Problema de acceso ao almacenamento</string>
-    <string name="dialog_error_storage_message">Non se pode acceder ao almacenamento externo. É posible que a tarxeta SD fose eliminada, danada ou que o sistema de ficheiros sexa só de lectura. Comprobe a súa tarxeta SD ou póñase en contacto connosco en support\@organicmaps.app</string>
+    <string name="dialog_error_storage_message">Non se pode acceder ao almacenamento externo. É posible que a tarxeta SD fose eliminada, danada ou que o sistema de ficheiros sexa só de lectura. Comprobe a súa tarxeta SD ou póñase en contacto connosco en https://github.com/AdrianRosa07/organic-maps-offline/issues</string>
     <string name="setting_emulate_bad_storage">Emular almacenamento danado</string>
     <string name="error_enter_correct_name">Por favor, introduza o nome correcto</string>
     <string name="bookmark_lists">Listas</string>
@@ -806,9 +806,9 @@
     <!-- App tip #09 -->
     <string name="app_tip_09">O noso principal obxectivo é crear mapas rápidos, centrados na privacidade e fáciles de utilizar que lle encantarán.</string>
     <!-- Text on the Android Auto or CarPlay placeholder screen that maps are displayed on the phone screen -->
-    <string name="car_used_on_the_phone_screen">Agora usa Organic Maps na pantalla do teléfono</string>
+    <string name="car_used_on_the_phone_screen">Agora usa AMAPS na pantalla do teléfono</string>
     <!-- Text on the phone placeholder screen that maps are displayed on the car screen -->
-    <string name="car_used_on_the_car_screen">Agora usa Organic Maps na pantalla do coche</string>
+    <string name="car_used_on_the_car_screen">Agora usa AMAPS na pantalla do coche</string>
     <!-- Displayed on the phone screen. Android Auto connected -->
     <string name="aa_connected_title">Conectouse a Android Auto</string>
     <!-- Displayed on the phone screen. Button to display maps on the phone screen instead of a car -->
@@ -816,7 +816,7 @@
     <!-- Displayed on the Android Auto or CarPlay screen. Button to display maps on the car screen instead of a phone. Must be no more than 18 symbols! -->
     <string name="car_continue_in_the_car">Á pantalla do coche</string>
     <!-- Ask user to grant location permissions -->
-    <string name="aa_location_permissions_request">Organic Maps necesita acceder á localización. Cando sexa seguro, comprobe a notificación no teléfono.</string>
+    <string name="aa_location_permissions_request">AMAPS necesita acceder á localización. Cando sexa seguro, comprobe a notificación no teléfono.</string>
     <!-- Notification title for permission request from AA. -->
     <string name="aa_request_permission_notification">Esta aplicación necesita o seu permiso</string>
     <!-- Grant Permissions button. -->
@@ -852,7 +852,7 @@
     <!-- Title of the one-time Android dialog shown when starting track recording, warning that battery restrictions may interrupt it. -->
     <string name="background_recording_warning_title">A gravación do traxecto pode interromperse</string>
     <!-- One-time warning when starting track recording on Android. "Never sleeping apps" is a Samsung setting. The Settings button opens Samsung's list when available, with fallbacks to Android battery optimization settings or general settings. -->
-    <string name="background_recording_warning_message">Para evitar que a gravación do traxecto se interrompa cando a pantalla está apagada, exclúa Organic Maps da optimización da batería. Nos dispositivos Samsung, engada a aplicación á lista «Aplicacións que nunca entran en suspensión».</string>
+    <string name="background_recording_warning_message">Para evitar que a gravación do traxecto se interrompa cando a pantalla está apagada, exclúa AMAPS da optimización da batería. Nos dispositivos Samsung, engada a aplicación á lista «Aplicacións que nunca entran en suspensión».</string>
     <!-- Prompt to start recording a track. -->
     <string name="start_track_recording">Gravar traxecto</string>
     <!-- Prompt for stopping a track recording. -->

@@ -106,7 +106,7 @@
     <string name="downloader_loading_ios">Загрузка</string>
     <string name="download_map_title">Скачать обзорную карту мира</string>
     <!-- The text in the activity for location permission request. -->
-    <string name="aa_request_permission_activity_text">Для эффективной работы Organic Maps в Android Auto необходимы разрешения на определение местоположения</string>
+    <string name="aa_request_permission_activity_text">Для эффективной работы AMAPS в Android Auto необходимы разрешения на определение местоположения</string>
     <!-- Grant Permissions button. -->
     <string name="aa_grant_permissions">Разрешить</string>
 </resources>

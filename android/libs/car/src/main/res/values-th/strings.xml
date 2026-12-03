@@ -106,7 +106,7 @@
     <string name="downloader_loading_ios">การดาวน์โหลด</string>
     <string name="download_map_title">ดาวน์โหลดแผนที่ภาพรวมของโลก</string>
     <!-- The text in the activity for location permission request. -->
-    <string name="aa_request_permission_activity_text">Organic Maps ใน Android Auto ต้องการสิทธิ์การเข้าถึงตำแหน่งเพื่อทำงานอย่างมีประสิทธิภาพ</string>
+    <string name="aa_request_permission_activity_text">AMAPS ใน Android Auto ต้องการสิทธิ์การเข้าถึงตำแหน่งเพื่อทำงานอย่างมีประสิทธิภาพ</string>
     <!-- Grant Permissions button. -->
     <string name="aa_grant_permissions">ให้สิทธิ์</string>
 </resources>

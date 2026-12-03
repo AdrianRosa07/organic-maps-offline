@@ -6,8 +6,12 @@
 
 #include "platform/measurement_utils.hpp"
 
+#include "base/base.hpp"
 #include "base/string_utils.hpp"
 
+#include <iomanip>
+#include <locale>
+#include <sstream>
 #include <string_view>
 
 namespace share
@@ -133,6 +137,13 @@ Result Build(Place const & place, Strings const & strings)
   result.m_isMyPosition = place.m_isMyPosition;
   result.m_subjectBasis = !place.m_name.empty() ? place.m_name : place.m_address;
 
+#ifdef OMIM_OS_ANDROID
+  std::ostringstream mapLink;
+  mapLink.imbue(std::locale::classic());
+  mapLink << std::fixed << std::setprecision(6) << "https://www.openstreetmap.org/?mlat=" << place.m_ll.m_lat
+          << "&mlon=" << place.m_ll.m_lon;
+  result.m_url = mapLink.str();
+#else
   // Staged rollout of the human-readable link, see https://github.com/organicmaps/organicmaps/pull/13100.
   //
   // Every app released before Ge0Parser::ParseClearCoordinates shipped claims omaps.app links
@@ -145,6 +156,8 @@ Result Build(Place const & place, Strings const & strings)
   //   2. drop the coordinates line from the plain body below - the link then carries them itself;
   //   3. update the share_tests expectations.
   result.m_url = ge0::GenerateHttpShowMapUrl(place.m_ll.m_lat, place.m_ll.m_lon, place.m_zoom, place.m_name);
+
+#endif
 
   std::string const geoUri = ge0::GenerateGeoUri(place.m_ll.m_lat, place.m_ll.m_lon, place.m_zoom, place.m_name);
   std::string const coords = measurement_utils::FormatLatLon(place.m_ll.m_lat, place.m_ll.m_lon, true /* withComma */);
@@ -196,7 +209,11 @@ Result Build(Place const & place, Strings const & strings)
   html += "<br>\n";
   AppendText(html, coords);
   html += "<br>\n";
+#ifdef OMIM_OS_ANDROID
+  AppendAnchor(html, "https://github.com/AdrianRosa07/organic-maps-offline/releases", strings.m_getApp);
+#else
   AppendAnchor(html, "https://omaps.app/get", strings.m_getApp);
+#endif
 
   return result;
 }

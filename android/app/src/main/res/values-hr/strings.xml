@@ -35,7 +35,7 @@
     <string name="country_status_download_failed">Preuzimanje nije uspjelo</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Pokušaj ponovo</string>
-    <string name="about_menu_title">O Organic Maps</string>
+    <string name="about_menu_title">O AMAPS</string>
     <!-- Text in About screen -->
     <string name="about_headline">Besplatno za sve, napravljeno sa ljubavi</string>
     <!-- Text in About screen -->
@@ -52,7 +52,7 @@
     <string name="unsupported_phone">Aplikacija zahtijeva hardverski ubrzani OpenGL. Nažalost, vaš uređaj nije podržan.</string>
     <string name="download">Preuzmi</string>
     <!-- Used in DownloadResources startup screen -->
-    <string name="disconnect_usb_cable">Isključite USB kabel ili umetnite memorijsku karticu kako biste koristili Organic Maps</string>
+    <string name="disconnect_usb_cable">Isključite USB kabel ili umetnite memorijsku karticu kako biste koristili AMAPS</string>
     <!-- Used in DownloadResources startup screen -->
     <string name="not_enough_free_space_on_sdcard">Prvo oslobodite prostor na SD kartici/USB memoriji kako biste mogli koristiti aplikaciju</string>
     <string name="download_resources">Prije nego što počnete koristiti aplikaciju, preuzmite svjetsku preglednu kartu na vaš uređaj.\nIskoristit će %s memorije.</string>
@@ -151,8 +151,8 @@
     <!-- Notes field in Bookmarks view -->
     <string name="description">Bilješke</string>
     <!-- Email Subject when sharing bookmark list -->
-    <string name="share_bookmarks_email_subject">Organic Maps zabilješke su s tobom dijeljene</string>
-    <string name="share_bookmarks_email_body">Zdravo! \n \nU privitku su moje zabilješke; otvori ih u aplikaciji Organic Maps. Ako nije instalirana, možeš je preuzeti na: https://omaps.app/get?kmz \n \nUživaj u putovanju s Organic Maps!</string>
+    <string name="share_bookmarks_email_subject">AMAPS zabilješke su s tobom dijeljene</string>
+    <string name="share_bookmarks_email_body">Zdravo! \n \nU privitku su moje zabilješke; otvori ih u aplikaciji AMAPS. Ako nije instalirana, možeš je preuzeti na: https://github.com/AdrianRosa07/organic-maps-offline/releases \n \nUživaj u putovanju s AMAPS!</string>
     <!-- message title of loading file -->
     <string name="load_kmz_title">Učitavanje zabilješki</string>
     <!-- Kmz file successful loading -->
@@ -174,9 +174,9 @@
     <!-- Share button text which opens menu with more buttons, like Message, EMail, Facebook etc. -->
     <string name="share">Dijeli</string>
     <!-- Email subject when sharing a place. %1$@ is the place name or address. -->
-    <string name="share_place_subject">%1$s na Organic Maps</string>
+    <string name="share_place_subject">%1$s na AMAPS</string>
     <!-- Email subject when sharing a place that has no name or address. -->
-    <string name="share_place_subject_default">Mjesto na Organic Maps</string>
+    <string name="share_place_subject_default">Mjesto na AMAPS</string>
     <!-- Share by email button text, also used in editor and About. -->
     <string name="email">E-mail adresa</string>
     <!-- Text for message when used successfully copied something -->
@@ -443,7 +443,7 @@
     <!-- Text in About and OSM Login screens. First %@ is replaced by a local, human readable date. -->
     <string name="osm_presentation">Podaci OpenStreetMapa koje je zajednica kreirala na dan %s. Saznajte više o tome kako uređivati i ažurirati kartu na OpenStreetMap.org</string>
     <!-- OSM explanation on Android login screen -->
-    <string name="login_osm_presentation">OpenStreetMap.org (OSM) je projekt zajednice za izradu slobodne i otvorene karte. To je glavni izvor kartnih podataka u Organic Mapsu i funkcionira slično kao Wikipedia. Možete dodavati ili uređivati mjesta i ona postaju dostupna milijunima korisnika diljem svijeta. Pridružite se zajednici i pomozite u izradi bolje karte za sve!</string>
+    <string name="login_osm_presentation">OpenStreetMap.org (OSM) je projekt zajednice za izradu slobodne i otvorene karte. To je glavni izvor kartnih podataka u AMAPSu i funkcionira slično kao Wikipedia. Možete dodavati ili uređivati mjesta i ona postaju dostupna milijunima korisnika diljem svijeta. Pridružite se zajednici i pomozite u izradi bolje karte za sve!</string>
     <string name="login_to_make_edits_visible">Kreirajte OpenStreetMap račun ili se prijavite kako biste objavili svoje izmjene karte svijetu.</string>
     <string name="download_over_mobile_header">Preuzimanje putem mobilne mreže?</string>
     <string name="download_over_mobile_message">Ovo može biti znatno skupo s nekim tarifama ili ako ste u roamingu.</string>
@@ -456,7 +456,7 @@
     <!-- Title for OSM note section in the editor -->
     <string name="editor_other_info">Napomena za volontere OpenStreetMapa (neobavezno)</string>
     <!-- Hint of the input field in the OSM note section of the editor -->
-    <string name="editor_note_hint">Opisujte pogreške na karti ili stavke koje se ne mogu uređivati pomoću Organic Maps</string>
+    <string name="editor_note_hint">Opisujte pogreške na karti ili stavke koje se ne mogu uređivati pomoću AMAPS</string>
     <!-- Information about OSM at the top of the editing page -->
     <string name="editor_about_osm">Vaše izmjene se učitavaju u javnu bazu podataka <a href="https://wiki.openstreetmap.org/wiki/About_OpenStreetMap">OpenStreetMap</a>. Molimo vas da ne dodajete osobne podatke ili podatke zaštićene autorskim pravima.</string>
     <string name="editor_more_about_osm">Više o OpenStreetMapu</string>
@@ -466,7 +466,7 @@
     <!-- To indicate the operator of ATMs, bicycle rentals, electric vehicle charging stations… -->
     <string name="operator">Operater: %s</string>
     <string name="editor_category_unsuitable_title">Ne možete pronaći odgovarajuću kategoriju?</string>
-    <string name="editor_category_unsuitable_text">Organic Maps omogućuje dodavanje samo jednostavnih kategorija točaka, znači bez navođenja gradova, cesta, jezera, obrisa zgrada itd. Dodajte takve kategorije izravno na <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Pogledajte naš <a href="https://organicmaps.app/faq/editing/advanced-map-editing">vodič</a> za detaljne upute.</string>
+    <string name="editor_category_unsuitable_text">AMAPS omogućuje dodavanje samo jednostavnih kategorija točaka, znači bez navođenja gradova, cesta, jezera, obrisa zgrada itd. Dodajte takve kategorije izravno na <a href="https://www.openstreetmap.org">OpenStreetMap.org</a>. Pogledajte naš <a href="https://wiki.openstreetmap.org/wiki/Editing">vodič</a> za detaljne upute.</string>
     <string name="downloader_no_downloaded_maps_title">Niste preuzeli nijednu kartu</string>
     <string name="downloader_no_downloaded_maps_message">Preuzmite karte za pretraživanje i navigaciju izvan mreže.</string>
     <string name="current_location_unknown_error_title">Trenutna lokacija je nepoznata.</string>
@@ -545,7 +545,7 @@
     <!-- Alert to ask user relogin to OpenStreetMap with OAuth2 flow after OAuth1 authentication is deprecated. -->
     <string name="alert_reauth_message">Molimo prijavite se na OpenStreetMap kako biste automatski učitali sve svoje izmjene karte. Saznajte više <a href="https://github.com/organicmaps/organicmaps/issues/6144">ovdje</a>.</string>
     <string name="dialog_error_storage_title">Problem s pristupom pohrani</string>
-    <string name="dialog_error_storage_message">Vanjska pohrana nije dostupna. SD kartica je možda uklonjena, oštećena ili je datotečni sustav samo za čitanje. Molimo provjerite svoju SD karticu ili nas kontaktirajte na support\@organicmaps.app</string>
+    <string name="dialog_error_storage_message">Vanjska pohrana nije dostupna. SD kartica je možda uklonjena, oštećena ili je datotečni sustav samo za čitanje. Molimo provjerite svoju SD karticu ili nas kontaktirajte na https://github.com/AdrianRosa07/organic-maps-offline/issues</string>
     <string name="setting_emulate_bad_storage">Emuliraj loše pohranjivanje</string>
     <string name="error_enter_correct_name">Molimo unesite ispravno ime</string>
     <string name="bookmark_lists">Popisi</string>
@@ -800,9 +800,9 @@
     <!-- App tip #09 -->
     <string name="app_tip_09">Naš glavni cilj je izraditi brze karte usmjerene na privatnost i jednostavne za korištenje koje ćete voljeti.</string>
     <!-- Text on the Android Auto or CarPlay placeholder screen that maps are displayed on the phone screen -->
-    <string name="car_used_on_the_phone_screen">Sada koristiš Organic Maps na ekranu telefona</string>
+    <string name="car_used_on_the_phone_screen">Sada koristiš AMAPS na ekranu telefona</string>
     <!-- Text on the phone placeholder screen that maps are displayed on the car screen -->
-    <string name="car_used_on_the_car_screen">Sada koristiš Organic Maps na ekranu auta</string>
+    <string name="car_used_on_the_car_screen">Sada koristiš AMAPS na ekranu auta</string>
     <!-- Displayed on the phone screen. Android Auto connected -->
     <string name="aa_connected_title">Povezan/a si s Android Autom</string>
     <!-- Displayed on the phone screen. Button to display maps on the phone screen instead of a car -->
@@ -810,7 +810,7 @@
     <!-- Displayed on the Android Auto or CarPlay screen. Button to display maps on the car screen instead of a phone. Must be no more than 18 symbols! -->
     <string name="car_continue_in_the_car">Na ekran auta</string>
     <!-- Ask user to grant location permissions -->
-    <string name="aa_location_permissions_request">Organic Maps treba pristup lokacijama. Kada je sigurno, provjeri obavijest na telefonu.</string>
+    <string name="aa_location_permissions_request">AMAPS treba pristup lokacijama. Kada je sigurno, provjeri obavijest na telefonu.</string>
     <!-- Notification title for permission request from AA. -->
     <string name="aa_request_permission_notification">Ova aplikacija treba tvoju dozvolu</string>
     <!-- Grant Permissions button. -->
@@ -846,7 +846,7 @@
     <!-- Title of the one-time Android dialog shown when starting track recording, warning that battery restrictions may interrupt it. -->
     <string name="background_recording_warning_title">Snimanje staze može se prekinuti</string>
     <!-- One-time warning when starting track recording on Android. "Never sleeping apps" is a Samsung setting. The Settings button opens Samsung's list when available, with fallbacks to Android battery optimization settings or general settings. -->
-    <string name="background_recording_warning_message">Kako se snimanje staze ne bi prekinulo kada je zaslon isključen, isključite aplikaciju Organic Maps iz optimizacije baterije. Na Samsung uređajima dodajte je na popis „Aplikacije koje nikada ne miruju“.</string>
+    <string name="background_recording_warning_message">Kako se snimanje staze ne bi prekinulo kada je zaslon isključen, isključite aplikaciju AMAPS iz optimizacije baterije. Na Samsung uređajima dodajte je na popis „Aplikacije koje nikada ne miruju“.</string>
     <!-- Prompt to start recording a track. -->
     <string name="start_track_recording">Snimanje staze</string>
     <!-- Prompt for stopping a track recording. -->

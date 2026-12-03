@@ -362,9 +362,8 @@ public class VoiceInstructionsSettingsFragment extends BaseXmlSettingsFragment
         0, ttsLinkText.length(), 0);
     ttsLangInfoLink.setSummary(link);
 
-    final String ttsInfoUrl = requireActivity().getString(R.string.tts_info_link);
     ttsLangInfoLink.setOnPreferenceClickListener(preference -> {
-      Utils.openUrl(requireContext(), ttsInfoUrl);
+      Utils.openUrl(requireContext(), Utils.AMAPS_PROJECT_URL + "#ajuda");
       return false;
     });
   }
